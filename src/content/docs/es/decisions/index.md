@@ -45,4 +45,5 @@ description: Resumen de una línea.
 | [0007](/es/decisions/0007-document-as-password/) | Documento de identidad como contraseña permanente | Aceptado (riesgo aceptado) |
 | [0008](/es/decisions/0008-disciplines-gymnastics-first/) | Disciplinas — primero gimnasia, porras después | Aceptado |
 | [0009](/es/decisions/0009-modalities-levels-packages/) | Modalidades, niveles y paquetes de clases | Aceptado |
-| [0010](/es/decisions/0010-schedules-and-reminders/) | Horarios de grupos y recordatorios de clases | Aceptado (canal pendiente) |
+| [0010](/es/decisions/0010-schedules-and-reminders/) | Horarios de grupos y recordatorios de clases | Aceptado |
+| [0011](/es/decisions/0011-colombia-cop/) | País y moneda — Colombia, COP | Aceptado |

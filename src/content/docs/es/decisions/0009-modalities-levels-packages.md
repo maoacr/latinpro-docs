@@ -34,4 +34,4 @@ con objetivos muy específicos, que se cobran aparte del paquete base mensual.
 
 ## Abierto
 
-- Moneda asumida COP; pendiente de confirmación.
+- ~~Moneda asumida COP~~ — resuelto: COP confirmado (ADR-0011, log L11).

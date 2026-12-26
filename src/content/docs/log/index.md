@@ -61,3 +61,9 @@ When second-surname letters run out, or there is no second surname: numeric suff
 - Recreativo has no levels: a single group.
 - An athlete can hold both modalities at the same time.
 - Unused classes of a monthly package are lost when the month closes.
+
+## L11 — 2026-12-26 — Country, personalized scheduling, reminder channel
+
+- Country and currency: Colombia, COP.
+- Personalized classes are scheduled by the admin.
+- Class reminders: PWA push notifications.

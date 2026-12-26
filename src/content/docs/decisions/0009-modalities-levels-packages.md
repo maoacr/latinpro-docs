@@ -34,4 +34,4 @@ with very specific goals, charged on top of the monthly base package.
 
 ## Open
 
-- Currency assumed to be COP; pending confirmation.
+- ~~Currency assumed to be COP~~ — resolved: COP confirmed (ADR-0011, log L11).

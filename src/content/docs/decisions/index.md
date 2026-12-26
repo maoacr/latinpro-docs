@@ -45,4 +45,5 @@ description: One-line summary.
 | [0007](/decisions/0007-document-as-password/) | ID document as permanent password | Accepted (risk accepted) |
 | [0008](/decisions/0008-disciplines-gymnastics-first/) | Disciplines — gymnastics first, cheerleading later | Accepted |
 | [0009](/decisions/0009-modalities-levels-packages/) | Training modalities, levels, and class packages | Accepted |
-| [0010](/decisions/0010-schedules-and-reminders/) | Group schedules and class reminders | Accepted (channel pending) |
+| [0010](/decisions/0010-schedules-and-reminders/) | Group schedules and class reminders | Accepted |
+| [0011](/decisions/0011-colombia-cop/) | Country and currency — Colombia, COP | Accepted |

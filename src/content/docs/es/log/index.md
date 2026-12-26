@@ -61,3 +61,9 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 - Recreativo no tiene niveles: es un solo grupo.
 - Una deportista puede tener ambas modalidades a la vez.
 - Las clases sin usar del paquete mensual se pierden al cerrar el mes.
+
+## L11 — 2026-12-26 — País, agenda de personalizados, canal de recordatorios
+
+- País y moneda: Colombia, COP.
+- Las clases personalizadas las agenda el admin.
+- Recordatorios de clases: notificaciones push de la PWA.
