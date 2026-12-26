@@ -1,0 +1,42 @@
+---
+title: ADR index
+description: Architecture Decision Records for LatinPro.
+sidebar:
+  order: 0
+---
+
+Every technical decision gets one Architecture Decision Record (ADR).
+
+## Conventions
+
+- File name: `NNNN-short-title.md` (zero-padded, never reused).
+- Status: `Proposed`, `Accepted`, `Superseded by ADR-NNNN`, or `Deprecated`.
+- An accepted ADR is never rewritten; a change creates a new ADR that supersedes it.
+- Each ADR names its Engram topic key so memory and docs stay in sync.
+- Each ADR exists in English (`decisions/`) and Spanish (`es/decisions/`), same file name.
+
+## Template
+
+```text
+---
+title: 'ADR-NNNN: Title'
+description: One-line summary.
+---
+
+- **Status**: Proposed | Accepted | Superseded by ADR-NNNN
+- **Date**: YYYY-MM-DD
+- **Engram**: latinpro/<topic>
+
+## Context
+## Decision
+## Consequences
+```
+
+## Records
+
+| ADR | Title | Status |
+| --- | --- | --- |
+| [0001](/decisions/0001-multi-repo-umbrella/) | Multi-repo umbrella folder | Accepted |
+| [0002](/decisions/0002-pnpm/) | pnpm as package manager | Accepted |
+| [0003](/decisions/0003-starlight-docs/) | Astro Starlight for documentation | Accepted |
+| [0004](/decisions/0004-bilingual-docs/) | Bilingual documentation (English and Spanish) | Accepted |

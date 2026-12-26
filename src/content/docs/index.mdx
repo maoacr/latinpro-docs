@@ -1,0 +1,27 @@
+---
+title: LatinPro Docs
+description: Single source of truth for LatinPro technical decisions and architecture.
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+LatinPro is a management platform for an artistic gymnastics and cheerleading (Porras)
+academy: athletes, payments, tournament registration, and more.
+
+This site is the **formal record** of every technical decision. It must stay in sync with
+Engram memory and the `pwa` repository.
+
+<CardGrid>
+	<Card title="Project" icon="open-book">
+		Vision, repositories, and working rules. See [Overview](/project/overview/).
+	</Card>
+	<Card title="Architecture" icon="puzzle">
+		Data, services, integrations, deploys, security, accessibility, design, and SEO.
+	</Card>
+	<Card title="Decisions (ADR)" icon="approve-check">
+		One Architecture Decision Record per decision. See [ADR index](/decisions/).
+	</Card>
+	<Card title="Requirements log" icon="pencil">
+		The product owner's requirements, quoted verbatim. See [Log](/log/).
+	</Card>
+</CardGrid>
