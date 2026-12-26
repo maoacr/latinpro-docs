@@ -27,3 +27,23 @@ Package manager elegido: **pnpm**.
 ## L4 — 2026-12-26 — Commit e idioma de docs
 
 El dueño eligió: commit inicial en `docs` ya (solo local) y **documentación bilingüe (i18n)**.
+
+## L5 — 2026-12-26 — Landing, alta de cuentas, credenciales
+
+> el index o punto de entrada en efecto es una landing de la academia y seguramente en el Navbar y algun oto lugar estara el link para ingresar o haecer login en el sistema como usuario registrado, es importante aclarar que El admin, registra una nueva deportista y con los datos basicos, Primer nombre obligtorio, segundo nombre opcional, primer apellido, segundo apellido y esto sera suficiente para crea el registro en el sistema que a su vez retornara o respondera con los datos iniciales con los que se podra loguear la deportista y de la misma manera el registro de los entrenadores, el nombre de usuario cumplira con una estructura definida pimernombre+primerapellido+primeraLetraDelSegundoApellido y de esta manera evitar que existan usuarios duplicados y la contraseña sera el documento de identidad de la niña. por ahora los usuarios deportistas no podran realizar cambios en esta configuracion.
+
+
+## L6 — 2026-12-26 — Respuestas sobre alta de cuentas
+
+- Usuario repetido: se agregan más letras del segundo apellido.
+- Normalización: minúsculas, sin tildes, ñ→n, sin espacios.
+- Contraseña: el documento de identidad, permanente (como se planteó).
+- Cuentas de menores: la deportista usa la cuenta; los tutores no tienen cuenta.
+
+## L7 — 2026-12-26 — Herramienta de diseño de la landing
+
+> El diseño del index lo trabajaremos con Claude Design
+
+## L8 — 2026-12-26 — Respaldo ante usuario repetido
+
+Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: sufijo numérico desde 2 (el dueño eligió la opción recomendada).

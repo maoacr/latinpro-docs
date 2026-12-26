@@ -27,3 +27,23 @@ Package manager chosen: **pnpm**.
 ## L4 — 2026-12-26 — Commit and docs language
 
 Owner chose: initial commit in `docs` now (local only), and **bilingual documentation (i18n)**.
+
+## L5 — 2026-12-26 — Landing, account provisioning, credentials
+
+> el index o punto de entrada en efecto es una landing de la academia y seguramente en el Navbar y algun oto lugar estara el link para ingresar o haecer login en el sistema como usuario registrado, es importante aclarar que El admin, registra una nueva deportista y con los datos basicos, Primer nombre obligtorio, segundo nombre opcional, primer apellido, segundo apellido y esto sera suficiente para crea el registro en el sistema que a su vez retornara o respondera con los datos iniciales con los que se podra loguear la deportista y de la misma manera el registro de los entrenadores, el nombre de usuario cumplira con una estructura definida pimernombre+primerapellido+primeraLetraDelSegundoApellido y de esta manera evitar que existan usuarios duplicados y la contraseña sera el documento de identidad de la niña. por ahora los usuarios deportistas no podran realizar cambios en esta configuracion.
+
+
+## L6 — 2026-12-26 — Answers on account provisioning
+
+- Username collision: add more letters of the second surname.
+- Normalization: lowercase, no accents, ñ→n, no spaces.
+- Password: the ID document, permanent (as originally stated).
+- Minor accounts: the athlete uses the account; guardians have no account.
+
+## L7 — 2026-12-26 — Landing design tool
+
+> El diseño del index lo trabajaremos con Claude Design
+
+## L8 — 2026-12-26 — Username collision fallback
+
+When second-surname letters run out, or there is no second surname: numeric suffix starting at 2 (owner chose the recommended option).

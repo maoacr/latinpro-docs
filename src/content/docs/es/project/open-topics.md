@@ -7,6 +7,7 @@ sidebar:
 
 Cada tema sale de esta lista cuando tiene un ADR aceptado.
 
+- [x] **Identidad y cuentas**: decidido en ADR-0005, ADR-0006, ADR-0007. Pendiente: canal de avisos a tutores.
 - [ ] **Negocio y usuarios**: cantidad de sedes, volumen de deportistas, ambición SaaS, roles (admin, entrenadores, padres/tutores, deportistas, jueces).
 - [ ] **Dominio**: deportistas, disciplinas (gimnasia artística vs. porras), categorías y niveles, grupos y horarios, asistencia, torneos e inscripciones, documentos.
 - [ ] **Pagos**: cuotas recurrentes, matrícula, inscripción a torneos, descuentos y becas, pasarela de pago, país y moneda, facturación electrónica.

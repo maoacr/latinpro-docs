@@ -1,0 +1,29 @@
+---
+title: 'ADR-0007: ID document as permanent password'
+description: The password is the user's ID document number; risk accepted by the owner, with mandatory mitigations.
+---
+
+- **Status**: Accepted (risk accepted by the owner)
+- **Date**: 2026-12-26
+- **Engram**: latinpro/auth-provisioning
+- **Log**: L5, L6
+
+## Context
+
+The owner wants credentials that need no handover beyond the username. ID document numbers are
+guessable by anyone who knows the athlete (classmates, coaches, printed lists), and most athletes are minors.
+
+## Decision
+
+The password is the user's ID document number and is permanent; athletes cannot change it for now.
+
+Mandatory mitigations:
+
+- Passwords are stored only as a slow one-way hash (Argon2id or bcrypt); never in plain text, logs, or responses after creation.
+- Login rate limiting per username and per IP, with temporary lockout after repeated failures.
+- Failed and successful logins are audited.
+
+## Consequences
+
+- Account takeover by someone who knows the document is an accepted, documented risk.
+- Revisit this ADR before adding sensitive self-service features (payments by the athlete, editable personal data).

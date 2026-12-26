@@ -40,3 +40,6 @@ description: One-line summary.
 | [0002](/decisions/0002-pnpm/) | pnpm as package manager | Accepted |
 | [0003](/decisions/0003-starlight-docs/) | Astro Starlight for documentation | Accepted |
 | [0004](/decisions/0004-bilingual-docs/) | Bilingual documentation (English and Spanish) | Accepted |
+| [0005](/decisions/0005-public-landing-entry/) | Public landing page as entry point | Accepted |
+| [0006](/decisions/0006-admin-provisioned-accounts/) | Admin-provisioned accounts and username format | Accepted |
+| [0007](/decisions/0007-document-as-password/) | ID document as permanent password | Accepted (risk accepted) |
