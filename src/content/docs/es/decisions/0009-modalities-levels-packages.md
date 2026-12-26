@@ -1,0 +1,37 @@
+---
+title: 'ADR-0009: Modalidades, niveles y paquetes de clases'
+description: Modalidades competitiva y recreativa, niveles 1-5, paquetes mensuales y clases personalizadas.
+---
+
+- **Estado**: Aceptado
+- **Fecha**: 2026-12-26
+- **Engram**: latinpro/domain-training-packages
+- **Log**: L9, L10
+
+## Decisión
+
+**Modalidades.**
+
+| Modalidad | Niveles | Reglas |
+| --- | --- | --- |
+| Competitivo | 1 a 5 | Promociones de nivel cada año; el admin puede cambiar el nivel de una deportista en cualquier momento. |
+| Recreativo | Ninguno (un solo grupo) | — |
+
+Una deportista puede tener **ambas** modalidades a la vez.
+
+**Paquetes mensuales estándar.** Un paquete da X clases por mes. Hay paquetes estándar para Recreativo y
+para cada nivel de Competitivo 1-5. El admin los crea, consulta, edita y borra (CRUD).
+Las clases sin usar **se pierden al cerrar el mes** (no se acumulan).
+
+**Clases personalizadas (Personalizados).** Clases exclusivas uno a uno entre entrenador y deportista,
+con objetivos muy específicos, que se cobran aparte del paquete base mensual.
+
+- Una deportista puede facturar la cantidad de personalizados que quiera por mes.
+- Precio de la clase personalizada suelta: valor inicial 45.000, configurable por el admin.
+- El admin puede hacer CRUD de paquetes de personalizados; los paquetes más grandes pueden tener mejor precio por clase.
+
+**Precios.** El precio se congela en el cobro al momento de la compra. Editar un paquete o un precio nunca cambia cobros pasados.
+
+## Abierto
+
+- Moneda asumida COP; pendiente de confirmación.

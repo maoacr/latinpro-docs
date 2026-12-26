@@ -43,3 +43,6 @@ description: Resumen de una línea.
 | [0005](/es/decisions/0005-public-landing-entry/) | Landing pública como punto de entrada | Aceptado |
 | [0006](/es/decisions/0006-admin-provisioned-accounts/) | Cuentas creadas por el admin y formato de usuario | Aceptado |
 | [0007](/es/decisions/0007-document-as-password/) | Documento de identidad como contraseña permanente | Aceptado (riesgo aceptado) |
+| [0008](/es/decisions/0008-disciplines-gymnastics-first/) | Disciplinas — primero gimnasia, porras después | Aceptado |
+| [0009](/es/decisions/0009-modalities-levels-packages/) | Modalidades, niveles y paquetes de clases | Aceptado |
+| [0010](/es/decisions/0010-schedules-and-reminders/) | Horarios de grupos y recordatorios de clases | Aceptado (canal pendiente) |

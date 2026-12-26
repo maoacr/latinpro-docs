@@ -1,0 +1,37 @@
+---
+title: 'ADR-0009: Training modalities, levels, and class packages'
+description: Competitive and recreational modalities, levels 1-5, monthly packages, and personalized classes.
+---
+
+- **Status**: Accepted
+- **Date**: 2026-12-26
+- **Engram**: latinpro/domain-training-packages
+- **Log**: L9, L10
+
+## Decision
+
+**Modalities.**
+
+| Modality | Levels | Rules |
+| --- | --- | --- |
+| Competitive (Competitivo) | 1 to 5 | Yearly level promotions; the admin can change an athlete's level at any time. |
+| Recreational (Recreativo) | None (single group) | — |
+
+An athlete can hold **both** modalities at the same time.
+
+**Standard monthly packages.** A package grants X classes per month. There are standard packages for
+Recreational and for each Competitive level 1-5. The admin creates, reads, updates, and deletes them (CRUD).
+Unused classes are **lost when the month closes** (no carry-over).
+
+**Personalized classes (Personalizados).** Exclusive one-to-one classes between a coach and an athlete,
+with very specific goals, charged on top of the monthly base package.
+
+- An athlete can be billed any number of personalized classes per month.
+- Single personalized class price: initial value 45,000, configurable by the admin.
+- The admin can CRUD personalized-class bundles; larger bundles may have a better unit price.
+
+**Prices.** The price is frozen on the charge at purchase time. Editing a package or price never changes past charges.
+
+## Open
+
+- Currency assumed to be COP; pending confirmation.

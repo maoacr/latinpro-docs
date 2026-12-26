@@ -43,3 +43,6 @@ description: One-line summary.
 | [0005](/decisions/0005-public-landing-entry/) | Public landing page as entry point | Accepted |
 | [0006](/decisions/0006-admin-provisioned-accounts/) | Admin-provisioned accounts and username format | Accepted |
 | [0007](/decisions/0007-document-as-password/) | ID document as permanent password | Accepted (risk accepted) |
+| [0008](/decisions/0008-disciplines-gymnastics-first/) | Disciplines — gymnastics first, cheerleading later | Accepted |
+| [0009](/decisions/0009-modalities-levels-packages/) | Training modalities, levels, and class packages | Accepted |
+| [0010](/decisions/0010-schedules-and-reminders/) | Group schedules and class reminders | Accepted (channel pending) |
