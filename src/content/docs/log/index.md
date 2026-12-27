@@ -185,3 +185,7 @@ Owner exported the design to `latinpro/design/`.
 - Field borders: lighter border only on form fields.
 - "Recordatorios por WhatsApp" switch: remove; reminders only by push.
 - "Torneos" in the bottom bar: show as "Próximamente".
+
+## L35 — 2026-12-27 — IPv4 and env variables
+
+> no veo el archivo .env.example en el proyecto con todas las variables que debo colocar, recuureda que la comuncacion con supabase es por el prooco; ipv4 y no ipv6

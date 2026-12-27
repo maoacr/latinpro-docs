@@ -185,3 +185,7 @@ El dueño exportó el diseño a `latinpro/design/`.
 - Bordes de campos: borde más claro solo en campos de formulario.
 - Interruptor "Recordatorios por WhatsApp": quitarlo; recordatorios solo por push.
 - "Torneos" en la barra inferior: mostrarlo como "Próximamente".
+
+## L35 — 2026-12-27 — IPv4 y variables de entorno
+
+> no veo el archivo .env.example en el proyecto con todas las variables que debo colocar, recuureda que la comuncacion con supabase es por el prooco; ipv4 y no ipv6

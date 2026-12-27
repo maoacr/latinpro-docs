@@ -67,3 +67,4 @@ description: One-line summary.
 | [0029](/decisions/0029-landing-seo/) | Landing page SEO | Accepted |
 | [0030](/decisions/0030-claude-design-system/) | Design system from Claude Design | Accepted |
 | [0031](/decisions/0031-design-system-adjustments/) | Design system tokens and adjustments | Accepted |
+| [0032](/decisions/0032-supabase-ipv4/) | Supabase connections over IPv4 | Accepted |
