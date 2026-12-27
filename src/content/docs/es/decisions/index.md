@@ -53,3 +53,5 @@ description: Resumen de una línea.
 | [0015](/es/decisions/0015-supabase-auth/) | Supabase Auth con login por usuario | Aceptado |
 | [0016](/es/decisions/0016-supabase-postgres/) | Postgres de Supabase como base de datos principal | Aceptado |
 | [0017](/es/decisions/0017-vercel-deploy/) | Deploy en Vercel | Aceptado |
+| [0018](/es/decisions/0018-nextjs-app-router/) | Next.js App Router para la PWA | Aceptado |
+| [0019](/es/decisions/0019-docs-on-vercel/) | Sitio de docs desplegado en Vercel | Aceptado |

@@ -111,3 +111,8 @@ When second-surname letters run out, or there is no second surname: numeric suff
 ## L19 — 2026-12-26 — Deploy
 
 > el despliegue lo vamos a hacer en vercel
+
+## L20 — 2026-12-26 — Framework and docs hosting
+
+- PWA framework: Next.js (App Router).
+- Docs site: Vercel too.

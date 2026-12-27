@@ -111,3 +111,8 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 ## L19 — 2026-12-26 — Despliegue
 
 > el despliegue lo vamos a hacer en vercel
+
+## L20 — 2026-12-26 — Framework y hosting de docs
+
+- Framework de la PWA: Next.js (App Router).
+- Sitio de docs: también en Vercel.
