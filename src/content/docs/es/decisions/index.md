@@ -56,3 +56,4 @@ description: Resumen de una línea.
 | [0018](/es/decisions/0018-nextjs-app-router/) | Next.js App Router para la PWA | Aceptado |
 | [0019](/es/decisions/0019-docs-on-vercel/) | Sitio de docs desplegado en Vercel | Aceptado |
 | [0020](/es/decisions/0020-supabase-environments/) | Proyectos de Supabase separados para producción y desarrollo | Aceptado |
+| [0021](/es/decisions/0021-terms-and-data-consent/) | Términos y autorización de datos en el primer login | Aceptado |
