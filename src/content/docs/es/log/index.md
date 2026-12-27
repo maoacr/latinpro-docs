@@ -142,3 +142,7 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 ## L26 — 2026-12-26 — Campos de datos personales
 
 El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista, dirección, barrio, ciudad; celular del acudiente, segundo acudiente; EPS, tipo de sangre (RH), alergias, condiciones médicas o lesiones, medicamentos, contacto de emergencia (nombre + celular). No eligió: lugar de nacimiento, nacionalidad, email, email del acudiente, colegio, grado, talla de uniforme, cómo conoció la academia.
+
+## L27 — 2026-12-26 — Eventos a la fase 2
+
+> creo que esto de los eventos lo podriamos dejjar para una segunda fase y nos concentramos en hacer de manera optimizada este alcance que llevamos

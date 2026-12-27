@@ -7,15 +7,25 @@ sidebar:
 
 Cada tema sale de esta lista cuando tiene un ADR aceptado.
 
-- [x] **Identidad y cuentas**: decidido en ADR-0005, ADR-0006, ADR-0007. Pendiente: canal de avisos a tutores.
-- [ ] **Negocio y usuarios**: cantidad de sedes, volumen de deportistas, ambición SaaS, roles (admin, entrenadores, padres/tutores, deportistas, jueces).
-- [ ] **Dominio**: deportistas, disciplinas (gimnasia artística vs. porras), categorías y niveles, grupos y horarios, asistencia, torneos e inscripciones, documentos.
-- [x] **Pagos**: decidido en ADR-0012, ADR-0013. Pendiente: precio de una cantidad de personalizadas que no coincide con ningún paquete (ADR-0013).
-- [ ] **Integraciones**: WhatsApp, email, calendario, federaciones o ligas, almacenamiento de multimedia.
-- [ ] **Frameworks y librerías**: framework de la PWA, backend o BaaS, librería de UI.
-- [ ] **Deploys**: hosting de `pwa` y `docs`, ambientes, CI/CD, presupuesto.
-- [ ] **Seguridad y privacidad**: datos de menores, roles y permisos, ley de protección de datos aplicable.
+## Decidido
+
+- [x] **Identidad y cuentas**: ADR-0005, 0006, 0007, 0015.
+- [x] **Dominio (fase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023.
+- [x] **Pagos**: ADR-0012, 0013.
+- [x] **Archivos**: ADR-0014.
+- [x] **Backend, framework, deploys, entornos**: ADR-0016, 0017, 0018, 0019, 0020.
+- [x] **Privacidad y autorización**: ADR-0011, 0021, 0022.
+
+## Abierto (fase 1)
+
+- [ ] **Librería de UI y sistema de diseño** (landing diseñada en Claude Design).
+- [ ] **Calidad**: estrategia de tests, CI/CD, convenciones de código.
 - [ ] **Accesibilidad**: nivel WCAG objetivo.
-- [ ] **Diseño**: identidad de marca, sistema de diseño.
-- [ ] **SEO**: páginas públicas (landing, resultados de torneos).
+- [ ] **SEO**: landing.
 - [ ] **Offline**: qué debe funcionar sin conexión.
+- [ ] **Tareas programadas**: pg_cron, Edge Functions o Vercel Cron.
+- [ ] Precio de una cantidad de personalizados que no coincide con ningún paquete (ADR-0013).
+
+## Fase 2
+
+- [ ] Torneos, eventos, inscripciones, categorías por edad, reglas de porras (ADR-0023).

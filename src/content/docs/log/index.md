@@ -142,3 +142,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 ## L26 — 2026-12-26 — Personal data fields
 
 Owner selected: date of birth, profile photo; athlete's mobile, address, neighborhood, city; guardian's mobile, second guardian; EPS, blood type (RH), allergies, medical conditions or injuries, medications, emergency contact (name + mobile). Not selected: place of birth, nationality, email, guardian email, school, grade, uniform size, referral source.
+
+## L27 — 2026-12-26 — Events to phase 2
+
+> creo que esto de los eventos lo podriamos dejjar para una segunda fase y nos concentramos en hacer de manera optimizada este alcance que llevamos

@@ -7,15 +7,25 @@ sidebar:
 
 Each topic moves out of this list once it has an accepted ADR.
 
-- [x] **Identity and accounts**: decided in ADR-0005, ADR-0006, ADR-0007. Pending: guardian notification channel.
-- [ ] **Business and users**: number of locations, athlete volume, SaaS ambitions, roles (admin, coaches, parents/guardians, athletes, judges).
-- [ ] **Domain**: athletes, disciplines (artistic gymnastics vs. cheerleading), categories and levels, groups and schedules, attendance, tournaments and registrations, documents.
-- [x] **Payments**: decided in ADR-0012, ADR-0013. Pending: pricing of a personalized quantity that matches no bundle (ADR-0013).
-- [ ] **Integrations**: WhatsApp, email, calendar, federations or leagues, media storage.
-- [ ] **Frameworks and libraries**: PWA framework, backend or BaaS, UI library.
-- [ ] **Deploys**: hosting for `pwa` and `docs`, environments, CI/CD, budget.
-- [ ] **Security and privacy**: minors' data, roles and permissions, applicable data-protection law.
+## Decided
+
+- [x] **Identity and accounts**: ADR-0005, 0006, 0007, 0015.
+- [x] **Domain (phase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023.
+- [x] **Payments**: ADR-0012, 0013.
+- [x] **Files**: ADR-0014.
+- [x] **Backend, framework, deploys, environments**: ADR-0016, 0017, 0018, 0019, 0020.
+- [x] **Privacy and consent**: ADR-0011, 0021, 0022.
+
+## Open (phase 1)
+
+- [ ] **UI library and design system** (landing designed in Claude Design).
+- [ ] **Quality**: testing strategy, CI/CD, code conventions.
 - [ ] **Accessibility**: target WCAG level.
-- [ ] **Design**: brand identity, design system.
-- [ ] **SEO**: public pages (landing, tournament results).
+- [ ] **SEO**: landing page.
 - [ ] **Offline**: what must work without connectivity.
+- [ ] **Scheduled jobs**: pg_cron, Edge Functions, or Vercel Cron.
+- [ ] Pricing of a personalized quantity that matches no bundle (ADR-0013).
+
+## Phase 2
+
+- [ ] Tournaments, events, registrations, age categories, cheerleading rules (ADR-0023).

@@ -58,3 +58,4 @@ description: One-line summary.
 | [0020](/decisions/0020-supabase-environments/) | Separate Supabase projects for production and development | Accepted |
 | [0021](/decisions/0021-terms-and-data-consent/) | Terms and data-processing consent on first login | Accepted |
 | [0022](/decisions/0022-first-login-onboarding/) | First-login onboarding — consent, then personal data | Accepted |
+| [0023](/decisions/0023-phase-1-scope/) | Phase 1 scope | Accepted |
