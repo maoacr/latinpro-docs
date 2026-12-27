@@ -6,7 +6,7 @@ description: A blocking modal collects versioned consent, given by the guardian 
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L22, L23
+- **Log**: L22, L23, L24
 
 ## Context
 
@@ -27,5 +27,7 @@ that authorization must come from their legal representative. Guardians have no 
 
 ## Consequences
 
-- Knowing whether an account belongs to a minor requires the date of birth at registration (pending confirmation; extends ADR-0006).
+- **Minor by default (L24):** every athlete account is created as a minor unless the admin marks it as an adult at registration.
+  No date of birth is collected for this purpose. Coach accounts are adults.
+- Age-based tournament categories, if needed, are decided with the tournaments topic.
 - The legal texts must be reviewed by a lawyer; this ADR defines the mechanism, not the legal content.

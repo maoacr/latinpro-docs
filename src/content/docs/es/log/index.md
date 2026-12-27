@@ -130,3 +130,7 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 - Menores: datos del acudiente + declaración de representante legal.
 - Dos casillas separadas: Términos y Política de datos.
 - Nueva versión de términos: se vuelve a aceptar en el siguiente login.
+
+## L24 — 2026-12-26 — Menor por defecto
+
+> La academia es para niñas, principalmente menores de edad, por lo que creo que lo mejor es que, por defecto, el sistema entienda que son menores de edad cualquier persona que se inscriba en el sistema (a menos que el administrador lo que va a registrar es el caso contrario, en caso de que la persona que está creando sea un adulto).

@@ -130,3 +130,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 - Minors: guardian data + legal-representative declaration.
 - Two separate checkboxes: Terms and Data Processing Policy.
 - New terms version: accept again on next login.
+
+## L24 — 2026-12-26 — Minor by default
+
+> La academia es para niñas, principalmente menores de edad, por lo que creo que lo mejor es que, por defecto, el sistema entienda que son menores de edad cualquier persona que se inscriba en el sistema (a menos que el administrador lo que va a registrar es el caso contrario, en caso de que la persona que está creando sea un adulto).
