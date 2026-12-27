@@ -65,4 +65,4 @@ description: Resumen de una línea.
 | [0027](/es/decisions/0027-offline-support/) | Soporte sin conexión | Aceptado |
 | [0028](/es/decisions/0028-scheduled-jobs/) | Tareas programadas con pg_cron de Supabase | Aceptado |
 | [0029](/es/decisions/0029-landing-seo/) | SEO de la landing | Aceptado |
-| [0030](/es/decisions/0030-claude-design-system/) | Sistema de diseño desde Claude Design | Aceptado (link pendiente) |
+| [0030](/es/decisions/0030-claude-design-system/) | Sistema de diseño desde Claude Design | Aceptado |

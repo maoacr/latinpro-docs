@@ -168,3 +168,7 @@ El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista
 ## L31 — 2026-12-26 — Remoto de pwa
 
 > https://github.com/maoacr/latinpro-pwa.git
+
+## L32 — 2026-12-27 — Link de diseño, mobile-first
+
+> el diseño que debe ser mobilefirst esta en https://claude.ai/artifact/MUMyuKapq1qwzUdhghEBhH#page-dcb81aee8d83, aqui encuentras mobile y desktop

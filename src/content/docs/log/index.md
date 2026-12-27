@@ -168,3 +168,7 @@ Owner selected: date of birth, profile photo; athlete's mobile, address, neighbo
 ## L31 — 2026-12-26 — pwa remote
 
 > https://github.com/maoacr/latinpro-pwa.git
+
+## L32 — 2026-12-27 — Design link, mobile-first
+
+> el diseño que debe ser mobilefirst esta en https://claude.ai/artifact/MUMyuKapq1qwzUdhghEBhH#page-dcb81aee8d83, aqui encuentras mobile y desktop

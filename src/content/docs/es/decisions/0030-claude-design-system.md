@@ -3,15 +3,16 @@ title: 'ADR-0030: Sistema de diseño desde Claude Design'
 description: El sistema de diseño completo (tokens, componentes, pantallas) sale del proyecto del dueño en Claude Design.
 ---
 
-- **Estado**: Aceptado (link del proyecto pendiente)
+- **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/design
-- **Log**: L29, L30
+- **Log**: L29, L30, L32
 
 ## Decisión
 
 - El dueño diseña el **sistema de diseño completo** en Claude Design: colores, tipografía, componentes y pantallas (landing y app).
-- El diseño se entrega como **link al proyecto de Claude Design**.
+- El diseño se entrega como **link al proyecto de Claude Design**: <https://claude.ai/artifact/MUMyuKapq1qwzUdhghEBhH#page-dcb81aee8d83> (mobile y desktop).
+- El diseño es **mobile-first**: los layouts se construyen primero para mobile y se amplían para pantallas grandes.
 - Se implementa en `pwa` con Tailwind CSS y shadcn/ui (ADR-0024): los tokens van una sola vez al tema de Tailwind y los componentes adaptan shadcn/ui.
 
 ## Consecuencias
