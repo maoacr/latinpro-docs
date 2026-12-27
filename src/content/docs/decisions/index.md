@@ -50,3 +50,4 @@ description: One-line summary.
 | [0012](/decisions/0012-manual-payments-receipts/) | Manual payments by bank transfer and receipt | Accepted |
 | [0013](/decisions/0013-plan-selection-and-attendance/) | Athlete plan selection and attendance | Accepted |
 | [0014](/decisions/0014-file-storage-retention/) | File storage, compression, and retention | Accepted |
+| [0015](/decisions/0015-supabase-auth/) | Supabase Auth with username login | Accepted |

@@ -1,0 +1,29 @@
+---
+title: 'ADR-0015: Supabase Auth con login por usuario'
+description: La autenticación usa Supabase Auth; los usuarios entran con usuario y documento mediante un email interno.
+---
+
+- **Estado**: Aceptado
+- **Fecha**: 2026-12-26
+- **Engram**: latinpro/auth-provisioning
+- **Log**: L17
+
+## Contexto
+
+Supabase ya se usa para el almacenamiento de archivos (ADR-0014). Supabase Auth identifica usuarios por email o teléfono,
+mientras que en LatinPro se entra con un usuario generado (ADR-0006) y el documento como contraseña (ADR-0007).
+
+## Decisión
+
+- La autenticación usa **Supabase Auth**.
+- Cada cuenta tiene un email interno, que nunca se muestra, derivado de su usuario y bajo un dominio reservado para eso.
+  La pantalla de login pide solo usuario y contraseña; la app traduce el usuario al email interno.
+- Las cuentas las crea solo el admin, del lado del servidor con el service role (sin registro público; sign-up desactivado en Supabase).
+- Los roles (admin, entrenador, deportista) viven en la base de datos de la aplicación y se aplican con Row Level Security de Postgres.
+
+## Consecuencias
+
+- Los límites de Supabase Auth no alcanzan para el bloqueo por usuario de ADR-0007; el login pasa por un endpoint del
+  servidor que aplica el bloqueo antes de llamar a Supabase Auth.
+- El dominio de los emails internos nunca debe recibir correo; los flujos por email (recuperar contraseña, magic links) quedan desactivados.
+- La service role key vive solo en el servidor, nunca en el bundle de la PWA.

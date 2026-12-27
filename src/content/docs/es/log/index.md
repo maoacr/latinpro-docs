@@ -99,3 +99,7 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 - Almacenamiento: bucket de Supabase.
 - Retención de imágenes de comprobantes: configurable por el admin, por defecto 12 meses.
 - PDF de la deportista: se borran inmediatamente cuando el admin la da de baja.
+
+## L17 — 2026-12-26 — Supabase Auth y remoto de docs
+
+> tambien usaremos el modulo de Auth de Supabase, este es el remoto de /docs: git remote add origin https://github.com/maoacr/latinpro-docs.git

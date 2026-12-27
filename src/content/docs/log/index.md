@@ -99,3 +99,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 - Storage: Supabase bucket.
 - Receipt image retention: configurable by the admin, default 12 months.
 - Athlete PDFs: deleted immediately when the admin deactivates the athlete.
+
+## L17 — 2026-12-26 — Supabase Auth and docs remote
+
+> tambien usaremos el modulo de Auth de Supabase, este es el remoto de /docs: git remote add origin https://github.com/maoacr/latinpro-docs.git
