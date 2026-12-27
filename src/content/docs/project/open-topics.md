@@ -24,7 +24,7 @@ Each topic moves out of this list once it has an accepted ADR.
 
 ## Open (phase 1)
 
-- [ ] `pwa` repository remote (owner creates it).
+- [x] `pwa` repository remote: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Pricing of a personalized quantity that matches no bundle (ADR-0013).
 
 ## Phase 2

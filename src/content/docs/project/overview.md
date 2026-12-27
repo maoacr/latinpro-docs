@@ -17,7 +17,7 @@ athlete management, payments, tournament registration, and further features to b
 | Repository | Purpose | Remote |
 | --- | --- | --- |
 | `docs` | This site (Astro Starlight): technical decisions and architecture | `https://github.com/maoacr/latinpro-docs.git` |
-| `pwa` | The application | Pending (owner creates it) |
+| `pwa` | The application | `https://github.com/maoacr/latinpro-pwa.git` |
 
 ## Working rules
 

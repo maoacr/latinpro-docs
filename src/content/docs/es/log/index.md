@@ -164,3 +164,7 @@ El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista
 - Entrega: link al proyecto de Claude Design.
 
 > Seguramente te paso el link
+
+## L31 — 2026-12-26 — Remoto de pwa
+
+> https://github.com/maoacr/latinpro-pwa.git

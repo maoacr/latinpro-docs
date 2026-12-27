@@ -24,7 +24,7 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 
 ## Abierto (fase 1)
 
-- [ ] Remoto del repositorio `pwa` (lo crea el dueño).
+- [x] Remoto del repositorio `pwa`: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Precio de una cantidad de personalizados que no coincide con ningún paquete (ADR-0013).
 
 ## Fase 2

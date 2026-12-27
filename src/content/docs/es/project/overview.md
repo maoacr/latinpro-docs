@@ -17,7 +17,7 @@ pagos, inscripción a torneos y otras funcionalidades por definir.
 | Repositorio | Propósito | Remoto |
 | --- | --- | --- |
 | `docs` | Este sitio (Astro Starlight): decisiones técnicas y arquitectura | `https://github.com/maoacr/latinpro-docs.git` |
-| `pwa` | La aplicación | Pendiente (lo crea el dueño) |
+| `pwa` | La aplicación | `https://github.com/maoacr/latinpro-pwa.git` |
 
 ## Reglas de trabajo
 

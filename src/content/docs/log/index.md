@@ -164,3 +164,7 @@ Owner selected: date of birth, profile photo; athlete's mobile, address, neighbo
 - Handoff: link to the Claude Design project.
 
 > Seguramente te paso el link
+
+## L31 — 2026-12-26 — pwa remote
+
+> https://github.com/maoacr/latinpro-pwa.git
