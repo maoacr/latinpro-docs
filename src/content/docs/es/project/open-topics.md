@@ -10,7 +10,7 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [x] **Identidad y cuentas**: decidido en ADR-0005, ADR-0006, ADR-0007. Pendiente: canal de avisos a tutores.
 - [ ] **Negocio y usuarios**: cantidad de sedes, volumen de deportistas, ambición SaaS, roles (admin, entrenadores, padres/tutores, deportistas, jueces).
 - [ ] **Dominio**: deportistas, disciplinas (gimnasia artística vs. porras), categorías y niveles, grupos y horarios, asistencia, torneos e inscripciones, documentos.
-- [ ] **Pagos**: cuotas recurrentes, matrícula, inscripción a torneos, descuentos y becas, pasarela de pago, país y moneda, facturación electrónica.
+- [x] **Pagos**: decidido en ADR-0012, ADR-0013. Pendiente: precio de una cantidad de personalizadas que no coincide con ningún paquete (ADR-0013).
 - [ ] **Integraciones**: WhatsApp, email, calendario, federaciones o ligas, almacenamiento de multimedia.
 - [ ] **Frameworks y librerías**: framework de la PWA, backend o BaaS, librería de UI.
 - [ ] **Deploys**: hosting de `pwa` y `docs`, ambientes, CI/CD, presupuesto.

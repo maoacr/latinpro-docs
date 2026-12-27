@@ -67,3 +67,29 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 - País y moneda: Colombia, COP.
 - Las clases personalizadas las agenda el admin.
 - Recordatorios de clases: notificaciones push de la PWA.
+
+## L12 — 2026-12-26 — Pagos por transferencia y comprobante
+
+> No hay facturacion ni nada que tenga que ver con Dian, simplemente el deportista transfiere y adjunt el comprobante de  pago, el sistema notifica al Admin para que verifique o confirme los pagos y los pase a estado "Confirmado" , Todos los pagos se deben realizar los primeros 5 dias de cada mes, de ahi en adelante , el sistema enviara recordatoris de que esta pediente realizar el proceso de pago con una frecuencia configurable en dias y hora , y la persona recibira la notificacion hasta que adjunte el comprobante de pago y su esta sea "Por confirmar" o algo por el estilo porque quiere deir que ya adjunto y envio o registro un pago.
+>
+> Por el lado del admin, el sistema si guarda y relaciona la fecha en la que el deportista realiza el registro del pago, y todos los datos relacionados con la misma para desde la UI tanto del admin como del deportista poder usar esta data para informar el estado de su suscripcion , proximas clases, cantidad de clases compradas, cantidad de clases tomadas, restante de clases, periodo lectivo de la suscripcion y poder mostrar desde la UI y el diseño de la mejor manera posible la data que aporte valorsin ser redudante o confusa
+
+## L13 — 2026-12-26 — Rechazo de comprobante, asistencia, selección de plan, mora
+
+- Rechazo de comprobante: el admin rechaza con un motivo (opción recomendada).
+- Asistencia: entrenador o admin.
+- Mora: nada más, solo recordatorios.
+
+> La primera vez que la deportista ingresa al sistema, podrá ver los paquetes disponibles configurados previamente por el administrador, además de poder activar el toggle de agregar clases personalizadas y configurar la cantidad para que el mismo sistema le indique cuánto es el total de ese mes. En todos los meses, el usuario podrá cambiar de plan si así lo quiere y modificar la cantidad de clases personalizadas para el siguiente mes.
+
+## L14 — 2026-12-26 — Paquetes elegibles, precio de personalizados, agenda
+
+- Paquetes: la deportista solo ve los de su modalidad/nivel.
+- Las clases personalizadas las agenda el admin después.
+- Precio de personalizados:
+
+> El administrador previamente va a configurar el valor de cada clase adicional de personalizados, además de crear los diferentes precios por X cantidades o llamados paquetes de clases, para que a la deportista le haga ir más económico.
+
+## L15 — 2026-12-26 — Compresión, conversión y retención de archivos
+
+> creo que como se van a almacenar archivo en la DB, seria muy interesante poder tener un sistema efectivo y eficiente de compresion y conversion para los documentos .pdf e imagenes que se van a guardar en la base de datos para que sea mas eficiente el almacenamiento de los archivos ademas de que va a ser neceario guardar por ejemplo las imagenes de los comprobantes de las transferncias por muchisimo tiempo, podriamos evaluar si guardarlas por 6 mese o un año y luego borrarlas de la base de dafortma auomatica, PDF: sí, puede que necesitemos que sean más persistentes o guardarlos más tiempo, por lo menos hasta que la deportista sea dada de baja del sistema por el administrador.

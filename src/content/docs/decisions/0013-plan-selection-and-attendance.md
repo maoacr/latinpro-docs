@@ -1,0 +1,32 @@
+---
+title: 'ADR-0013: Athlete plan selection and attendance'
+description: The athlete picks her monthly package and personalized classes; coaches or the admin mark attendance.
+---
+
+- **Status**: Accepted
+- **Date**: 2026-12-26
+- **Engram**: latinpro/payments
+- **Log**: L13
+
+## Decision
+
+- On first login the athlete sees the packages previously configured by the admin and picks one.
+  She can turn on a toggle to add personalized classes and set the quantity; the system shows the total for that month.
+- Every month the athlete can change plan and personalized quantity, effective for the next month.
+  The selection carries over month to month until changed.
+- Attendance is marked and corrected by a coach or the admin. It drives classes taken and remaining
+  (unused classes are lost at month close, ADR-0009).
+
+## Resolved (log L14)
+
+- (a) The athlete only sees packages of the modality and level the admin assigned her (both modalities' packages if she holds both).
+- (b) Personalized pricing, in the owner's words:
+
+  > El administrador previamente va a configurar el valor de cada clase adicional de personalizados, además de crear los diferentes precios por X cantidades o llamados paquetes de clases, para que a la deportista le haga ir más económico.
+
+  The admin sets a unit price per additional personalized class and price tiers for X quantities (bundles) that are cheaper per class.
+- (c) Personalized classes bought become credit for the month; the admin schedules them afterwards (date, time, coach), per ADR-0010.
+
+## Open
+
+- How a quantity that matches no bundle is priced (unit price × quantity, or best bundle combination plus single classes).

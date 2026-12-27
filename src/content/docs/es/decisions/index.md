@@ -47,3 +47,5 @@ description: Resumen de una línea.
 | [0009](/es/decisions/0009-modalities-levels-packages/) | Modalidades, niveles y paquetes de clases | Aceptado |
 | [0010](/es/decisions/0010-schedules-and-reminders/) | Horarios de grupos y recordatorios de clases | Aceptado |
 | [0011](/es/decisions/0011-colombia-cop/) | País y moneda — Colombia, COP | Aceptado |
+| [0012](/es/decisions/0012-manual-payments-receipts/) | Pagos manuales por transferencia y comprobante | Aceptado |
+| [0013](/es/decisions/0013-plan-selection-and-attendance/) | Selección de plan por la deportista y asistencia | Aceptado |
