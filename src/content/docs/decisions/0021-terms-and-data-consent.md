@@ -28,6 +28,6 @@ that authorization must come from their legal representative. Guardians have no 
 ## Consequences
 
 - **Minor by default (L24):** every athlete account is created as a minor unless the admin marks it as an adult at registration.
-  No date of birth is collected for this purpose. Coach accounts are adults.
+  The date of birth is collected later, in the personal data form (ADR-0022), not at registration. Coach accounts are adults.
 - Age-based tournament categories, if needed, are decided with the tournaments topic.
 - The legal texts must be reviewed by a lawyer; this ADR defines the mechanism, not the legal content.

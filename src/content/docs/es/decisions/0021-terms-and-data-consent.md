@@ -28,6 +28,6 @@ de menores, esa autorización la da su representante legal. Los acudientes no ti
 ## Consecuencias
 
 - **Menor por defecto (L24):** toda cuenta de deportista se crea como menor de edad, salvo que el admin la marque como adulta en el alta.
-  No se pide fecha de nacimiento para esto. Las cuentas de entrenadores son de adultos.
+  La fecha de nacimiento se pide después, en el formulario de datos personales (ADR-0022), no en el alta. Las cuentas de entrenadores son de adultos.
 - Las categorías de torneo por edad, si hacen falta, se deciden con el tema de torneos.
 - Los textos legales los revisa un abogado; este ADR define el mecanismo, no el contenido legal.

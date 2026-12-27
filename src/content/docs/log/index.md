@@ -134,3 +134,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 ## L24 — 2026-12-26 — Minor by default
 
 > La academia es para niñas, principalmente menores de edad, por lo que creo que lo mejor es que, por defecto, el sistema entienda que son menores de edad cualquier persona que se inscriba en el sistema (a menos que el administrador lo que va a registrar es el caso contrario, en caso de que la persona que está creando sea un adulto).
+
+## L25 — 2026-12-26 — Personal data form after consent
+
+> No quiere decir que no necesitemos el dato de la fecha de nacimiento. Lo que pasa es que, en el primer login del deportista, luego de aceptar los términos y condiciones, lo primero que debe hacer es completar el formulario de todos los datos personales. En este caso, no hemos definido qué campos son los que vamos a solicitar, pero claramente está la fecha de nacimiento para que el sistema deduzca la edad de la deportista.
