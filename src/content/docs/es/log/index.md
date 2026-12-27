@@ -189,3 +189,11 @@ El dueño exportó el diseño a `latinpro/design/`.
 ## L35 — 2026-12-27 — IPv4 y variables de entorno
 
 > no veo el archivo .env.example en el proyecto con todas las variables que debo colocar, recuureda que la comuncacion con supabase es por el prooco; ipv4 y no ipv6
+
+## L36 — 2026-12-27 — El login tiene diseño; no se inventa nada
+
+> espera, revisa bien el artifact porque si h y un diseño para la vista de login
+>
+> cuidado con eso ,
+>
+> no estaoms invetando NADA

@@ -17,5 +17,5 @@ description: The full design system (tokens, components, screens) comes from the
 
 ## Consequences
 
-- Claude Design is the visual source of truth; when a screen is missing, the agent proposes it following the system and the owner validates it.
+- Claude Design is the visual source of truth. **Nothing is invented (L36):** no screen is implemented without its design; if a screen seems missing, the agent asks the owner for it.
 - Any design that conflicts with WCAG 2.2 AA (ADR-0026) is flagged before implementation.
