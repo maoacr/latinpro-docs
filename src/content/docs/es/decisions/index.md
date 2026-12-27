@@ -51,3 +51,4 @@ description: Resumen de una línea.
 | [0013](/es/decisions/0013-plan-selection-and-attendance/) | Selección de plan por la deportista y asistencia | Aceptado |
 | [0014](/es/decisions/0014-file-storage-retention/) | Almacenamiento, compresión y retención de archivos | Aceptado |
 | [0015](/es/decisions/0015-supabase-auth/) | Supabase Auth con login por usuario | Aceptado |
+| [0016](/es/decisions/0016-supabase-postgres/) | Postgres de Supabase como base de datos principal | Aceptado |

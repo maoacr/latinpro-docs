@@ -103,3 +103,7 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 ## L17 — 2026-12-26 — Supabase Auth y remoto de docs
 
 > tambien usaremos el modulo de Auth de Supabase, este es el remoto de /docs: git remote add origin https://github.com/maoacr/latinpro-docs.git
+
+## L18 — 2026-12-26 — Base de datos
+
+> Si, es el Postgres de Supabase

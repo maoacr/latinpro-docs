@@ -103,3 +103,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 ## L17 — 2026-12-26 — Supabase Auth and docs remote
 
 > tambien usaremos el modulo de Auth de Supabase, este es el remoto de /docs: git remote add origin https://github.com/maoacr/latinpro-docs.git
+
+## L18 — 2026-12-26 — Database
+
+> Si, es el Postgres de Supabase
