@@ -153,3 +153,7 @@ El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista
 - Calidad: Vitest + Playwright + GitHub Actions.
 - Accesibilidad: WCAG 2.2 AA.
 - Offline: también marcar asistencia sin conexión.
+
+## L29 — 2026-12-26 — Comenzó el trabajo en Claude Design
+
+> Debes saber que ya empece a trabajar con Claude Design tambien

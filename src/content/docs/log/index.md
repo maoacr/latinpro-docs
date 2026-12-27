@@ -153,3 +153,7 @@ Owner selected: date of birth, profile photo; athlete's mobile, address, neighbo
 - Quality: Vitest + Playwright + GitHub Actions.
 - Accessibility: WCAG 2.2 AA.
 - Offline: also mark attendance offline.
+
+## L29 — 2026-12-26 — Claude Design work started
+
+> Debes saber que ya empece a trabajar con Claude Design tambien
