@@ -49,3 +49,4 @@ description: Resumen de una línea.
 | [0011](/es/decisions/0011-colombia-cop/) | País y moneda — Colombia, COP | Aceptado |
 | [0012](/es/decisions/0012-manual-payments-receipts/) | Pagos manuales por transferencia y comprobante | Aceptado |
 | [0013](/es/decisions/0013-plan-selection-and-attendance/) | Selección de plan por la deportista y asistencia | Aceptado |
+| [0014](/es/decisions/0014-file-storage-retention/) | Almacenamiento, compresión y retención de archivos | Aceptado |

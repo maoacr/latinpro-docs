@@ -93,3 +93,9 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 ## L15 — 2026-12-26 — Compresión, conversión y retención de archivos
 
 > creo que como se van a almacenar archivo en la DB, seria muy interesante poder tener un sistema efectivo y eficiente de compresion y conversion para los documentos .pdf e imagenes que se van a guardar en la base de datos para que sea mas eficiente el almacenamiento de los archivos ademas de que va a ser neceario guardar por ejemplo las imagenes de los comprobantes de las transferncias por muchisimo tiempo, podriamos evaluar si guardarlas por 6 mese o un año y luego borrarlas de la base de dafortma auomatica, PDF: sí, puede que necesitemos que sean más persistentes o guardarlos más tiempo, por lo menos hasta que la deportista sea dada de baja del sistema por el administrador.
+
+## L16 — 2026-12-26 — Respuestas sobre archivos
+
+- Almacenamiento: bucket de Supabase.
+- Retención de imágenes de comprobantes: configurable por el admin, por defecto 12 meses.
+- PDF de la deportista: se borran inmediatamente cuando el admin la da de baja.
