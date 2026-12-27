@@ -55,3 +55,4 @@ description: Resumen de una línea.
 | [0017](/es/decisions/0017-vercel-deploy/) | Deploy en Vercel | Aceptado |
 | [0018](/es/decisions/0018-nextjs-app-router/) | Next.js App Router para la PWA | Aceptado |
 | [0019](/es/decisions/0019-docs-on-vercel/) | Sitio de docs desplegado en Vercel | Aceptado |
+| [0020](/es/decisions/0020-supabase-environments/) | Proyectos de Supabase separados para producción y desarrollo | Aceptado |

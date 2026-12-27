@@ -116,3 +116,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 
 - PWA framework: Next.js (App Router).
 - Docs site: Vercel too.
+
+## L21 — 2026-12-26 — Supabase environments
+
+> en Supabase tendremos dos proyectos separados, uno para produccion y otro para apuntar en entorno de desarrollo

@@ -116,3 +116,7 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 
 - Framework de la PWA: Next.js (App Router).
 - Sitio de docs: también en Vercel.
+
+## L21 — 2026-12-26 — Entornos de Supabase
+
+> en Supabase tendremos dos proyectos separados, uno para produccion y otro para apuntar en entorno de desarrollo

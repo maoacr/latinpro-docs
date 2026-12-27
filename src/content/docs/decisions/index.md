@@ -55,3 +55,4 @@ description: One-line summary.
 | [0017](/decisions/0017-vercel-deploy/) | Deploy on Vercel | Accepted |
 | [0018](/decisions/0018-nextjs-app-router/) | Next.js App Router for the PWA | Accepted |
 | [0019](/decisions/0019-docs-on-vercel/) | Docs site deployed on Vercel | Accepted |
+| [0020](/decisions/0020-supabase-environments/) | Separate Supabase projects for production and development | Accepted |
