@@ -138,3 +138,7 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 ## L25 — 2026-12-26 — Formulario de datos personales después de la autorización
 
 > No quiere decir que no necesitemos el dato de la fecha de nacimiento. Lo que pasa es que, en el primer login del deportista, luego de aceptar los términos y condiciones, lo primero que debe hacer es completar el formulario de todos los datos personales. En este caso, no hemos definido qué campos son los que vamos a solicitar, pero claramente está la fecha de nacimiento para que el sistema deduzca la edad de la deportista.
+
+## L26 — 2026-12-26 — Campos de datos personales
+
+El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista, dirección, barrio, ciudad; celular del acudiente, segundo acudiente; EPS, tipo de sangre (RH), alergias, condiciones médicas o lesiones, medicamentos, contacto de emergencia (nombre + celular). No eligió: lugar de nacimiento, nacionalidad, email, email del acudiente, colegio, grado, talla de uniforme, cómo conoció la academia.

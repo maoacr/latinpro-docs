@@ -138,3 +138,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 ## L25 — 2026-12-26 — Personal data form after consent
 
 > No quiere decir que no necesitemos el dato de la fecha de nacimiento. Lo que pasa es que, en el primer login del deportista, luego de aceptar los términos y condiciones, lo primero que debe hacer es completar el formulario de todos los datos personales. En este caso, no hemos definido qué campos son los que vamos a solicitar, pero claramente está la fecha de nacimiento para que el sistema deduzca la edad de la deportista.
+
+## L26 — 2026-12-26 — Personal data fields
+
+Owner selected: date of birth, profile photo; athlete's mobile, address, neighborhood, city; guardian's mobile, second guardian; EPS, blood type (RH), allergies, medical conditions or injuries, medications, emergency contact (name + mobile). Not selected: place of birth, nationality, email, guardian email, school, grade, uniform size, referral source.

@@ -3,10 +3,10 @@ title: 'ADR-0022: Onboarding del primer login — autorización y después datos
 description: En el primer login la deportista acepta los términos y luego debe completar su formulario de datos personales, incluida la fecha de nacimiento.
 ---
 
-- **Estado**: Aceptado (campos del formulario pendientes)
+- **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25
+- **Log**: L25, L26
 
 ## Decisión
 
@@ -17,11 +17,23 @@ El primer login de una deportista sigue este orden obligatorio:
    a partir de la cual el sistema deduce su edad.
 3. Selección de plan (ADR-0013).
 
+## Campos (log L26)
+
+| Grupo | Campo | Obligatorio |
+| --- | --- | --- |
+| Identidad | Fecha de nacimiento | Sí |
+| Identidad | Foto de perfil | No |
+| Contacto | Celular de la deportista | No (las más chicas pueden no tener) |
+| Contacto | Dirección, barrio, ciudad | Sí |
+| Acudiente | Celular del acudiente | Sí para menores |
+| Acudiente | Segundo acudiente (nombre, parentesco, celular) | No |
+| Salud | Contacto de emergencia (nombre y celular) | Sí |
+| Salud (sensible) | EPS, tipo de sangre (RH), alergias, condiciones médicas o lesiones, medicamentos | No — dato sensible |
+
 ## Consecuencias
 
 - La edad siempre se calcula a partir de la fecha de nacimiento, nunca se guarda como número.
 - Si la fecha de nacimiento indica que es adulta y la cuenta se registró como menor (o al revés), se avisa al admin para que lo revise.
-
-## Abierto
-
-- La lista de campos de datos personales.
+- Los campos de salud son datos sensibles según la Ley 1581 (art. 5-6): responderlos es opcional, la autorización (ADR-0021) debe decirlo
+  explícitamente, y el acceso queda restringido al admin y a las entrenadoras de la deportista.
+- La foto de perfil de una menor es dato personal: se guarda en privado (ADR-0014) y nunca se muestra en páginas públicas.

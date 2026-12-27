@@ -3,10 +3,10 @@ title: 'ADR-0022: First-login onboarding — consent, then personal data'
 description: On first login the athlete accepts the terms and then must complete her personal data form, including date of birth.
 ---
 
-- **Status**: Accepted (form fields pending)
+- **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25
+- **Log**: L25, L26
 
 ## Decision
 
@@ -17,11 +17,23 @@ First login of an athlete follows this mandatory order:
    from which the system derives her age.
 3. Plan selection (ADR-0013).
 
+## Fields (log L26)
+
+| Group | Field | Required |
+| --- | --- | --- |
+| Identity | Date of birth | Yes |
+| Identity | Profile photo | No |
+| Contact | Athlete's mobile phone | No (young athletes may not have one) |
+| Contact | Address, neighborhood (barrio), city | Yes |
+| Guardian | Guardian's mobile phone | Yes for minors |
+| Guardian | Second guardian (name, relationship, mobile phone) | No |
+| Health | Emergency contact (name and mobile phone) | Yes |
+| Health (sensitive) | EPS (health insurer), blood type (RH), allergies, medical conditions or injuries, medications | No — sensitive data |
+
 ## Consequences
 
 - Age is always derived from the date of birth, never stored as a number.
 - If the date of birth shows an adult while the account was registered as a minor (or the opposite), the admin is alerted to review it.
-
-## Open
-
-- The list of personal data fields.
+- Health fields are sensitive data under Law 1581 (art. 5-6): answering them is optional, the consent (ADR-0021) must state it explicitly,
+  and access is restricted to the admin and the athlete's coaches.
+- The profile photo of a minor is personal data: it is stored privately (ADR-0014) and never shown on public pages.
