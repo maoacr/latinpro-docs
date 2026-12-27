@@ -120,3 +120,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 ## L21 — 2026-12-26 — Supabase environments
 
 > en Supabase tendremos dos proyectos separados, uno para produccion y otro para apuntar en entorno de desarrollo
+
+## L22 — 2026-12-26 — Terms and conditions on first login
+
+> Creo que, para solucionar el punto número 4, cuando identifiquemos que el usuario está haciendo el primer login apenas entra y se registra, lo primero que va a haber después de hacer login es un pop-up o modal que se llame "Términos y Condiciones", donde tenga que hacerle el check y aceptar, para que, de esta manera, en la base de datos quede registrado con fecha y hora el momento en el que la persona encargada de esa cuenta haya aceptado todos estos términos.
