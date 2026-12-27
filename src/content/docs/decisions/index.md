@@ -59,3 +59,9 @@ description: One-line summary.
 | [0021](/decisions/0021-terms-and-data-consent/) | Terms and data-processing consent on first login | Accepted |
 | [0022](/decisions/0022-first-login-onboarding/) | First-login onboarding — consent, then personal data | Accepted |
 | [0023](/decisions/0023-phase-1-scope/) | Phase 1 scope | Accepted |
+| [0024](/decisions/0024-tailwind-shadcn/) | Tailwind CSS and shadcn/ui | Accepted |
+| [0025](/decisions/0025-testing-and-ci/) | Testing strategy and CI | Accepted |
+| [0026](/decisions/0026-accessibility-wcag-aa/) | Accessibility: WCAG 2.2 AA | Accepted |
+| [0027](/decisions/0027-offline-support/) | Offline support | Accepted |
+| [0028](/decisions/0028-scheduled-jobs/) | Scheduled jobs with Supabase pg_cron | Accepted |
+| [0029](/decisions/0029-landing-seo/) | Landing page SEO | Accepted |

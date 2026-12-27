@@ -15,15 +15,16 @@ Each topic moves out of this list once it has an accepted ADR.
 - [x] **Files**: ADR-0014.
 - [x] **Backend, framework, deploys, environments**: ADR-0016, 0017, 0018, 0019, 0020.
 - [x] **Privacy and consent**: ADR-0011, 0021, 0022.
+- [x] **UI library and design system**: ADR-0024.
+- [x] **Quality**: ADR-0025.
+- [x] **Accessibility**: ADR-0026.
+- [x] **Offline**: ADR-0027.
+- [x] **Scheduled jobs**: ADR-0028.
+- [x] **SEO**: ADR-0029.
 
 ## Open (phase 1)
 
-- [ ] **UI library and design system** (landing designed in Claude Design).
-- [ ] **Quality**: testing strategy, CI/CD, code conventions.
-- [ ] **Accessibility**: target WCAG level.
-- [ ] **SEO**: landing page.
-- [ ] **Offline**: what must work without connectivity.
-- [ ] **Scheduled jobs**: pg_cron, Edge Functions, or Vercel Cron.
+- [ ] `pwa` repository remote (owner creates it).
 - [ ] Pricing of a personalized quantity that matches no bundle (ADR-0013).
 
 ## Phase 2

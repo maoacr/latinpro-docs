@@ -146,3 +146,10 @@ Owner selected: date of birth, profile photo; athlete's mobile, address, neighbo
 ## L27 — 2026-12-26 — Events to phase 2
 
 > creo que esto de los eventos lo podriamos dejjar para una segunda fase y nos concentramos en hacer de manera optimizada este alcance que llevamos
+
+## L28 — 2026-12-26 — Phase 1 technical choices
+
+- UI: Tailwind CSS + shadcn/ui.
+- Quality: Vitest + Playwright + GitHub Actions.
+- Accessibility: WCAG 2.2 AA.
+- Offline: also mark attendance offline.

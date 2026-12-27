@@ -146,3 +146,10 @@ El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista
 ## L27 — 2026-12-26 — Eventos a la fase 2
 
 > creo que esto de los eventos lo podriamos dejjar para una segunda fase y nos concentramos en hacer de manera optimizada este alcance que llevamos
+
+## L28 — 2026-12-26 — Decisiones técnicas de la fase 1
+
+- UI: Tailwind CSS + shadcn/ui.
+- Calidad: Vitest + Playwright + GitHub Actions.
+- Accesibilidad: WCAG 2.2 AA.
+- Offline: también marcar asistencia sin conexión.

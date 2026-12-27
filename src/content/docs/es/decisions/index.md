@@ -59,3 +59,9 @@ description: Resumen de una línea.
 | [0021](/es/decisions/0021-terms-and-data-consent/) | Términos y autorización de datos en el primer login | Aceptado |
 | [0022](/es/decisions/0022-first-login-onboarding/) | Onboarding del primer login — autorización y después datos personales | Aceptado |
 | [0023](/es/decisions/0023-phase-1-scope/) | Alcance de la fase 1 | Aceptado |
+| [0024](/es/decisions/0024-tailwind-shadcn/) | Tailwind CSS y shadcn/ui | Aceptado |
+| [0025](/es/decisions/0025-testing-and-ci/) | Estrategia de pruebas y CI | Aceptado |
+| [0026](/es/decisions/0026-accessibility-wcag-aa/) | Accesibilidad: WCAG 2.2 AA | Aceptado |
+| [0027](/es/decisions/0027-offline-support/) | Soporte sin conexión | Aceptado |
+| [0028](/es/decisions/0028-scheduled-jobs/) | Tareas programadas con pg_cron de Supabase | Aceptado |
+| [0029](/es/decisions/0029-landing-seo/) | SEO de la landing | Aceptado |

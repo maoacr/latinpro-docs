@@ -1,0 +1,25 @@
+---
+title: 'ADR-0028: Tareas programadas con pg_cron de Supabase'
+description: pg_cron de Supabase ejecuta tareas cada hora que llaman route handlers protegidos de Next.js mediante pg_net.
+---
+
+- **Estado**: Aceptado
+- **Fecha**: 2026-12-26
+- **Engram**: latinpro/stack
+- **Log**: — (decisión técnica)
+
+## Contexto
+
+- Los recordatorios de pago necesitan días y hora configurables por el admin (ADR-0012).
+- La retención de archivos necesita borrado periódico (ADR-0014).
+- El cron de Vercel Hobby se ejecuta como máximo una vez al día.
+
+## Decisión
+
+**pg_cron de Supabase** programa tareas cada hora y usa **pg_net** para llamar route handlers protegidos de Next.js (secreto compartido) que envían los recordatorios Web Push y borran los archivos vencidos.
+
+## Consecuencias
+
+- La lógica de las tareas vive en una sola base de código.
+- Las tareas son idempotentes.
+- Cada ejecución queda registrada.
