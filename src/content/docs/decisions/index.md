@@ -65,3 +65,4 @@ description: One-line summary.
 | [0027](/decisions/0027-offline-support/) | Offline support | Accepted |
 | [0028](/decisions/0028-scheduled-jobs/) | Scheduled jobs with Supabase pg_cron | Accepted |
 | [0029](/decisions/0029-landing-seo/) | Landing page SEO | Accepted |
+| [0030](/decisions/0030-claude-design-system/) | Design system from Claude Design | Accepted (link pending) |

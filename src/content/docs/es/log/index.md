@@ -157,3 +157,10 @@ El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista
 ## L29 — 2026-12-26 — Comenzó el trabajo en Claude Design
 
 > Debes saber que ya empece a trabajar con Claude Design tambien
+
+## L30 — 2026-12-26 — Alcance y entrega de Claude Design
+
+- Alcance: sistema de diseño completo.
+- Entrega: link al proyecto de Claude Design.
+
+> Seguramente te paso el link

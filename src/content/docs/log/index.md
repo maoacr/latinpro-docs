@@ -157,3 +157,10 @@ Owner selected: date of birth, profile photo; athlete's mobile, address, neighbo
 ## L29 — 2026-12-26 — Claude Design work started
 
 > Debes saber que ya empece a trabajar con Claude Design tambien
+
+## L30 — 2026-12-26 — Claude Design scope and handoff
+
+- Scope: complete design system.
+- Handoff: link to the Claude Design project.
+
+> Seguramente te paso el link

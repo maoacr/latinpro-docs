@@ -1,0 +1,20 @@
+---
+title: 'ADR-0030: Sistema de diseño desde Claude Design'
+description: El sistema de diseño completo (tokens, componentes, pantallas) sale del proyecto del dueño en Claude Design.
+---
+
+- **Estado**: Aceptado (link del proyecto pendiente)
+- **Fecha**: 2026-12-26
+- **Engram**: latinpro/design
+- **Log**: L29, L30
+
+## Decisión
+
+- El dueño diseña el **sistema de diseño completo** en Claude Design: colores, tipografía, componentes y pantallas (landing y app).
+- El diseño se entrega como **link al proyecto de Claude Design**.
+- Se implementa en `pwa` con Tailwind CSS y shadcn/ui (ADR-0024): los tokens van una sola vez al tema de Tailwind y los componentes adaptan shadcn/ui.
+
+## Consecuencias
+
+- Claude Design es la fuente de verdad visual; si falta una pantalla, el agente la propone siguiendo el sistema y el dueño la valida.
+- Cualquier diseño que choque con WCAG 2.2 AA (ADR-0026) se señala antes de implementarlo.
