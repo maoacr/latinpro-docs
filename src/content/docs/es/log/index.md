@@ -107,3 +107,7 @@ Cuando se acaban las letras del segundo apellido, o no hay segundo apellido: suf
 ## L18 — 2026-12-26 — Base de datos
 
 > Si, es el Postgres de Supabase
+
+## L19 — 2026-12-26 — Despliegue
+
+> el despliegue lo vamos a hacer en vercel

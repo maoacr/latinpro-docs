@@ -107,3 +107,7 @@ When second-surname letters run out, or there is no second surname: numeric suff
 ## L18 — 2026-12-26 — Database
 
 > Si, es el Postgres de Supabase
+
+## L19 — 2026-12-26 — Deploy
+
+> el despliegue lo vamos a hacer en vercel

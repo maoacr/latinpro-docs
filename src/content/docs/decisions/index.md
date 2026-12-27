@@ -52,3 +52,4 @@ description: One-line summary.
 | [0014](/decisions/0014-file-storage-retention/) | File storage, compression, and retention | Accepted |
 | [0015](/decisions/0015-supabase-auth/) | Supabase Auth with username login | Accepted |
 | [0016](/decisions/0016-supabase-postgres/) | Supabase Postgres as the primary database | Accepted |
+| [0017](/decisions/0017-vercel-deploy/) | Deploy on Vercel | Accepted |
