@@ -197,3 +197,13 @@ Owner exported the design to `latinpro/design/`.
 > cuidado con eso ,
 >
 > no estaoms invetando NADA
+
+## L37 — 2026-12-27 — Login design adjustments
+
+Design export now includes "Login · móvil", "Login · tablet", "Login · escritorio".
+
+> hay tres, se llama login movil, tablet  y escritorio
+
+- Login with **Usuario** as decided (ADR-0006), not email.
+- "¿Olvidaste tu contraseña?" opens the academy WhatsApp.
+- Keep the desktop text mentioning "tus torneos".
