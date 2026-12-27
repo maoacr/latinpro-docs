@@ -172,3 +172,16 @@ El dueño eligió: fecha de nacimiento, foto de perfil; celular de la deportista
 ## L32 — 2026-12-27 — Link de diseño, mobile-first
 
 > el diseño que debe ser mobilefirst esta en https://claude.ai/artifact/MUMyuKapq1qwzUdhghEBhH#page-dcb81aee8d83, aqui encuentras mobile y desktop
+
+## L33 — 2026-12-27 — Export del diseño y stack reconfirmado
+
+El dueño exportó el diseño a `latinpro/design/`.
+
+> recuerda todas las directrices del proyecto y desiciones, vamos con tailwind y Shadcn
+
+## L34 — 2026-12-27 — Ajustes al diseño
+
+- Colores de texto: variantes claras solo para texto.
+- Bordes de campos: borde más claro solo en campos de formulario.
+- Interruptor "Recordatorios por WhatsApp": quitarlo; recordatorios solo por push.
+- "Torneos" en la barra inferior: mostrarlo como "Próximamente".

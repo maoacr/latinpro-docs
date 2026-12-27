@@ -172,3 +172,16 @@ Owner selected: date of birth, profile photo; athlete's mobile, address, neighbo
 ## L32 — 2026-12-27 — Design link, mobile-first
 
 > el diseño que debe ser mobilefirst esta en https://claude.ai/artifact/MUMyuKapq1qwzUdhghEBhH#page-dcb81aee8d83, aqui encuentras mobile y desktop
+
+## L33 — 2026-12-27 — Design export and stack reconfirmed
+
+Owner exported the design to `latinpro/design/`.
+
+> recuerda todas las directrices del proyecto y desiciones, vamos con tailwind y Shadcn
+
+## L34 — 2026-12-27 — Design adjustments
+
+- Text colors: lighter variants only for text.
+- Field borders: lighter border only on form fields.
+- "Recordatorios por WhatsApp" switch: remove; reminders only by push.
+- "Torneos" in the bottom bar: show as "Próximamente".
