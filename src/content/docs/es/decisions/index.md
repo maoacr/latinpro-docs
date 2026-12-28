@@ -70,3 +70,4 @@ description: Resumen de una línea.
 | [0032](/es/decisions/0032-supabase-ipv4/) | Conexiones a Supabase por IPv4 | Aceptado |
 | [0033](/es/decisions/0033-athlete-documents/) | Módulo de documentos de la deportista | Aceptado (tipos pendientes) |
 | [0034](/es/decisions/0034-bre-b-transfer-key/) | Llave Bre-B para transferencias | Aceptado |
+| [0035](/es/decisions/0035-my-account-module/) | Módulo "Mi cuenta" para cada rol | Aceptado |

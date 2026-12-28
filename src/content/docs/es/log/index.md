@@ -231,3 +231,7 @@ Registrado en [Brief de diseño](/es/project/design-brief/).
 ## L42 — 2026-12-27 — Varias llaves Bre-B
 
 > ademas de que el admin podra agregar o eliminar una o mas laves al sistema cuando quiera
+
+## L43 — 2026-12-27 — Módulo Mi cuenta
+
+> cada rol tiene el modulo de los datos de su propia cuenta para administrar su informacion personal

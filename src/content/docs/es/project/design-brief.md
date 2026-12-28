@@ -54,7 +54,7 @@ Brief para pegar en Claude Design. Fuente: ADRs de la fase 1 (ADR-0023). Ya dise
    - Entrenador: Inicio · Asistencia · Deportistas · Agenda
    - Admin: Inicio · Deportistas · Pagos · Horarios · Más
 3. **"Más" (admin, móvil):** Entrenadores, Paquetes, Personalizados, Asistencia, Configuración.
-4. **Menú de usuario:** nombre, rol, "Mi perfil", "Cerrar sesión" → modal de confirmación.
+4. **Menú de usuario:** nombre, rol, "Mi cuenta", "Cerrar sesión" → modal de confirmación.
 5. **Páginas de sistema:** 404, error general (500), sin conexión, sesión expirada ("Tu sesión terminó, ingresa de nuevo").
 
 ## 2. Login (ya diseñado: agregar estados)
@@ -138,11 +138,15 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 - Cambio programado visible con opción "Cancelar cambio" (modal de confirmación).
 - Éxito: toast "Tu plan cambia el 1 de {mes}".
 
-### 4.5 Mi perfil
+### 4.5 Mi cuenta
 
-- Datos en modo lectura, foto, usuario visible.
-- Nota "Para cambiar tus datos, escríbele a la academia".
-- Estado de notificaciones con "Activar".
+Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
+
+- **Ver y editar** sus datos personales por secciones (identidad, contacto, acudiente y emergencia para deportistas, salud opcional), cada una con "Editar" en un sheet o formulario, "Guardar" y "Cancelar".
+- **Foto de perfil:** cambiar (cámara o galería, recorte) y quitar (modal de confirmación).
+- **Usuario y contraseña:** visibles como solo lectura con la nota "Tu usuario y contraseña los gestiona la academia" (ADR-0006, ADR-0007).
+- **Notificaciones:** estado del permiso y "Activar".
+- Casos: validación por campo, error del servidor, "¿Salir sin guardar?", éxito con toast "Datos actualizados"; si cambia la fecha de nacimiento y no coincide con la marca de menor, aviso "La academia revisará este cambio".
 
 ### 4.6 Documentos (ADR-0033)
 
@@ -172,6 +176,10 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 
 - Lista con búsqueda; ficha con datos, plan, asistencia.
 - Sección de salud visible solo con permiso; para quien no lo tiene: "Información restringida".
+
+### 5.5 Mi cuenta
+
+Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 5.4 Agenda
 
@@ -234,6 +242,10 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 ### 6.9 Asistencia
 
 - Consultar y corregir por clase o por deportista; registro de quién cambió qué.
+
+### 6.11 Mi cuenta
+
+Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 6.10 Configuración
 

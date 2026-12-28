@@ -54,7 +54,7 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). Already desi
    - Coach: Inicio · Asistencia · Deportistas · Agenda — Home · Attendance · Athletes · Schedule
    - Admin: Inicio · Deportistas · Pagos · Horarios · Más — Home · Athletes · Payments · Timetables · More
 3. **"Más" (More; admin, mobile):** Entrenadores, Paquetes, Personalizados, Asistencia, Configuración (Coaches, Packages, Private classes, Attendance, Settings).
-4. **User menu:** name, role, "Mi perfil" (My profile), "Cerrar sesión" (Sign out) → confirmation modal.
+4. **User menu:** name, role, "Mi cuenta" (My profile), "Cerrar sesión" (Sign out) → confirmation modal.
 5. **System pages:** 404, general error (500), offline, session expired ("Tu sesión terminó, ingresa de nuevo" — Your session ended, sign in again).
 
 ## 2. Login (already designed: add states)
@@ -138,11 +138,15 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 - Scheduled change visible with a "Cancelar cambio" (Cancel change) option (confirmation modal).
 - Success: toast "Tu plan cambia el 1 de {mes}" (Your plan changes on the 1st of {month}).
 
-### 4.5 My profile
+### 4.5 My account
 
-- Read-only data, photo, visible username.
-- Note "Para cambiar tus datos, escríbele a la academia" (To change your data, message the academy).
-- Notification status with "Activar" (Enable).
+**"Mi cuenta"** (My account) module (ADR-0035), the same for athlete, coach and admin:
+
+- **View and edit** own personal data by section (identity, contact, guardian and emergency for athletes, optional health), each with "Editar" in a sheet or form, "Guardar" and "Cancelar".
+- **Profile photo:** change (camera or gallery, crop) and remove (confirmation modal).
+- **Username and password:** shown read-only with the note "Tu usuario y contraseña los gestiona la academia" (ADR-0006, ADR-0007).
+- **Notifications:** permission status and "Activar".
+- Cases: per-field validation, server error, "¿Salir sin guardar?", success toast "Datos actualizados"; if the date of birth changes and no longer matches the minor flag, notice "La academia revisará este cambio".
 
 ### 4.6 Documents (ADR-0033)
 
@@ -172,6 +176,10 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 - List with search; profile with data, plan, attendance.
 - Health section visible only with permission; for those without it: "Información restringida" (Restricted information).
+
+### 5.5 My account
+
+Same module as 4.5 (no guardian or health sections).
 
 ### 5.4 Schedule
 
@@ -234,6 +242,10 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 ### 6.9 Attendance
 
 - View and correct by class or by athlete; log of who changed what.
+
+### 6.11 My account
+
+Same module as 4.5 (no guardian or health sections).
 
 ### 6.10 Settings
 

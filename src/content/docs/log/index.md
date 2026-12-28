@@ -231,3 +231,7 @@ Recorded in [Design brief](/project/design-brief/).
 ## L42 — 2026-12-27 — Multiple Bre-B keys
 
 > ademas de que el admin podra agregar o eliminar una o mas laves al sistema cuando quiera
+
+## L43 — 2026-12-27 — My account module
+
+> cada rol tiene el modulo de los datos de su propia cuenta para administrar su informacion personal

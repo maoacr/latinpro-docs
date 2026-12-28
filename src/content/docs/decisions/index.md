@@ -70,3 +70,4 @@ description: One-line summary.
 | [0032](/decisions/0032-supabase-ipv4/) | Supabase connections over IPv4 | Accepted |
 | [0033](/decisions/0033-athlete-documents/) | Athlete documents module | Accepted (types pending) |
 | [0034](/decisions/0034-bre-b-transfer-key/) | Bre-B transfer key | Accepted |
+| [0035](/decisions/0035-my-account-module/) | "My account" module for every role | Accepted |
