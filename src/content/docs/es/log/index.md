@@ -333,3 +333,11 @@ Preguntas: ¿varios grupos con la misma disciplina, modalidad y nivel (distintas
 > si
 
 Confirmado: la fecha de aplicación puede ser pasada (registro retroactivo) o futura (cambio programado).
+
+## L55 — 2026-12-28 — Pantalla "Más" del admin y móvil de entrenadora/deportista
+
+> 1, si, usa esa lista.
+> 2. si
+
+- "Más" del admin en móvil abre la lista de "Estructura movil mas" (Entrenadores, Paquetes, Personalizados, Documentos, Asistencia, Configuración, Mi cuenta, Cerrar sesión).
+- Entrenadora y deportista en móvil siguen sus pantallas "Entrenador/Deportista · movil · …" (encabezado con ícono, avatar, barra con pastilla azul), igual que el admin.

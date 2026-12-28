@@ -333,3 +333,11 @@ Questions: several groups with the same discipline, modality and level (differen
 > si
 
 Confirmed: the effective date may be in the past (backdating) or the future (scheduled change).
+
+## L55 — 2026-12-28 — Admin "Más" screen and coach/athlete mobile
+
+> 1, si, usa esa lista.
+> 2. si
+
+- Admin mobile "Más" opens the "Estructura movil mas" list (Entrenadores, Paquetes, Personalizados, Documentos, Asistencia, Configuración, Mi cuenta, Cerrar sesión).
+- Coach and athlete mobile follow their "Entrenador/Deportista · movil · …" boards (icon header, avatar, inset bar with blue pill), like admin.
