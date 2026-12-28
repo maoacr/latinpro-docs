@@ -227,3 +227,7 @@ Registrado en [Brief de diseño](/es/project/design-brief/).
 ## L41 — 2026-12-27 — Ícono de copiar para la llave Bre-B
 
 > el sistema lo debe mostrar con el icono de copy para facilitar  un poco la accion
+
+## L42 — 2026-12-27 — Varias llaves Bre-B
+
+> ademas de que el admin podra agregar o eliminar una o mas laves al sistema cuando quiera

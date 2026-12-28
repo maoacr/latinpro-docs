@@ -124,7 +124,7 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 
 ### 4.3 Pagos
 
-- **Mes actual:** total con desglose (paquete + personalizados), **llave Bre-B `@3232940600`** con **ícono de copiar** al lado (al tocarlo: el ícono pasa a check y toast "Llave copiada"; ADR-0034), fecha límite, estado.
+- **Mes actual:** total con desglose (paquete + personalizados), **llaves Bre-B activas** (una o varias, cada una con su etiqueta) con **ícono de copiar** al lado (al tocarlo: el ícono pasa a check y toast "Llave copiada"; ADR-0034), fecha límite, estado.
 - **Subir comprobante:** cámara o archivo → vista previa → compresión → subida con progreso → éxito "Comprobante enviado. Queda Por confirmar".
   - Errores: formato no soportado, archivo muy pesado, falló la subida ("Reintentar"), sin conexión, ya existe un comprobante por confirmar.
   - Modal "¿Reemplazar comprobante?" si sube otro mientras está por confirmar.
@@ -239,7 +239,7 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 
 - **Recordatorios de pago:** cada cuántos días y a qué hora.
 - **Retención de comprobantes:** meses (por defecto 12).
-- **Llave Bre-B** que ve la deportista (inicial `@3232940600`).
+- **Llaves Bre-B:** lista de llaves (etiqueta opcional + llave); **agregar** (formulario con validación de formato y llave duplicada) y **eliminar** una o varias (modal de confirmación); no se puede eliminar la última (mensaje explicativo); éxito y error. Inicial `@3232940600`.
 - **Términos y política:** versión vigente, publicar nueva versión (modal: "Todas las usuarias deberán aceptarla de nuevo").
 - Cada sección con guardar, éxito y error.
 

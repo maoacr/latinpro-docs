@@ -227,3 +227,7 @@ Recorded in [Design brief](/project/design-brief/).
 ## L41 — 2026-12-27 — Copy icon for the Bre-B key
 
 > el sistema lo debe mostrar con el icono de copy para facilitar  un poco la accion
+
+## L42 — 2026-12-27 — Multiple Bre-B keys
+
+> ademas de que el admin podra agregar o eliminar una o mas laves al sistema cuando quiera

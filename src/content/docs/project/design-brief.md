@@ -124,7 +124,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 4.3 Payments
 
-- **Current month:** total with breakdown (package + private classes), **Bre-B key `@3232940600`** with a **copy icon** next to it (on tap: icon turns into a check and a "Llave copiada" toast; ADR-0034), due date, status.
+- **Current month:** total with breakdown (package + private classes), **active Bre-B keys** (one or several, each with its label) with a **copy icon** next to it (on tap: icon turns into a check and a "Llave copiada" toast; ADR-0034), due date, status.
 - **Upload receipt:** camera or file → preview → compression → upload with progress → success "Comprobante enviado. Queda Por confirmar" (Receipt sent. It is now Awaiting confirmation).
   - Errors: unsupported format, file too large, upload failed ("Reintentar" — Retry), offline, a receipt awaiting confirmation already exists.
   - Modal "¿Reemplazar comprobante?" (Replace receipt?) if she uploads another while one is awaiting confirmation.
@@ -239,7 +239,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 - **Payment reminders:** how many days apart and at what time.
 - **Receipt retention:** months (default 12).
-- **Bre-B key** shown to the athlete (initially `@3232940600`).
+- **Bre-B keys:** list of keys (optional label + key); **add** (form validating format and duplicate key) and **delete** one or several (confirmation modal); the last key cannot be deleted (explanatory message); success and error. Initial `@3232940600`.
 - **Terms and policy:** current version, publish new version (modal: "Todas las usuarias deberán aceptarla de nuevo" — All users will have to accept it again).
 - Each section with save, success, and error.
 
