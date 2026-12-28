@@ -69,3 +69,4 @@ description: One-line summary.
 | [0031](/decisions/0031-design-system-adjustments/) | Design system tokens and adjustments | Accepted |
 | [0032](/decisions/0032-supabase-ipv4/) | Supabase connections over IPv4 | Accepted |
 | [0033](/decisions/0033-athlete-documents/) | Athlete documents module | Accepted (types pending) |
+| [0034](/decisions/0034-bre-b-transfer-key/) | Bre-B transfer key | Accepted |

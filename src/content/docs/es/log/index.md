@@ -219,3 +219,7 @@ Registrado en [Brief de diseño](/es/project/design-brief/).
 ## L39 — 2026-12-27 — Documentos de la deportista
 
 > Los documentos del deprtista los sube o se suben desde el prefil del deportista en una seccion o modulo llamado documentos, pero claro el admin tambien tendra la facultad de subir o eliminar uno o todos los documentos de alguien o de todos con confirmacion de la accion siempre claro
+
+## L40 — 2026-12-27 — Llave Bre-B
+
+> la llave para la transferencia es del sistema Bre-B : @3232940600
