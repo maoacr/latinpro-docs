@@ -144,6 +144,14 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 - Nota "Para cambiar tus datos, escríbele a la academia".
 - Estado de notificaciones con "Activar".
 
+### 4.6 Documentos (ADR-0033)
+
+- Sección **"Documentos"** del perfil: lista de documentos (nombre, tipo, fecha de subida, tamaño) con "Ver".
+- **Subir documento:** elegir PDF o foto → vista previa → compresión → progreso → éxito "Documento subido".
+  - Errores: formato no soportado, archivo muy pesado, falló la subida ("Reintentar"), sin conexión.
+  - Modal "¿Reemplazar documento?" si ya existe uno del mismo tipo.
+- Vacío: "Aún no subiste documentos" con "Subir documento".
+
 ## 5. Entrenador
 
 ### 5.1 Inicio
@@ -185,6 +193,7 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 - **Ficha de la deportista** con pestañas: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (versión, fecha, acudiente).
   - **Cambiar nivel o modalidad:** modal con nivel actual → nuevo, confirmación y toast.
   - **Editar datos:** formulario con "¿Salir sin guardar?".
+  - **Pestaña Documentos:** subir documento a la deportista, ver, **eliminar uno** (modal de confirmación) y **eliminar todos los de la deportista** (modal destructivo con confirmación escrita); éxito y error para cada acción.
 - **Dar de baja:** modal destructivo "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer." escribiendo el nombre para confirmar; éxito y estado "Inactiva".
 
 ### 6.3 Entrenadores
@@ -217,11 +226,16 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 - Filtros por mes y estado; vencidos después del día 5; historial de cada pago.
 - Vacío: "No hay pagos por confirmar".
 
-### 6.8 Asistencia
+### 6.8 Documentos de todas las deportistas
+
+- Vista global de documentos con filtros (deportista, tipo, fecha).
+- **Eliminar todos los documentos de todas las deportistas:** modal destructivo que muestra la cantidad ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") y pide escribir "ELIMINAR"; progreso y resultado (éxito, error parcial con detalle).
+
+### 6.9 Asistencia
 
 - Consultar y corregir por clase o por deportista; registro de quién cambió qué.
 
-### 6.9 Configuración
+### 6.10 Configuración
 
 - **Recordatorios de pago:** cada cuántos días y a qué hora.
 - **Retención de comprobantes:** meses (por defecto 12).
@@ -253,4 +267,4 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 ## Pendiente de definir antes de diseñar
 
 - **Datos bancarios:** qué se muestra para la transferencia (banco, número de cuenta, Nequi o Daviplata).
-- **PDFs de la deportista:** qué documentos se suben y quién los sube.
+- **Tipos de documento** (por ejemplo apto médico, copia del documento) y si la deportista puede borrar los suyos. Quién los sube ya está definido (ADR-0033).

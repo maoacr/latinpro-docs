@@ -68,3 +68,4 @@ description: Resumen de una línea.
 | [0030](/es/decisions/0030-claude-design-system/) | Sistema de diseño desde Claude Design | Aceptado |
 | [0031](/es/decisions/0031-design-system-adjustments/) | Tokens del sistema de diseño y ajustes | Aceptado |
 | [0032](/es/decisions/0032-supabase-ipv4/) | Conexiones a Supabase por IPv4 | Aceptado |
+| [0033](/es/decisions/0033-athlete-documents/) | Módulo de documentos de la deportista | Aceptado (tipos pendientes) |

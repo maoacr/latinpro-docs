@@ -144,6 +144,14 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 - Note "Para cambiar tus datos, escríbele a la academia" (To change your data, message the academy).
 - Notification status with "Activar" (Enable).
 
+### 4.6 Documents (ADR-0033)
+
+- **"Documentos"** section of the profile: list of documents (name, type, upload date, size) with "Ver" (View).
+- **Upload document:** pick a PDF or photo → preview → compression → progress → success "Documento subido" (Document uploaded).
+  - Errors: unsupported format, file too large, upload failed ("Reintentar"), offline.
+  - "¿Reemplazar documento?" (Replace document?) modal when one of the same type already exists.
+- Empty: "Aún no subiste documentos" with "Subir documento".
+
 ## 5. Coach
 
 ### 5.1 Home
@@ -185,6 +193,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 - **Athlete profile** with tabs: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (Data · Plan and level · Payments · Attendance · Private classes · Accepted terms — version, date, guardian).
   - **Change level or modality:** modal with current level → new, confirmation and toast.
   - **Edit data:** form with "¿Salir sin guardar?" (Leave without saving?).
+  - **Documents tab:** upload a document for the athlete, view, **delete one** (confirmation modal) and **delete all of the athlete's documents** (destructive modal with typed confirmation); success and error for each action.
 - **Deactivate:** destructive modal "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer." (Her documents will be deleted immediately. This action cannot be undone.) typing the name to confirm; success and "Inactiva" (Inactive) status.
 
 ### 6.3 Coaches
@@ -217,11 +226,16 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 - Filters by month and status; overdue after the 5th; history of each payment.
 - Empty: "No hay pagos por confirmar" (No payments awaiting confirmation).
 
-### 6.8 Attendance
+### 6.8 All athletes' documents
+
+- Global documents view with filters (athlete, type, date).
+- **Delete all documents of all athletes:** destructive modal showing the count ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") and asking to type "ELIMINAR"; progress and result (success, partial error with details).
+
+### 6.9 Attendance
 
 - View and correct by class or by athlete; log of who changed what.
 
-### 6.9 Settings
+### 6.10 Settings
 
 - **Payment reminders:** how many days apart and at what time.
 - **Receipt retention:** months (default 12).
@@ -253,4 +267,4 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 ## To define before designing
 
 - **Bank details:** what is shown for the transfer (bank, account number, Nequi or Daviplata).
-- **Athlete PDFs:** which documents are uploaded and who uploads them.
+- **Document types** (e.g. medical certificate, ID copy) and whether the athlete can delete her own. Who uploads them is defined (ADR-0033).
