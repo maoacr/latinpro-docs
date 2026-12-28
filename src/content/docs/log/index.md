@@ -235,3 +235,9 @@ Recorded in [Design brief](/project/design-brief/).
 ## L43 — 2026-12-27 — My account module
 
 > cada rol tiene el modulo de los datos de su propia cuenta para administrar su informacion personal
+
+## L44 — 2026-12-27 — Production domain
+
+> En este caso, cual seria el  NEXT_PUBLIC_SITE_URL=  teniendo en cuenta que debe funcionar en el localhost y ademas en produccion dentro del dominio https://somoslatinpro.com/login
+
+Production domain: `https://somoslatinpro.com` (login at `/login`). Dev Supabase project: `latin-dev`.
