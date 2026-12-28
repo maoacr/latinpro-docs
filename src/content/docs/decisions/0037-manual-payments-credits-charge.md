@@ -1,0 +1,27 @@
+---
+title: 'ADR-0037: Manual payments, personalized-class credits and monthly charge'
+description: Admin may confirm a payment without a receipt with a warning and audit; only the admin cancels classes and cancellation returns the credit; the monthly charge is created on day 1.
+---
+
+- **Status**: Accepted
+- **Date**: 2026-12-28
+- **Engram**: latinpro/payments
+- **Log**: L51
+
+## Decision
+
+**Manual payment.** The admin can register a payment without a receipt (e.g. cash). The payment is marked as **manual**, the UI shows a
+visible warning that no receipt was received from the athlete, and the audit log records who registered it, when, and why.
+
+**Personalized-class credits.**
+
+- Only the **admin** can cancel a scheduled class (group or personalized), with a **required reason** that is recorded.
+- Cancelling returns the credit of each affected personalized class, and every affected athlete is notified (Web Push and notifications center).
+- A class lost because the athlete did not attend does **not** return the credit.
+- Counters: bought = scheduled + available; taken = classes held with attendance recorded.
+
+**Monthly charge.** On day 1 of each month the system creates each athlete's charge from her plan in force (package + personalized quantity), with the price frozen (ADR-0009).
+
+## Open
+
+- Whether a credit returned near month close carries over or is lost with the month (ADR-0009 says unused classes are lost).

@@ -72,3 +72,4 @@ description: One-line summary.
 | [0034](/decisions/0034-bre-b-transfer-key/) | Bre-B transfer key | Accepted |
 | [0035](/decisions/0035-my-account-module/) | "My account" module for every role | Accepted |
 | [0036](/decisions/0036-design-review-decisions/) | Decisions from the management design review | Accepted |
+| [0037](/decisions/0037-manual-payments-credits-charge/) | Manual payments, personalized-class credits and monthly charge | Accepted |

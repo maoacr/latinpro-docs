@@ -72,3 +72,4 @@ description: Resumen de una línea.
 | [0034](/es/decisions/0034-bre-b-transfer-key/) | Llave Bre-B para transferencias | Aceptado |
 | [0035](/es/decisions/0035-my-account-module/) | Módulo "Mi cuenta" para cada rol | Aceptado |
 | [0036](/es/decisions/0036-design-review-decisions/) | Decisiones de la revisión del diseño de gestión | Aceptado |
+| [0037](/es/decisions/0037-manual-payments-credits-charge/) | Pagos manuales, créditos de personalizados y cobro mensual | Aceptado |

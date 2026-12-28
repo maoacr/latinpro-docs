@@ -304,3 +304,10 @@ Preguntas: ¿varios grupos con la misma disciplina, modalidad y nivel (distintas
 - Admin en tablet/escritorio mantiene la estructura actual; la barra lateral es un mismo componente en estado contraído (tablet) y extendido (escritorio).
 
 > respecto a la barra lateral estas confundido porque basicamente es la misma solo que en estados diferenntes, extendida y contraida, camibia un poquito la distribucion pero en esencia es la misma
+
+## L51 — 2026-12-28 — Pagos manuales, créditos y cobro mensual
+
+> Pago manual: ¿el admin puede registrar un pago sin comprobante?
+> Rta: Si pero debe quedar la advertencia y el log de que se acreito un pago de forma manual sin haber recibido el comprobante por parte del cliente.
+> Créditos de personalizados: si se cancela una clase, ¿se devuelve el crédito? ¿Importa quién cancela? Creo que si se cancela una clase Si se debe devolver el credito pero el unico que puede cancelar clases es el Admin y deja el registro del motivo de la cancelacion y esto es informado a las deportistas que afecte, pero si la clase es perdida por inasistenia de la gimnasta, esto no devuelve el credito.
+> Cobro del mes: ¿se genera el día 1 con el plan vigente?, Si
