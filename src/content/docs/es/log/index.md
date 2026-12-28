@@ -315,3 +315,8 @@ Preguntas: ¿varios grupos con la misma disciplina, modalidad y nivel (distintas
 ## L52 — 2026-12-28 — Créditos devueltos pasan un mes
 
 > Si fue cancelada por el admin entonces si podra ser reagendada paara el mismo mes o el mes siguiente
+
+## L53 — 2026-12-28 — El admin sigue sus propios tableros
+
+- El admin en tablet/escritorio sigue completas las pantallas "Admin · …" (barra redondeada, ícono de 40 px como logo, avatar arriba del título, sin tarjeta "Rol"), igual que entrenadora y deportista. Reemplaza la respuesta de L50 "Mantener la Estructura admin actual".
+- La barra inferior del admin en móvil sigue las pantallas "Admin · movil · …".

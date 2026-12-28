@@ -315,3 +315,8 @@ Questions: several groups with the same discipline, modality and level (differen
 ## L52 — 2026-12-28 — Returned credits carry over one month
 
 > Si fue cancelada por el admin entonces si podra ser reagendada paara el mismo mes o el mes siguiente
+
+## L53 — 2026-12-28 — Admin follows its own artboards
+
+- Admin tablet/desktop follows the "Admin · …" artboards completely (rounded rail, 40 px icon logo, avatar above the title, no "Rol" card), like coach and athlete. Supersedes the L50 answer "Mantener la Estructura admin actual".
+- Admin mobile bottom bar follows the "Admin · movil · …" artboards.
