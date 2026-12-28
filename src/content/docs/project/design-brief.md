@@ -154,6 +154,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 - **Upload document:** pick a PDF or photo → preview → compression → progress → success "Documento subido" (Document uploaded).
   - Errors: unsupported format, file too large, upload failed ("Reintentar"), offline.
   - "¿Reemplazar documento?" (Replace document?) modal when one of the same type already exists.
+- **Delete own document** (ADR-0036): confirmation modal ("¿Eliminar documento?" — Delete document?) → success toast "Documento eliminado" (Document deleted); error with "Reintentar".
 - Empty: "Aún no subiste documentos" with "Subir documento".
 
 ## 5. Coach
@@ -195,14 +196,15 @@ Same module as 4.5 (no guardian or health sections).
 ### 6.2 Athletes
 
 - **Table/list:** search, filters (modality, level, payment status, active/inactive), sorting, pagination; empty and "no results".
-- **Create athlete (form):** first name (required), middle name (optional), first surname (required), second surname (optional), document type and number (required), **"Es adulta"** (Is an adult) flag (default no), modality(ies) and level.
+- **Create athlete (form, ADR-0036):** required fields only **first name**, **first surname** and **ID document number**; middle name and second surname optional; document type (whether it stays required is pending, ADR-0036); **"Es adulta"** (Is an adult) flag (default no), discipline, modality(ies) and level assigned by the admin.
+  - Optional collapsible section **"Datos adicionales (opcional)"** (Additional data, optional) with any ADR-0022 field the admin already has (date of birth, contact, guardian, emergency, health); the athlete completes the rest in onboarding.
   - Errors: required fields, document already registered, document format.
   - **Success: credentials card** with generated username and password, copy button, notice "Entrégalas a la deportista. No se volverán a mostrar." (Give them to the athlete. They won't be shown again.)
 - **Athlete profile** with tabs: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (Data · Plan and level · Payments · Attendance · Private classes · Accepted terms — version, date, guardian).
   - **Change level or modality:** modal with current level → new, confirmation and toast.
   - **Edit data:** form with "¿Salir sin guardar?" (Leave without saving?).
   - **Documents tab:** upload a document for the athlete, view, **delete one** (confirmation modal) and **delete all of the athlete's documents** (destructive modal with typed confirmation); success and error for each action.
-- **Deactivate:** destructive modal "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer." (Her documents will be deleted immediately. This action cannot be undone.) typing the name to confirm; success and "Inactiva" (Inactive) status.
+- **Change status (ADR-0036):** "Pasar a Inactiva" action (confirmation modal with required reason) and "Retirar" (destructive modal with required reason: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", typing the name to confirm); success with the new status "Inactiva" or "Retirada". Document handling on Inactiva is pending.
 
 ### 6.3 Coaches
 
@@ -249,8 +251,13 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 6.10 Settings
 
-- **Payment reminders:** how many days apart and at what time.
+Admin-configurable parameters (ADR-0036; business values are settings, not code):
+
+- **Payment due window:** days of the month (default 1–5).
+- **Payment reminders:** frequency in days and hour, after the due window.
+- **Class reminder:** lead time (default 1 hour).
 - **Receipt retention:** months (default 12).
+- **Private class price:** single class price (default $45.000; same value as 6.4).
 - **Bre-B keys:** list of keys (optional label + key); **add** (form validating format and duplicate key) and **delete** one or several (confirmation modal); the last key cannot be deleted (explanatory message); success and error. Initial `@3232940600`.
 - **Terms and policy:** current version, publish new version (modal: "Todas las usuarias deberán aceptarla de nuevo" — All users will have to accept it again).
 - Each section with save, success, and error.
@@ -276,6 +283,16 @@ Same module as 4.5 (no guardian or health sections).
 - Install-the-app and enable-notifications prompts.
 - User menu, tooltip, search box, form error summary.
 
+## 8. Views added to scope (ADR-0036)
+
+- **Notifications center** (all roles): list of read and unread notifications, mark as read; empty, loading and error.
+- **Audit log viewer** (admin): who changed what and when, with filters by user, entity and date; empty, no results and error.
+- **Admin accounts management** (admin): list, create with credentials card, deactivate (confirmation modal); validation errors, success and error.
+- **Sent reminders history** (admin): reminders sent by type, athlete and date with delivery status; empty and error.
+- **Unlock account** (admin): accounts locked by failed attempts (ADR-0007) with "Desbloquear" (Unlock; confirmation modal); success toast and error.
+- **Reactivate athlete** (admin): from "Retirada" or "Inactiva" (with the reason shown), confirmation modal; success toast and error.
+- **Private class credits** (athlete): purchased, scheduled, taken and remaining private classes for the month; empty ("no credits") and error.
+
 ## To define before designing
 
-- **Document types** (e.g. medical certificate, ID copy) and whether the athlete can delete her own. Who uploads them is defined (ADR-0033).
+- **Document types** (e.g. medical certificate, ID copy); proposal: admin-configurable list (ADR-0036). Who uploads them is defined (ADR-0033); the athlete can delete her own (ADR-0036).

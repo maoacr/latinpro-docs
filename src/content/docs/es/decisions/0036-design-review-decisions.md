@@ -1,0 +1,42 @@
+---
+title: 'ADR-0036: Decisiones de la revisión del diseño de gestión'
+description: El diseño del sistema de gestión es la guía visual; las reglas de negocio salen de los ADR. Respuestas de la revisión del diseño.
+---
+
+- **Estado**: Aceptado
+- **Fecha**: 2026-12-27
+- **Engram**: latinpro/design
+- **Log**: L45
+
+## Contexto
+
+El export de Claude Design del dueño para el sistema de gestión (187 artboards) se revisó contra los ADR. Regla del dueño:
+
+> ESTOS DISEÑOS SON UNA GUIA IMPORTANTE PERO LA LOGICA DE NEGOCIO Y FUNCIONAMIENTO DEL SISTEMA ES EL QUE HEMOS PLANTEADO AQUI
+
+## Decisión
+
+- **Las reglas de negocio de los ADR prevalecen sobre el diseño**; el diseño es la guía visual. Donde el diseño muestra correo electrónico, "Pronto", "Pagado", una sola llave Bre-B, retención de 5 años, "Mi cuenta" de solo lectura o solicitudes de cambio de plan, aplican los ADR: usuario (ADR-0006); "Próximamente" (ADR-0031); "Confirmado" (ADR-0012); varias llaves (ADR-0034); retención de comprobantes en meses (ADR-0014); "Mi cuenta" editable (ADR-0035); cambio de plan directo (ADR-0013).
+- **No hay "Elige tu disciplina" en el onboarding:** el admin asigna disciplina, modalidad y nivel. Porras sigue en la fase 2 (ADR-0008, ADR-0023).
+- **El alta de una deportista por el admin** exige solo primer nombre, primer apellido y número de documento de identidad. Por lo demás ADR-0006 no cambia: segundo nombre y segundo apellido son opcionales. Si el admin ya tiene otros datos personales, puede registrarlos al crearla; la deportista completa el resto en el onboarding (ADR-0022). Esto reemplaza la respuesta "No precargar" del formulario, según el comentario del dueño.
+- **No hay descuento por pronto pago.** Los recordatorios de pago empiezan el día 6 (ADR-0012).
+- **Los documentos de la deportista no vencen.** La deportista puede eliminar sus propios documentos, con confirmación (ADR-0033).
+- **No hay salones en los horarios.**
+- **La subida del comprobante es solo la imagen o el PDF;** sin campos extra (fecha de pago, referencia, monto).
+- **Dos estados de la deportista además de activa:** "Retirada" e "Inactiva", cada uno con un motivo; el admin puede reactivarla. Esto precisa ADR-0014: los documentos se eliminan de inmediato solo en "Retirada"; el manejo de documentos en "Inactiva" está pendiente.
+- **La entrenadora ve, de sus deportistas:** datos de contacto y de emergencia, salud, documentos y asistencia. No ve pagos.
+- **Recordatorio de clase 1 hora antes** (ADR-0010).
+- **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista.
+- **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Como mínimo:
+  - ventana de pago (días 1–5);
+  - frecuencia y hora de los recordatorios después de la ventana de pago;
+  - anticipación del recordatorio de clase (por defecto 1 hora);
+  - meses de retención de comprobantes (por defecto 12);
+  - precio de la clase personalizada individual (por defecto 45.000);
+  - llaves Bre-B.
+
+## Pendientes
+
+- **Lista de tipos de documento:** el dueño no la especificó. Propuesta: una lista configurable por el admin.
+- Si el **"tipo de documento de identidad"** sigue siendo obligatorio en el alta.
+- **Manejo de documentos en "Inactiva".**

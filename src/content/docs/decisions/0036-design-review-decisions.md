@@ -1,0 +1,42 @@
+---
+title: 'ADR-0036: Decisions from the management design review'
+description: The management system design is the visual guide; business rules come from the ADRs. Answers from the design review.
+---
+
+- **Status**: Accepted
+- **Date**: 2026-12-27
+- **Engram**: latinpro/design
+- **Log**: L45
+
+## Context
+
+The owner's Claude Design export for the management system (187 artboards) was reviewed against the ADRs. Owner rule:
+
+> ESTOS DISEÑOS SON UNA GUIA IMPORTANTE PERO LA LOGICA DE NEGOCIO Y FUNCIONAMIENTO DEL SISTEMA ES EL QUE HEMOS PLANTEADO AQUI
+
+## Decision
+
+- **Business rules in the ADRs override the design**; the design is the visual guide. Where the design shows email, "Pronto", "Pagado", a single Bre-B key, 5-year retention, a read-only "Mi cuenta" or plan-change requests, the ADRs apply: username (ADR-0006); "Próximamente" (ADR-0031); "Confirmado" (ADR-0012); multiple keys (ADR-0034); receipt retention in months (ADR-0014); editable "Mi cuenta" (ADR-0035); direct plan change (ADR-0013).
+- **No "Elige tu disciplina" in onboarding:** the admin assigns discipline, modality and level. Cheerleading (Porras) stays in phase 2 (ADR-0008, ADR-0023).
+- **Athlete registration by the admin** requires only first name, first surname and ID document number. ADR-0006 is otherwise unchanged: second name and second surname are optional. If the admin already has other personal data, the admin may register it at creation; the athlete completes the rest in onboarding (ADR-0022). This supersedes the "No preload" form answer, per the owner's comment.
+- **No early-payment discount.** Payment reminders start on day 6 (ADR-0012).
+- **Athlete documents do not expire.** The athlete can delete her own documents, with confirmation (ADR-0033).
+- **No rooms in schedules.**
+- **Receipt upload is the image or PDF only;** no extra fields (payment date, reference, amount).
+- **Two athlete states besides active:** "Retirada" and "Inactiva", each with a reason; the admin can reactivate. This refines ADR-0014: documents are deleted immediately only on "Retirada"; document handling for "Inactiva" is pending.
+- **The coach sees, for her athletes:** contact and emergency data, health, documents and attendance. Not payments.
+- **Class reminder 1 hour before** (ADR-0010).
+- **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view.
+- **Admin-configurable parameters** (owner comment): business values must be settings, not code. At least:
+  - payment due window (days 1–5);
+  - reminder frequency and hour after the due window;
+  - class reminder lead time (default 1 hour);
+  - receipt retention in months (default 12);
+  - single personalized class price (default 45,000);
+  - Bre-B keys.
+
+## Open
+
+- **Document types list:** the owner did not specify. Proposal: an admin-configurable list.
+- Whether **"ID document type"** stays required at registration.
+- **Document handling for "Inactiva".**

@@ -241,3 +241,24 @@ Registrado en [Brief de diseño](/es/project/design-brief/).
 > En este caso, cual seria el  NEXT_PUBLIC_SITE_URL=  teniendo en cuenta que debe funcionar en el localhost y ademas en produccion dentro del dominio https://somoslatinpro.com/login
 
 Dominio de producción: `https://somoslatinpro.com` (login en `/login`). Proyecto Supabase de desarrollo: `latin-dev`.
+
+## L45 — 2026-12-27 — Respuestas sobre la revisión del diseño de gestión
+
+Revisión del export del diseño de gestión (187 artboards) contra los ADR. Registrado en [ADR-0036](/es/decisions/0036-design-review-decisions/).
+
+> ESTOS DISEÑOS SON UNA GUIA IMPORTANTE PERO LA LOGICA DE NEGOCIO Y FUNCIONAMIENTO DEL SISTEMA ES EL QUE HEMOS PLANTEADO AQUI
+
+- Las reglas de negocio de los ADR prevalecen sobre el diseño; el diseño es la guía visual (usuario, "Próximamente", "Confirmado", varias llaves Bre-B, retención en meses, "Mi cuenta" editable, cambio de plan directo).
+- No hay "Elige tu disciplina" en el onboarding: el admin asigna disciplina, modalidad y nivel; Porras sigue en la fase 2.
+- El alta de una deportista por el admin exige solo primer nombre, primer apellido y número de documento; otros datos personales son opcionales al crearla y la deportista completa el resto en el onboarding (reemplaza "No precargar").
+- No hay descuento por pronto pago; los recordatorios de pago empiezan el día 6.
+- Los documentos de la deportista no vencen; la deportista puede eliminar sus propios documentos con confirmación.
+- No hay salones en los horarios.
+- La subida del comprobante es solo la imagen o el PDF; sin campos extra.
+- Dos estados de la deportista además de activa: "Retirada" e "Inactiva", cada uno con un motivo; el admin puede reactivarla.
+- La entrenadora ve datos de contacto y de emergencia, salud, documentos y asistencia de sus deportistas; no ve pagos.
+- Recordatorio de clase 1 hora antes.
+- Se agrega a la fase 1: centro de notificaciones, visor de auditoría, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear cuenta bloqueada, reactivar deportista, vista de créditos de personalizados.
+- Los valores de negocio son parámetros configurables por el admin, no código:
+
+> hay varios datos o valores que deben ser parametros configurables desde el adminn como la frecuencia de recordatorios despuse de la fecha de pago queson los primeros 5 dias de cada mes, El admin solo necesita el primer nombre, apellido y numero de documento para crear o dar de alta una deportista en el sistema. luego la deportista entrara al sistema y completara sus datos personales pero si el admin los tiene tambien los puede registara desde el inicio sin problema

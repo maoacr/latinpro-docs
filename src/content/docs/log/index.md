@@ -241,3 +241,24 @@ Recorded in [Design brief](/project/design-brief/).
 > En este caso, cual seria el  NEXT_PUBLIC_SITE_URL=  teniendo en cuenta que debe funcionar en el localhost y ademas en produccion dentro del dominio https://somoslatinpro.com/login
 
 Production domain: `https://somoslatinpro.com` (login at `/login`). Dev Supabase project: `latin-dev`.
+
+## L45 — 2026-12-27 — Answers on the management design review
+
+Review of the management design export (187 artboards) against the ADRs. Recorded in [ADR-0036](/decisions/0036-design-review-decisions/).
+
+> ESTOS DISEÑOS SON UNA GUIA IMPORTANTE PERO LA LOGICA DE NEGOCIO Y FUNCIONAMIENTO DEL SISTEMA ES EL QUE HEMOS PLANTEADO AQUI
+
+- ADR business rules override the design; the design is the visual guide (username, "Próximamente", "Confirmado", multiple Bre-B keys, retention in months, editable "Mi cuenta", direct plan change).
+- No "Elige tu disciplina" in onboarding: the admin assigns discipline, modality and level; cheerleading stays in phase 2.
+- Athlete registration by the admin requires only first name, first surname and ID document number; other personal data optional at creation, the athlete completes the rest in onboarding (supersedes "No preload").
+- No early-payment discount; payment reminders start on day 6.
+- Athlete documents do not expire; the athlete can delete her own documents with confirmation.
+- No rooms in schedules.
+- Receipt upload is the image/PDF only; no extra fields.
+- Two athlete states besides active: "Retirada" and "Inactiva", each with a reason; the admin can reactivate.
+- The coach sees contact and emergency data, health, documents and attendance of her athletes; not payments.
+- Class reminder 1 hour before.
+- Added to phase 1: notifications center, audit log viewer, admin accounts management, sent reminders history, unlock locked account, reactivate athlete, personalized-class credits view.
+- Business values are admin-configurable parameters, not code:
+
+> hay varios datos o valores que deben ser parametros configurables desde el adminn como la frecuencia de recordatorios despuse de la fecha de pago queson los primeros 5 dias de cada mes, El admin solo necesita el primer nombre, apellido y numero de documento para crear o dar de alta una deportista en el sistema. luego la deportista entrara al sistema y completara sus datos personales pero si el admin los tiene tambien los puede registara desde el inicio sin problema

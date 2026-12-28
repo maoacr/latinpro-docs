@@ -154,6 +154,7 @@ Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 - **Subir documento:** elegir PDF o foto → vista previa → compresión → progreso → éxito "Documento subido".
   - Errores: formato no soportado, archivo muy pesado, falló la subida ("Reintentar"), sin conexión.
   - Modal "¿Reemplazar documento?" si ya existe uno del mismo tipo.
+- **Eliminar un documento propio** (ADR-0036): modal de confirmación ("¿Eliminar documento?") → toast de éxito "Documento eliminado"; error con "Reintentar".
 - Vacío: "Aún no subiste documentos" con "Subir documento".
 
 ## 5. Entrenador
@@ -195,14 +196,15 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 ### 6.2 Deportistas
 
 - **Tabla/lista:** búsqueda, filtros (modalidad, nivel, estado de pago, activa/inactiva), orden, paginación; vacío y "sin resultados".
-- **Crear deportista (formulario):** primer nombre (obligatorio), segundo nombre (opcional), primer apellido (obligatorio), segundo apellido (opcional), tipo y número de documento (obligatorio), marca **"Es adulta"** (por defecto no), modalidad(es) y nivel.
+- **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido** y **número de documento de identidad**; segundo nombre y segundo apellido opcionales; tipo de documento (si sigue siendo obligatorio está pendiente, ADR-0036); marca **"Es adulta"** (por defecto no), disciplina, modalidad(es) y nivel asignados por el admin.
+  - Sección plegable opcional **"Datos adicionales (opcional)"** con cualquier campo de ADR-0022 que el admin ya tenga (fecha de nacimiento, contacto, acudiente, emergencia, salud); la deportista completa el resto en el onboarding.
   - Errores: campos obligatorios, documento ya registrado, formato de documento.
   - **Éxito: tarjeta de credenciales** con usuario generado y contraseña, botón copiar, aviso "Entrégalas a la deportista. No se volverán a mostrar."
 - **Ficha de la deportista** con pestañas: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (versión, fecha, acudiente).
   - **Cambiar nivel o modalidad:** modal con nivel actual → nuevo, confirmación y toast.
   - **Editar datos:** formulario con "¿Salir sin guardar?".
   - **Pestaña Documentos:** subir documento a la deportista, ver, **eliminar uno** (modal de confirmación) y **eliminar todos los de la deportista** (modal destructivo con confirmación escrita); éxito y error para cada acción.
-- **Dar de baja:** modal destructivo "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer." escribiendo el nombre para confirmar; éxito y estado "Inactiva".
+- **Cambiar estado (ADR-0036):** acción "Pasar a Inactiva" (modal de confirmación con motivo obligatorio) y "Retirar" (modal destructivo con motivo obligatorio: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", escribiendo el nombre para confirmar); éxito con el nuevo estado "Inactiva" o "Retirada". Qué pasa con los documentos al pasar a Inactiva está pendiente.
 
 ### 6.3 Entrenadores
 
@@ -249,8 +251,13 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 6.10 Configuración
 
-- **Recordatorios de pago:** cada cuántos días y a qué hora.
+Parámetros configurables por el admin (ADR-0036; los valores de negocio son configuraciones, no código):
+
+- **Ventana de pago:** días del mes (por defecto 1–5).
+- **Recordatorios de pago:** frecuencia en días y hora, después de la ventana de pago.
+- **Recordatorio de clase:** anticipación (por defecto 1 hora).
 - **Retención de comprobantes:** meses (por defecto 12).
+- **Precio de clase personalizada:** precio de la clase individual (por defecto $45.000; mismo valor que 6.4).
 - **Llaves Bre-B:** lista de llaves (etiqueta opcional + llave); **agregar** (formulario con validación de formato y llave duplicada) y **eliminar** una o varias (modal de confirmación); no se puede eliminar la última (mensaje explicativo); éxito y error. Inicial `@3232940600`.
 - **Términos y política:** versión vigente, publicar nueva versión (modal: "Todas las usuarias deberán aceptarla de nuevo").
 - Cada sección con guardar, éxito y error.
@@ -276,6 +283,16 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 - Avisos de instalar la app y de activar notificaciones.
 - Menú de usuario, tooltip, buscador, resumen de errores de formulario.
 
+## 8. Vistas agregadas al alcance (ADR-0036)
+
+- **Centro de notificaciones** (todos los roles): lista de notificaciones leídas y no leídas, marcar como leída; vacío, cargando y error.
+- **Visor del registro de auditoría** (admin): quién cambió qué y cuándo, con filtros por usuario, entidad y fecha; vacío, sin resultados y error.
+- **Gestión de cuentas de admin** (admin): lista, alta con tarjeta de credenciales, dar de baja (modal de confirmación); errores de validación, éxito y error.
+- **Historial de recordatorios enviados** (admin): recordatorios enviados por tipo, deportista y fecha con estado de entrega; vacío y error.
+- **Desbloquear cuenta** (admin): cuentas bloqueadas por intentos fallidos (ADR-0007) con "Desbloquear" (modal de confirmación); toast de éxito y error.
+- **Reactivar deportista** (admin): desde "Retirada" o "Inactiva" (mostrando el motivo), modal de confirmación; toast de éxito y error.
+- **Créditos de personalizados** (deportista): clases personalizadas compradas, agendadas, tomadas y restantes del mes; vacío ("sin créditos") y error.
+
 ## Pendiente de definir antes de diseñar
 
-- **Tipos de documento** (por ejemplo apto médico, copia del documento) y si la deportista puede borrar los suyos. Quién los sube ya está definido (ADR-0033).
+- **Tipos de documento** (por ejemplo apto médico, copia del documento); propuesta: lista configurable por el admin (ADR-0036). Quién los sube ya está definido (ADR-0033); la deportista puede eliminar los suyos (ADR-0036).
