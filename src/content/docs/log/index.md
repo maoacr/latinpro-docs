@@ -293,3 +293,14 @@ Questions: several groups with the same discipline, modality and level (differen
 
 > 1. Si se podria dar ese caso, todo siempre configurable desde el Admin.
 > 2. si me sirven esos valores iniciales
+
+## L50 — 2026-12-28 — Athlete registration decisions
+
+- Discipline, modality and level are optional at registration (admin assigns them later).
+- One modality per registration; the second is added later from the athlete profile.
+- List search: name or username only (not document).
+- Document number: digits only, 6 to 15.
+- The form shows a username preview, noting it may change if it already exists.
+- Admin tablet/desktop keeps the current admin structure; the side rail is one component in collapsed (tablet) and expanded (desktop) states.
+
+> respecto a la barra lateral estas confundido porque basicamente es la misma solo que en estados diferenntes, extendida y contraida, camibia un poquito la distribucion pero en esencia es la misma

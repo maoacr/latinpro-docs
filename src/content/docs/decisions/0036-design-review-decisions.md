@@ -35,6 +35,15 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - single personalized class price (default 45,000);
   - Bre-B keys.
 
+## Resolved (log L50)
+
+- Discipline, modality and level are optional at registration (admin assigns them later).
+- One modality per registration; the second is added later from the athlete profile.
+- List search: name or username only (not document).
+- Document number: digits only, 6 to 15.
+- The form shows a username preview, noting it may change if it already exists.
+- Admin tablet/desktop keeps the current admin structure; the side rail is one component in collapsed (tablet) and expanded (desktop) states.
+
 ## Resolved (log L49)
 
 - Several groups may share the same discipline, modality and level (different coaches or days); everything is configurable by the admin.

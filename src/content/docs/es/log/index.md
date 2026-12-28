@@ -293,3 +293,14 @@ Preguntas: ¿varios grupos con la misma disciplina, modalidad y nivel (distintas
 
 > 1. Si se podria dar ese caso, todo siempre configurable desde el Admin.
 > 2. si me sirven esos valores iniciales
+
+## L50 — 2026-12-28 — Decisiones del alta de deportistas
+
+- Disciplina, modalidad y nivel son opcionales en el alta (el admin los asigna después).
+- Una modalidad por alta; la segunda se agrega después desde la ficha.
+- Búsqueda de la lista: solo nombre o usuario (no documento).
+- Número de documento: solo dígitos, entre 6 y 15.
+- El formulario muestra una vista previa del usuario, aclarando que puede cambiar si ya existe.
+- Admin en tablet/escritorio mantiene la estructura actual; la barra lateral es un mismo componente en estado contraído (tablet) y extendido (escritorio).
+
+> respecto a la barra lateral estas confundido porque basicamente es la misma solo que en estados diferenntes, extendida y contraida, camibia un poquito la distribucion pero en esencia es la misma

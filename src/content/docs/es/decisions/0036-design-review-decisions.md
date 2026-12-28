@@ -35,6 +35,15 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - precio de la clase personalizada individual (por defecto 45.000);
   - llaves Bre-B.
 
+## Resuelto (log L50)
+
+- Disciplina, modalidad y nivel son opcionales en el alta (el admin los asigna después).
+- Una modalidad por alta; la segunda se agrega después desde la ficha.
+- Búsqueda de la lista: solo nombre o usuario (no documento).
+- Número de documento: solo dígitos, entre 6 y 15.
+- El formulario muestra una vista previa del usuario, aclarando que puede cambiar si ya existe.
+- Admin en tablet/escritorio mantiene la estructura actual; la barra lateral es un mismo componente en estado contraído (tablet) y extendido (escritorio).
+
 ## Resuelto (log L49)
 
 - Puede haber varios grupos con la misma disciplina, modalidad y nivel (distintas entrenadoras o días); todo es configurable por el admin.
