@@ -286,3 +286,10 @@ Implemented in `pwa` (commit 9d42d90); see ADR-0015.
 > "
 
 No role switching exists; a manually typed URL of another role's area silently redirects to the user's own home.
+
+## L49 — 2026-12-28 — Groups per level and reminder defaults
+
+Questions: several groups with the same discipline, modality and level (different coaches/days)? Payment reminder defaults every 2 days at 9:00 from day 6?
+
+> 1. Si se podria dar ese caso, todo siempre configurable desde el Admin.
+> 2. si me sirven esos valores iniciales

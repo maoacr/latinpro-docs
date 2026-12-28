@@ -35,6 +35,11 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - precio de la clase personalizada individual (por defecto 45.000);
   - llaves Bre-B.
 
+## Resuelto (log L49)
+
+- Puede haber varios grupos con la misma disciplina, modalidad y nivel (distintas entrenadoras o días); todo es configurable por el admin.
+- Valores iniciales de recordatorios de pago: cada 2 días a las 9:00 desde el día 6 (configurables por el admin).
+
 ## Resuelto (log L46)
 
 - El **tipo de documento de identidad** es obligatorio en el alta, con dos valores: **CC** (Cédula de ciudadanía) y **TI** (Tarjeta de identidad). La unicidad es por tipo + número.

@@ -35,6 +35,11 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - single personalized class price (default 45,000);
   - Bre-B keys.
 
+## Resolved (log L49)
+
+- Several groups may share the same discipline, modality and level (different coaches or days); everything is configurable by the admin.
+- Payment reminder defaults: every 2 days at 9:00 from day 6 (admin-configurable).
+
 ## Resolved (log L46)
 
 - **ID document type** is required at registration, with two values: **CC** (Cédula de ciudadanía) and **TI** (Tarjeta de identidad). Uniqueness is by type + number.

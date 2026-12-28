@@ -286,3 +286,10 @@ Implementado en `pwa` (commit 9d42d90); ver ADR-0015.
 > "
 
 No existe cambio de rol; si alguien escribe a mano la URL del área de otro rol, se lo redirige en silencio a su propio inicio.
+
+## L49 — 2026-12-28 — Grupos por nivel y valores de recordatorios
+
+Preguntas: ¿varios grupos con la misma disciplina, modalidad y nivel (distintas entrenadoras/días)? ¿Recordatorios de pago por defecto cada 2 días a las 9:00 desde el día 6?
+
+> 1. Si se podria dar ese caso, todo siempre configurable desde el Admin.
+> 2. si me sirven esos valores iniciales
