@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45
+- **Log**: L45, L46
 
 ## Context
 
@@ -35,8 +35,11 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - single personalized class price (default 45,000);
   - Bre-B keys.
 
+## Resolved (log L46)
+
+- **ID document type** is required at registration, with two values: **CC** (Cédula de ciudadanía) and **TI** (Tarjeta de identidad). Uniqueness is by type + number.
+- **"Inactiva"** keeps the athlete's documents until the admin deletes them or the athlete is retired ("Retirada"), which deletes them immediately (ADR-0014).
+
 ## Open
 
-- **Document types list:** the owner did not specify. Proposal: an admin-configurable list.
-- Whether **"ID document type"** stays required at registration.
-- **Document handling for "Inactiva".**
+- Uploaded document types (ADR-0033): proposal is free-named documents (no predefined list) unless the owner defines types.

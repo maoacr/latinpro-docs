@@ -196,7 +196,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 ### 6.2 Deportistas
 
 - **Tabla/lista:** búsqueda, filtros (modalidad, nivel, estado de pago, activa/inactiva), orden, paginación; vacío y "sin resultados".
-- **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido** y **número de documento de identidad**; segundo nombre y segundo apellido opcionales; tipo de documento (si sigue siendo obligatorio está pendiente, ADR-0036); marca **"Es adulta"** (por defecto no), disciplina, modalidad(es) y nivel asignados por el admin.
+- **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido**, **tipo de documento** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad) y **número de documento**; segundo nombre y segundo apellido opcionales; error si ya existe ese tipo + número; marca **"Es adulta"** (por defecto no), disciplina, modalidad(es) y nivel asignados por el admin.
   - Sección plegable opcional **"Datos adicionales (opcional)"** con cualquier campo de ADR-0022 que el admin ya tenga (fecha de nacimiento, contacto, acudiente, emergencia, salud); la deportista completa el resto en el onboarding.
   - Errores: campos obligatorios, documento ya registrado, formato de documento.
   - **Éxito: tarjeta de credenciales** con usuario generado y contraseña, botón copiar, aviso "Entrégalas a la deportista. No se volverán a mostrar."
@@ -204,7 +204,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
   - **Cambiar nivel o modalidad:** modal con nivel actual → nuevo, confirmación y toast.
   - **Editar datos:** formulario con "¿Salir sin guardar?".
   - **Pestaña Documentos:** subir documento a la deportista, ver, **eliminar uno** (modal de confirmación) y **eliminar todos los de la deportista** (modal destructivo con confirmación escrita); éxito y error para cada acción.
-- **Cambiar estado (ADR-0036):** acción "Pasar a Inactiva" (modal de confirmación con motivo obligatorio) y "Retirar" (modal destructivo con motivo obligatorio: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", escribiendo el nombre para confirmar); éxito con el nuevo estado "Inactiva" o "Retirada". Qué pasa con los documentos al pasar a Inactiva está pendiente.
+- **Cambiar estado (ADR-0036):** acción "Pasar a Inactiva" (modal de confirmación con motivo obligatorio) y "Retirar" (modal destructivo con motivo obligatorio: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", escribiendo el nombre para confirmar); éxito con el nuevo estado "Inactiva" o "Retirada". Al pasar a Inactiva los documentos se conservan; el admin puede eliminarlos desde la pestaña Documentos.
 
 ### 6.3 Entrenadores
 
@@ -295,4 +295,4 @@ Parámetros configurables por el admin (ADR-0036; los valores de negocio son con
 
 ## Pendiente de definir antes de diseñar
 
-- **Tipos de documento** (por ejemplo apto médico, copia del documento); propuesta: lista configurable por el admin (ADR-0036). Quién los sube ya está definido (ADR-0033); la deportista puede eliminar los suyos (ADR-0036).
+- **Tipos de los documentos que se suben**: propuesta, documentos con nombre libre sin lista predefinida (ADR-0036). Quién los sube ya está definido (ADR-0033); la deportista puede eliminar los suyos (ADR-0036).

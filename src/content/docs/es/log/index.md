@@ -262,3 +262,9 @@ Revisión del export del diseño de gestión (187 artboards) contra los ADR. Reg
 - Los valores de negocio son parámetros configurables por el admin, no código:
 
 > hay varios datos o valores que deben ser parametros configurables desde el adminn como la frecuencia de recordatorios despuse de la fecha de pago queson los primeros 5 dias de cada mes, El admin solo necesita el primer nombre, apellido y numero de documento para crear o dar de alta una deportista en el sistema. luego la deportista entrara al sistema y completara sus datos personales pero si el admin los tiene tambien los puede registara desde el inicio sin problema
+
+## L46 — 2026-12-27 — Tipos de documento de identidad y documentos en Inactiva
+
+> 1. tipo de documento: CC : Cédula de ciudadania y TI : Tarjeta de Identidad.
+> 2. Si
+> 3. Se conservan hasta que se decida eliminar del sistema o dar de baja

@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45
+- **Log**: L45, L46
 
 ## Contexto
 
@@ -35,8 +35,11 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - precio de la clase personalizada individual (por defecto 45.000);
   - llaves Bre-B.
 
+## Resuelto (log L46)
+
+- El **tipo de documento de identidad** es obligatorio en el alta, con dos valores: **CC** (Cédula de ciudadanía) y **TI** (Tarjeta de identidad). La unicidad es por tipo + número.
+- **"Inactiva"** conserva los documentos de la deportista hasta que el admin los elimine o la deportista pase a "Retirada", que los borra de inmediato (ADR-0014).
+
 ## Pendientes
 
-- **Lista de tipos de documento:** el dueño no la especificó. Propuesta: una lista configurable por el admin.
-- Si el **"tipo de documento de identidad"** sigue siendo obligatorio en el alta.
-- **Manejo de documentos en "Inactiva".**
+- Tipos de los documentos que se suben (ADR-0033): la propuesta es documentos con nombre libre (sin lista predefinida), salvo que el dueño defina tipos.

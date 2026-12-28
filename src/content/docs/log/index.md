@@ -262,3 +262,9 @@ Review of the management design export (187 artboards) against the ADRs. Recorde
 - Business values are admin-configurable parameters, not code:
 
 > hay varios datos o valores que deben ser parametros configurables desde el adminn como la frecuencia de recordatorios despuse de la fecha de pago queson los primeros 5 dias de cada mes, El admin solo necesita el primer nombre, apellido y numero de documento para crear o dar de alta una deportista en el sistema. luego la deportista entrara al sistema y completara sus datos personales pero si el admin los tiene tambien los puede registara desde el inicio sin problema
+
+## L46 — 2026-12-27 — ID document types and Inactiva documents
+
+> 1. tipo de documento: CC : Cédula de ciudadania y TI : Tarjeta de Identidad.
+> 2. Si
+> 3. Se conservan hasta que se decida eliminar del sistema o dar de baja
