@@ -311,3 +311,7 @@ Preguntas: ¿varios grupos con la misma disciplina, modalidad y nivel (distintas
 > Rta: Si pero debe quedar la advertencia y el log de que se acreito un pago de forma manual sin haber recibido el comprobante por parte del cliente.
 > Créditos de personalizados: si se cancela una clase, ¿se devuelve el crédito? ¿Importa quién cancela? Creo que si se cancela una clase Si se debe devolver el credito pero el unico que puede cancelar clases es el Admin y deja el registro del motivo de la cancelacion y esto es informado a las deportistas que afecte, pero si la clase es perdida por inasistenia de la gimnasta, esto no devuelve el credito.
 > Cobro del mes: ¿se genera el día 1 con el plan vigente?, Si
+
+## L52 — 2026-12-28 — Créditos devueltos pasan un mes
+
+> Si fue cancelada por el admin entonces si podra ser reagendada paara el mismo mes o el mes siguiente

@@ -6,7 +6,7 @@ description: El admin puede confirmar un pago sin comprobante con advertencia y 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51
+- **Log**: L51, L52
 
 ## Decisión
 
@@ -22,6 +22,4 @@ una advertencia visible de que no se recibió el comprobante de la deportista, y
 
 **Cobro mensual.** El día 1 de cada mes el sistema genera el cobro de cada deportista con su plan vigente (paquete + cantidad de personalizados), con el precio congelado (ADR-0009).
 
-## Abierto
-
-- Si un crédito devuelto cerca del cierre del mes pasa al mes siguiente o se pierde con el mes (ADR-0009 dice que las clases sin usar se pierden).
+- **Arrastre (L52):** un crédito devuelto porque el admin canceló la clase puede reagendarse en el mismo mes o en el mes siguiente (excepción a ADR-0009, que aplica a clases sin usar). Los créditos sin usar por cualquier otro motivo se pierden al cerrar el mes.

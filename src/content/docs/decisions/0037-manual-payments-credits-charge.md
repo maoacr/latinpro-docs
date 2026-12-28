@@ -6,7 +6,7 @@ description: Admin may confirm a payment without a receipt with a warning and au
 - **Status**: Accepted
 - **Date**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51
+- **Log**: L51, L52
 
 ## Decision
 
@@ -22,6 +22,4 @@ visible warning that no receipt was received from the athlete, and the audit log
 
 **Monthly charge.** On day 1 of each month the system creates each athlete's charge from her plan in force (package + personalized quantity), with the price frozen (ADR-0009).
 
-## Open
-
-- Whether a credit returned near month close carries over or is lost with the month (ADR-0009 says unused classes are lost).
+- **Carry-over (L52):** a credit returned because the admin cancelled the class can be rescheduled in the same month or the next month (exception to ADR-0009, which applies to unused classes). Credits not used for any other reason are lost at month close.
