@@ -268,3 +268,9 @@ Revisión del export del diseño de gestión (187 artboards) contra los ADR. Reg
 > 1. tipo de documento: CC : Cédula de ciudadania y TI : Tarjeta de Identidad.
 > 2. Si
 > 3. Se conservan hasta que se decida eliminar del sistema o dar de baja
+
+## L47 — 2026-12-28 — Script del primer admin
+
+> si, dame el script para crear el primer admin
+
+Implementado en `pwa` (commit 9d42d90); ver ADR-0015.

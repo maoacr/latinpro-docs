@@ -268,3 +268,9 @@ Review of the management design export (187 artboards) against the ADRs. Recorde
 > 1. tipo de documento: CC : Cédula de ciudadania y TI : Tarjeta de Identidad.
 > 2. Si
 > 3. Se conservan hasta que se decida eliminar del sistema o dar de baja
+
+## L47 — 2026-12-28 — First admin script
+
+> si, dame el script para crear el primer admin
+
+Implemented in `pwa` (commit 9d42d90); see ADR-0015.

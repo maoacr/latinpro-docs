@@ -27,3 +27,4 @@ mientras que en LatinPro se entra con un usuario generado (ADR-0006) y el docume
   servidor que aplica el bloqueo antes de llamar a Supabase Auth.
 - El dominio de los emails internos nunca debe recibir correo; los flujos por email (recuperar contraseña, magic links) quedan desactivados.
 - La service role key vive solo en el servidor, nunca en el bundle de la PWA.
+- **Implementación (L47):** el dominio de los emails internos es `usuarios.somoslatinpro.com` (sin buzón). Un trigger de protección deja que solo un admin activo cambie rol, usuario, documento, marca de menor o estado de **otra** cuenta; nadie puede cambiar eso en su propia fila. El primer admin se crea una vez por entorno con `pnpm admin:bootstrap`, que se niega a correr si ya existe un admin. Los números de documento tienen de 6 a 15 dígitos.
