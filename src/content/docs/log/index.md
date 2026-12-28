@@ -329,3 +329,7 @@ Questions: several groups with the same discipline, modality and level (differen
 > crea los diferentes items de la lista como me muestras, agrega cambio de academia y si escogen otro, se abre un campo para escribir cyal es el motivo que no esta en la lista.
 >
 > guardemos el historia y que el admin pueda determinar desde que fecha aplica el cambio de nivel
+
+> si
+
+Confirmed: the effective date may be in the past (backdating) or the future (scheduled change).
