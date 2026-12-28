@@ -274,3 +274,15 @@ Review of the management design export (187 artboards) against the ADRs. Recorde
 > si, dame el script para crear el primer admin
 
 Implemented in `pwa` (commit 9d42d90); see ADR-0015.
+
+## L48 — 2026-12-28 — Navigation, role areas and lockout
+
+- Login works end to end on latin-dev ("funciona perfecto").
+- Coach and athlete tablet/desktop: side rail from their "inicio" artboards.
+- Lockout per IP: 30 attempts / 15 min (per username stays 5).
+- Access to another role's area:
+
+> porque alguien querria cambiar de rol ? para eso existen loz niveles de permiso cada rol con sus funciones dentro del sistema , nisiquiera deberia existir la opciones de "Otro rol
+> "
+
+No role switching exists; a manually typed URL of another role's area silently redirects to the user's own home.

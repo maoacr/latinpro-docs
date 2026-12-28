@@ -21,7 +21,7 @@ La contraseña es el número de documento del usuario y es permanente; por ahora
 Mitigaciones obligatorias:
 
 - Las contraseñas se guardan solo como hash lento de una vía (Argon2id o bcrypt); nunca en texto plano, logs ni respuestas posteriores a la creación.
-- Límite de intentos de login por usuario y por IP, con bloqueo temporal tras fallos repetidos.
+- Límite de intentos de login por usuario y por IP, con bloqueo temporal tras fallos repetidos: **5 fallos por usuario** y **30 fallos por IP** en **15 minutos** (L48; por IP es mayor porque las deportistas comparten el Wi-Fi de la academia).
 - Se auditan los logins fallidos y exitosos.
 
 ## Consecuencias

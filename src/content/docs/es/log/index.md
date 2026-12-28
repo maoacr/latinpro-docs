@@ -274,3 +274,15 @@ Revisión del export del diseño de gestión (187 artboards) contra los ADR. Reg
 > si, dame el script para crear el primer admin
 
 Implementado en `pwa` (commit 9d42d90); ver ADR-0015.
+
+## L48 — 2026-12-28 — Navegación, áreas por rol y bloqueo
+
+- El login funciona de punta a punta en latin-dev ("funciona perfecto").
+- Entrenadora y deportista en tablet/escritorio: barra lateral de sus pantallas de inicio.
+- Bloqueo por IP: 30 intentos / 15 min (por usuario sigue en 5).
+- Acceso al área de otro rol:
+
+> porque alguien querria cambiar de rol ? para eso existen loz niveles de permiso cada rol con sus funciones dentro del sistema , nisiquiera deberia existir la opciones de "Otro rol
+> "
+
+No existe cambio de rol; si alguien escribe a mano la URL del área de otro rol, se lo redirige en silencio a su propio inicio.

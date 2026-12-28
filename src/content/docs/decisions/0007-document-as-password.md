@@ -20,7 +20,7 @@ The password is the user's ID document number and is permanent; athletes cannot 
 Mandatory mitigations:
 
 - Passwords are stored only as a slow one-way hash (Argon2id or bcrypt); never in plain text, logs, or responses after creation.
-- Login rate limiting per username and per IP, with temporary lockout after repeated failures.
+- Login rate limiting per username and per IP, with temporary lockout after repeated failures: **5 failures per username** and **30 failures per IP** within **15 minutes** (L48; per-IP is higher because athletes share the academy Wi-Fi).
 - Failed and successful logins are audited.
 
 ## Consequences
