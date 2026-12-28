@@ -223,3 +223,7 @@ Recorded in [Design brief](/project/design-brief/).
 ## L40 — 2026-12-27 — Bre-B transfer key
 
 > la llave para la transferencia es del sistema Bre-B : @3232940600
+
+## L41 — 2026-12-27 — Copy icon for the Bre-B key
+
+> el sistema lo debe mostrar con el icono de copy para facilitar  un poco la accion

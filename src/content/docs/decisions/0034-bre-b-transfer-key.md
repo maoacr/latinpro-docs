@@ -6,12 +6,12 @@ description: Athletes pay by transfer to the academy's Bre-B key, shown in the a
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/payments
-- **Log**: L40
+- **Log**: L40, L41
 
 ## Decision
 
 - Payments (ADR-0012) are transfers through **Bre-B**, Colombia's instant payments system, to the academy key **`@3232940600`**.
-- The payments screen shows the key with a copy button, the amount to pay, and the due date (day 5).
+- The payments screen shows the key next to a **copy icon button** (one tap copies it; the icon changes to a check and a "Llave copiada" toast confirms; accessible name "Copiar llave Bre-B"), plus the amount to pay and the due date (day 5).
 - The key is a setting the admin can change (Settings › transfer data); `@3232940600` is the initial value.
 
 ## Consequences

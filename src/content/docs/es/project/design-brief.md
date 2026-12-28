@@ -124,7 +124,7 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 
 ### 4.3 Pagos
 
-- **Mes actual:** total con desglose (paquete + personalizados), **llave Bre-B `@3232940600`** (con botón copiar, ADR-0034), fecha límite, estado.
+- **Mes actual:** total con desglose (paquete + personalizados), **llave Bre-B `@3232940600`** con **ícono de copiar** al lado (al tocarlo: el ícono pasa a check y toast "Llave copiada"; ADR-0034), fecha límite, estado.
 - **Subir comprobante:** cámara o archivo → vista previa → compresión → subida con progreso → éxito "Comprobante enviado. Queda Por confirmar".
   - Errores: formato no soportado, archivo muy pesado, falló la subida ("Reintentar"), sin conexión, ya existe un comprobante por confirmar.
   - Modal "¿Reemplazar comprobante?" si sube otro mientras está por confirmar.
