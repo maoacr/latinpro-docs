@@ -35,6 +35,11 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - precio de la clase personalizada individual (por defecto 45.000);
   - llaves Bre-B.
 
+## Resuelto (log L54)
+
+- Los motivos de cambio de estado (Inactiva y Retirada) son una lista fija: Lesión, Cambio de ciudad, Motivos económicos, Cambio de academia, Otro. "Otro" abre un campo de texto obligatorio.
+- Los cambios de nivel guardan historial; el admin define la fecha desde la que aplica ("Aplica desde"). El nivel vigente es el último registro con fecha de aplicación igual o anterior a hoy.
+
 ## Resuelto (log L50)
 
 - Disciplina, modalidad y nivel son opcionales en el alta (el admin los asigna después).

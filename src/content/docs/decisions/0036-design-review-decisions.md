@@ -35,6 +35,11 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - single personalized class price (default 45,000);
   - Bre-B keys.
 
+## Resolved (log L54)
+
+- Status reasons (Inactiva and Retirada) are a fixed list: Lesión, Cambio de ciudad, Motivos económicos, Cambio de academia, Otro. "Otro" opens a required free-text field.
+- Level changes keep a history; the admin sets the effective date ("Aplica desde"). The current level is the latest entry whose effective date is on or before today.
+
 ## Resolved (log L50)
 
 - Discipline, modality and level are optional at registration (admin assigns them later).

@@ -320,3 +320,12 @@ Preguntas: ¿varios grupos con la misma disciplina, modalidad y nivel (distintas
 
 - El admin en tablet/escritorio sigue completas las pantallas "Admin · …" (barra redondeada, ícono de 40 px como logo, avatar arriba del título, sin tarjeta "Rol"), igual que entrenadora y deportista. Reemplaza la respuesta de L50 "Mantener la Estructura admin actual".
 - La barra inferior del admin en móvil sigue las pantallas "Admin · movil · …".
+
+## L54 — 2026-12-28 — Motivos de baja e historial de nivel
+
+- Los motivos de cambio de estado (Inactiva y Retirada) son una lista fija: Lesión, Cambio de ciudad, Motivos económicos, Cambio de academia, Otro. "Otro" abre un campo de texto obligatorio.
+- Los cambios de nivel guardan historial; el admin define la fecha desde la que aplica ("Aplica desde"). El nivel vigente es el último registro con fecha de aplicación igual o anterior a hoy.
+
+> crea los diferentes items de la lista como me muestras, agrega cambio de academia y si escogen otro, se abre un campo para escribir cyal es el motivo que no esta en la lista.
+>
+> guardemos el historia y que el admin pueda determinar desde que fecha aplica el cambio de nivel

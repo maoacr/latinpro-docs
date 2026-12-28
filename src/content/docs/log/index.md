@@ -320,3 +320,12 @@ Questions: several groups with the same discipline, modality and level (differen
 
 - Admin tablet/desktop follows the "Admin · …" artboards completely (rounded rail, 40 px icon logo, avatar above the title, no "Rol" card), like coach and athlete. Supersedes the L50 answer "Mantener la Estructura admin actual".
 - Admin mobile bottom bar follows the "Admin · movil · …" artboards.
+
+## L54 — 2026-12-28 — Status reasons and level history
+
+- Status reasons (Inactiva and Retirada) are a fixed list: Lesión, Cambio de ciudad, Motivos económicos, Cambio de academia, Otro. "Otro" opens a required free-text field.
+- Level changes keep a history; the admin sets the effective date ("Aplica desde"). The current level is the latest entry whose effective date is on or before today.
+
+> crea los diferentes items de la lista como me muestras, agrega cambio de academia y si escogen otro, se abre un campo para escribir cyal es el motivo que no esta en la lista.
+>
+> guardemos el historia y que el admin pueda determinar desde que fecha aplica el cambio de nivel
