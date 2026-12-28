@@ -1,0 +1,256 @@
+---
+title: Design brief · Phase 1
+description: Screens, layouts, components, and every use case (success, error, empty, loading, modals, and forms) that Claude Design must design for phase 1.
+sidebar:
+  order: 3
+---
+
+Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). Already designed: system, base components, landing, and login.
+
+## Rules for every screen
+
+- **Mobile-first** in three sizes: **mobile 390**, **tablet 768**, **desktop 1440**.
+- Existing system: dark theme, Archivo Black italic + Inter, shadcn/ui components.
+- Accessible text colors (ADR-0031): links `#4D94FF`, errors `#FF6B7A`, field borders `#4A6494`. WCAG 2.2 AA contrast everywhere.
+- Colombian Spanish, prices in COP (`$45.000`), dates `lunes 12 de enero`, times `4:00 p. m.`.
+- Login with **username**, never email. No form asks for an email.
+- Reminders only via **app push**; there is no WhatsApp option for reminders.
+- "Torneos" (Tournaments) always disabled as **"Próximamente"** (Coming soon).
+
+### Required states on every screen
+
+| State | What to show |
+| --- | --- |
+| Loading | Skeleton shaped like the content; buttons with a spinner and progressive-tense text ("Guardando…" — Saving…) |
+| Empty | Illustration or icon, title, explanation, and primary action |
+| Load error | Alert with a clear message and a "Reintentar" (Retry) button |
+| Offline | Persistent top banner; actions that need the network disabled with an explanation |
+| Success | Confirmation toast (and "Deshacer" — Undo — when applicable) or a success screen in long flows |
+| No permission | Message "No tienes acceso a esta sección" (You don't have access to this section) with a button to Home |
+
+### Form patterns (apply to all)
+
+- Visible label above each field; helper text below when needed.
+- Consistent **required** or **optional** field marker.
+- Validation on blur and on submit: border in the error color, message below the field, icon.
+- On submit with errors: **error summary** above the form with links to each field, and focus on the first one.
+- Primary button disabled only while submitting (with spinner), never because of validation.
+- Server error: alert above the form, keeping what was typed.
+- **Unsaved changes:** modal "¿Salir sin guardar?" (Leave without saving?) with "Seguir editando" (Keep editing) and "Salir sin guardar" (Leave without saving).
+
+### Modal and notice patterns
+
+- **Confirmation modal:** title, consequence, "Cancelar" (Cancel) + action.
+- **Destructive modal:** red button, explicit consequence and, if irreversible, type the name to confirm.
+- **Sheet:** side panel on desktop, bottom sheet on mobile, for short forms and details.
+- **Toasts:** success, error, info, and warning; with an optional action ("Deshacer", "Ver" — Undo, View).
+- **Inline alerts:** info, success, warning, and error.
+
+## 1. Layouts and structure
+
+1. **Signed-in app:** bottom bar on mobile; sidebar + header (name, role, user menu) on tablet and desktop.
+2. **Bottom bar by role:**
+   - Athlete: Inicio · Mis clases · Pagos · Mi plan · Torneos (Próximamente) — Home · My classes · Payments · My plan · Tournaments (Coming soon)
+   - Coach: Inicio · Asistencia · Deportistas · Agenda — Home · Attendance · Athletes · Schedule
+   - Admin: Inicio · Deportistas · Pagos · Horarios · Más — Home · Athletes · Payments · Timetables · More
+3. **"Más" (More; admin, mobile):** Entrenadores, Paquetes, Personalizados, Asistencia, Configuración (Coaches, Packages, Private classes, Attendance, Settings).
+4. **User menu:** name, role, "Mi perfil" (My profile), "Cerrar sesión" (Sign out) → confirmation modal.
+5. **System pages:** 404, general error (500), offline, session expired ("Tu sesión terminó, ingresa de nuevo" — Your session ended, sign in again).
+
+## 2. Login (already designed: add states)
+
+- Empty fields on submit → per-field errors.
+- "Usuario o contraseña incorrectos." (Incorrect username or password; without saying which).
+- Account locked: "Demasiados intentos. Intenta de nuevo en 15 minutos." (Too many attempts. Try again in 15 minutes.) with a countdown.
+- Offline: "No pudimos conectar. Revisa tu conexión e inténtalo de nuevo." (We couldn't connect. Check your connection and try again.)
+- Loading: button "Ingresando…" (Signing in…).
+- Success: redirect (first sign-in → onboarding; otherwise → role Home).
+- Deactivated account: "Tu cuenta no está activa. Escríbenos por WhatsApp." (Your account is not active. Message us on WhatsApp.)
+
+## 3. First sign-in (onboarding)
+
+### 3.1 Terms and Conditions modal (blocking)
+
+- **Minor variant:** guardian's full name, document type and number, and relationship (select: Madre, Padre, Tutor legal, Otro — Mother, Father, Legal guardian, Other) + statement "Acepto como representante legal de {nombre}" (I accept as legal representative of {name}).
+- **Adult variant:** accepts on her own behalf.
+- **New version variant:** "Actualizamos los términos" (We updated the terms) with a summary of changes.
+- Two checkboxes: **Términos y condiciones** (Terms and conditions) and **Política de tratamiento de datos** (Data processing policy), each with a "Leer" (Read) link that opens the full text in a scrollable sheet.
+- Errors: unchecked box, incomplete guardian data, or invalid document.
+- Cannot be closed with X or by tapping outside; "Cerrar sesión" (Sign out) option.
+- Success: moves on to the personal data form.
+
+### 3.2 Personal data form (multi-step)
+
+"Paso 2 de 5" (Step 2 of 5) indicator, "Atrás" (Back) and "Siguiente" (Next) buttons, progress saved when advancing.
+
+1. **Identity:** date of birth (required; date picker), profile photo (optional; camera or gallery, circular crop, preview, remove).
+2. **Contact:** athlete's mobile (optional), address, neighborhood, city.
+3. **Guardian:** mobile (required if a minor); "Agregar segundo acudiente" (Add second guardian) (name, relationship, mobile).
+4. **Emergency:** name and mobile (required).
+5. **Health (optional, sensitive data):** EPS, blood type (select), allergies, conditions or injuries, medications. Note: "Es opcional. Solo lo ven la administración y tus entrenadoras." (It's optional. Only the administration and your coaches see it.)
+6. **Summary:** all data with "Editar" (Edit) per section and "Confirmar" (Confirm).
+
+Cases: invalid or future date; mobile with invalid format; photo too large or unsupported format; photo upload error with "Reintentar" (Retry); **date of birth indicating adulthood on an account marked as a minor** (informational notice: "La academia revisará tus datos" — The academy will review your data); success → choose plan.
+
+### 3.3 Choose plan
+
+- Package cards for **her modality and level** (for both if she has both): name, classes per month, price; selected / not selected.
+- **"Agregar clases personalizadas"** (Add private classes) toggle → quantity selector (+/−) with unit price and highlighted quantity bundles ("Ahorra $X" — Save $X).
+- **Monthly summary:** package + private classes = total in COP; note "Pagas del 1 al 5 de cada mes" (You pay from the 1st to the 5th of each month).
+- Cases: no packages configured for her level ("La academia aún no configuró tu plan. Escríbenos por WhatsApp" — The academy hasn't set up your plan yet. Message us on WhatsApp); no package chosen; save error; success → install app.
+
+### 3.4 Install the app and enable notifications
+
+- iPhone guide ("Compartir → Agregar a pantalla de inicio" — Share → Add to Home Screen, with illustrative screenshots) and Android ("Instalar app" — Install app).
+- Notification permission request with an explanation ("Te avisamos de tus clases y pagos" — We'll notify you about your classes and payments).
+- Cases: permission granted (success); **permission denied** (how to enable it from settings); unsupported browser; "Ahora no" (Not now) → discreet reminder on Home.
+
+## 4. Athlete
+
+### 4.1 Home
+
+- Subscription status and current period.
+- **Monthly payment card** in each state: Pendiente (Pending, with days left until the 5th), Vencido (Overdue, after the 5th), Por confirmar (Awaiting confirmation), Confirmado (Confirmed), **Rechazado** (Rejected; reason + "Subir de nuevo" — Upload again).
+- Classes **purchased, taken, and remaining** with a progress bar.
+- Upcoming classes (group and private).
+- Purchased private classes not yet scheduled ("La academia te asignará fecha y hora" — The academy will assign you a date and time).
+- Empty: no plan, no upcoming classes. Notice if notifications are disabled.
+
+### 4.2 My classes
+
+- List view and week view; filters: group, private.
+- Class detail (sheet): group or coach, date, time, place, attendance status (attended, did not attend, pending).
+- Empty: "No tienes clases programadas" (You have no scheduled classes).
+
+### 4.3 Payments
+
+- **Current month:** total with breakdown (package + private classes), **transfer details** (with copy button), due date, status.
+- **Upload receipt:** camera or file → preview → compression → upload with progress → success "Comprobante enviado. Queda Por confirmar" (Receipt sent. It is now Awaiting confirmation).
+  - Errors: unsupported format, file too large, upload failed ("Reintentar" — Retry), offline, a receipt awaiting confirmation already exists.
+  - Modal "¿Reemplazar comprobante?" (Replace receipt?) if she uploads another while one is awaiting confirmation.
+- **History** by month with status badges; empty "Aún no tienes pagos" (You have no payments yet).
+- **Payment detail:** status timeline with date and time, receipt (or "Comprobante eliminado por antigüedad" — Receipt deleted due to age), rejection reason.
+
+### 4.4 My plan
+
+- Current plan for the month.
+- **Change plan for next month:** same selector as onboarding; notice "Aplica desde el 1 de {mes}" (Applies from the 1st of {month}).
+- Scheduled change visible with a "Cancelar cambio" (Cancel change) option (confirmation modal).
+- Success: toast "Tu plan cambia el 1 de {mes}" (Your plan changes on the 1st of {month}).
+
+### 4.5 My profile
+
+- Read-only data, photo, visible username.
+- Note "Para cambiar tus datos, escríbele a la academia" (To change your data, message the academy).
+- Notification status with "Activar" (Enable).
+
+## 5. Coach
+
+### 5.1 Home
+
+- Today's classes (time, group, number of athletes) with a "Tomar asistencia" (Take attendance) button.
+- Private classes assigned today and upcoming.
+- Empty: "No tienes clases hoy" (You have no classes today).
+
+### 5.2 Take attendance
+
+- Group list: photo, name, present / absent; "Marcar todas presentes" (Mark all present); counter "12 de 15" (12 of 15).
+- **Offline:** banner; each mark stays **"Pendiente de sincronizar"** (Pending sync); when the network returns, "Sincronizando…" (Syncing…) and then "Sincronizado" (Synced).
+- **Conflict:** "Otra persona cambió esta asistencia" (Someone else changed this attendance) (shows the final value and who changed it).
+- Save: success (toast), error (retry), "¿Salir sin guardar?" (Leave without saving?) modal.
+- Empty: group with no athletes.
+
+### 5.3 My athletes
+
+- List with search; profile with data, plan, attendance.
+- Health section visible only with permission; for those without it: "Información restringida" (Restricted information).
+
+### 5.4 Schedule
+
+- Week with group and private classes; detail in a sheet.
+
+## 6. Admin
+
+### 6.1 Home
+
+- Indicators: payments awaiting confirmation, overdue payments, active athletes, today's classes.
+- Alerts: date of birth that doesn't match the minor flag; athletes without a plan; pending terms acceptances.
+
+### 6.2 Athletes
+
+- **Table/list:** search, filters (modality, level, payment status, active/inactive), sorting, pagination; empty and "no results".
+- **Create athlete (form):** first name (required), middle name (optional), first surname (required), second surname (optional), document type and number (required), **"Es adulta"** (Is an adult) flag (default no), modality(ies) and level.
+  - Errors: required fields, document already registered, document format.
+  - **Success: credentials card** with generated username and password, copy button, notice "Entrégalas a la deportista. No se volverán a mostrar." (Give them to the athlete. They won't be shown again.)
+- **Athlete profile** with tabs: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (Data · Plan and level · Payments · Attendance · Private classes · Accepted terms — version, date, guardian).
+  - **Change level or modality:** modal with current level → new, confirmation and toast.
+  - **Edit data:** form with "¿Salir sin guardar?" (Leave without saving?).
+- **Deactivate:** destructive modal "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer." (Her documents will be deleted immediately. This action cannot be undone.) typing the name to confirm; success and "Inactiva" (Inactive) status.
+
+### 6.3 Coaches
+
+- List, creation (same name and document fields; always an adult) with credentials card, profile with assigned groups and private classes, deactivate (destructive modal).
+
+### 6.4 Packages
+
+- **Standard packages:** list by modality and level; create/edit in a sheet (name, modality, level 1–5 or Recreativo — Recreational, classes per month, price); delete with a modal ("Las deportistas con este plan…" — Athletes on this plan…).
+- **Private classes:** unit price (starts at $45.000) and quantity bundles (X classes → price, with calculated savings).
+- Cases: invalid price, duplicate package for the same level, deleting a package in use (blocked with explanation), success with toast.
+
+### 6.5 Groups and timetables
+
+- Groups by discipline, modality, and level; days and times; coach.
+- **Weekly view** of all groups.
+- Cases: schedule clash (warning), group without a coach, deleting a group with athletes (modal), success.
+
+### 6.6 Private classes
+
+- **Schedule:** athlete (only with available credits, shows how many), coach, date and time.
+- List of upcoming and past; reschedule and cancel (modal).
+- Cases: no credits, clash with another of the coach's classes, success.
+
+### 6.7 Payments
+
+- **"Por confirmar" (Awaiting confirmation) inbox** sorted by submission date.
+- **Receipt viewer:** image with zoom or PDF, payment data (athlete, month, expected amount, submission date).
+- **Confirmar** (Confirm; confirmation modal → toast) and **Rechazar** (Reject; reason required, with quick options: incorrect amount, illegible, transfer not received, other).
+- Filters by month and status; overdue after the 5th; history of each payment.
+- Empty: "No hay pagos por confirmar" (No payments awaiting confirmation).
+
+### 6.8 Attendance
+
+- View and correct by class or by athlete; log of who changed what.
+
+### 6.9 Settings
+
+- **Payment reminders:** how many days apart and at what time.
+- **Receipt retention:** months (default 12).
+- **Transfer details** shown to the athlete.
+- **Terms and policy:** current version, publish new version (modal: "Todas las usuarias deberán aceptarla de nuevo" — All users will have to accept it again).
+- Each section with save, success, and error.
+
+## 7. New components
+
+- Dialog, confirmation dialog, and destructive dialog with typed confirmation.
+- Sheet (side on desktop, bottom on mobile).
+- Step stepper.
+- File upload with camera, preview, progress, and error.
+- Image viewer (zoom) and PDF viewer.
+- Date and time picker.
+- Weekly calendar.
+- Data table with filters, sorting, and pagination.
+- Indicator cards with progress bar.
+- Quantity selector (+/−).
+- Price summary in COP.
+- Payment status badges: Pendiente, Vencido, Por confirmar, Confirmado, Rechazado (Pending, Overdue, Awaiting confirmation, Confirmed, Rejected; success and warning colors with AA contrast).
+- Status timeline.
+- Avatar with photo and initials.
+- Credentials card with copy.
+- Offline banner and sync indicator.
+- Install-the-app and enable-notifications prompts.
+- User menu, tooltip, search box, form error summary.
+
+## To define before designing
+
+- **Bank details:** what is shown for the transfer (bank, account number, Nequi or Daviplata).
+- **Athlete PDFs:** which documents are uploaded and who uploads them.

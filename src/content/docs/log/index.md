@@ -207,3 +207,11 @@ Design export now includes "Login · móvil", "Login · tablet", "Login · escri
 - Login with **Usuario** as decided (ADR-0006), not email.
 - "¿Olvidaste tu contraseña?" opens the academy WhatsApp.
 - Keep the desktop text mentioning "tus torneos".
+
+## L38 — 2026-12-27 — Design brief for Claude Design
+
+> Mientras dame una lista detallada de todos los componentes y layouts o paginas necesarias para darle la instruccion a claude design para que trabaje en ellas y poder avazar con eso.
+>
+> Que cubran todos los caos de uso tambien de successs y error, modales, forms, etc...
+
+Recorded in [Design brief](/project/design-brief/).

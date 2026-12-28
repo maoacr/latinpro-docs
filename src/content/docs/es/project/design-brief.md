@@ -1,0 +1,256 @@
+---
+title: Brief de diseño · Fase 1
+description: Pantallas, layouts, componentes y todos los casos de uso (éxito, error, vacío, carga, modales y formularios) que Claude Design debe diseñar para la fase 1.
+sidebar:
+  order: 3
+---
+
+Brief para pegar en Claude Design. Fuente: ADRs de la fase 1 (ADR-0023). Ya diseñado: sistema, componentes base, landing y login.
+
+## Reglas para todas las pantallas
+
+- **Mobile-first** en tres tamaños: **móvil 390**, **tablet 768**, **escritorio 1440**.
+- Sistema existente: tema oscuro, Archivo Black itálica + Inter, componentes shadcn/ui.
+- Colores de texto accesibles (ADR-0031): links `#4D94FF`, errores `#FF6B7A`, bordes de campos `#4A6494`. Contraste WCAG 2.2 AA en todo.
+- Español de Colombia, precios en COP (`$45.000`), fechas `lunes 12 de enero`, horas `4:00 p. m.`.
+- Login con **usuario**, nunca correo. Ningún formulario pide email.
+- Recordatorios solo por **push de la app**; no hay opción de WhatsApp para recordatorios.
+- "Torneos" siempre deshabilitado como **"Próximamente"**.
+
+### Estados obligatorios en cada pantalla
+
+| Estado | Qué mostrar |
+| --- | --- |
+| Cargando | Skeleton con la forma del contenido; botones con spinner y texto en gerundio ("Guardando…") |
+| Vacío | Ilustración o ícono, título, explicación y acción principal |
+| Error de carga | Alerta con mensaje claro y botón "Reintentar" |
+| Sin conexión | Banner superior persistente; acciones que requieren red deshabilitadas con explicación |
+| Éxito | Toast de confirmación (y "Deshacer" cuando aplique) o pantalla de éxito en flujos largos |
+| Sin permiso | Mensaje "No tienes acceso a esta sección" con botón a Inicio |
+
+### Patrones de formulario (aplican a todos)
+
+- Etiqueta visible arriba de cada campo; texto de ayuda debajo cuando haga falta.
+- Marca de campo **obligatorio** u **opcional** consistente.
+- Validación al salir del campo y al enviar: borde en color de error, mensaje debajo del campo, ícono.
+- Al enviar con errores: **resumen de errores** arriba del formulario con links a cada campo, y foco en el primero.
+- Botón principal deshabilitado solo mientras se envía (con spinner), nunca por validación.
+- Error del servidor: alerta arriba del formulario conservando lo escrito.
+- **Cambios sin guardar:** modal "¿Salir sin guardar?" con "Seguir editando" y "Salir sin guardar".
+
+### Patrones de modales y avisos
+
+- **Modal de confirmación:** título, consecuencia, "Cancelar" + acción.
+- **Modal destructivo:** botón rojo, consecuencia explícita y, si es irreversible, escribir el nombre para confirmar.
+- **Sheet:** panel lateral en escritorio, hoja inferior en móvil, para formularios cortos y detalles.
+- **Toasts:** éxito, error, información y advertencia; con acción opcional ("Deshacer", "Ver").
+- **Alertas en línea:** información, éxito, advertencia y error.
+
+## 1. Layouts y estructura
+
+1. **App con sesión:** barra inferior en móvil; barra lateral + encabezado (nombre, rol, menú de usuario) en tablet y escritorio.
+2. **Barra inferior por rol:**
+   - Deportista: Inicio · Mis clases · Pagos · Mi plan · Torneos (Próximamente)
+   - Entrenador: Inicio · Asistencia · Deportistas · Agenda
+   - Admin: Inicio · Deportistas · Pagos · Horarios · Más
+3. **"Más" (admin, móvil):** Entrenadores, Paquetes, Personalizados, Asistencia, Configuración.
+4. **Menú de usuario:** nombre, rol, "Mi perfil", "Cerrar sesión" → modal de confirmación.
+5. **Páginas de sistema:** 404, error general (500), sin conexión, sesión expirada ("Tu sesión terminó, ingresa de nuevo").
+
+## 2. Login (ya diseñado: agregar estados)
+
+- Campos vacíos al enviar → errores por campo.
+- "Usuario o contraseña incorrectos." (sin decir cuál).
+- Cuenta bloqueada: "Demasiados intentos. Intenta de nuevo en 15 minutos." con cuenta regresiva.
+- Sin conexión: "No pudimos conectar. Revisa tu conexión e inténtalo de nuevo."
+- Cargando: botón "Ingresando…".
+- Éxito: redirección (primer ingreso → onboarding; si no → Inicio del rol).
+- Cuenta dada de baja: "Tu cuenta no está activa. Escríbenos por WhatsApp."
+
+## 3. Primer ingreso (onboarding)
+
+### 3.1 Modal de Términos y Condiciones (bloqueante)
+
+- **Variante menor:** nombre completo, tipo y número de documento y parentesco del acudiente (select: Madre, Padre, Tutor legal, Otro) + declaración "Acepto como representante legal de {nombre}".
+- **Variante adulto:** acepta por sí mismo.
+- **Variante nueva versión:** "Actualizamos los términos" con resumen de cambios.
+- Dos casillas: **Términos y condiciones** y **Política de tratamiento de datos**, cada una con link "Leer" que abre el texto completo en un sheet con scroll.
+- Errores: casilla sin marcar, datos del acudiente incompletos o documento inválido.
+- No se puede cerrar con X ni tocando afuera; opción "Cerrar sesión".
+- Éxito: pasa al formulario de datos.
+
+### 3.2 Formulario de datos personales (por pasos)
+
+Indicador "Paso 2 de 5", botones "Atrás" y "Siguiente", progreso guardado al avanzar.
+
+1. **Identidad:** fecha de nacimiento (obligatoria; selector de fecha), foto de perfil (opcional; cámara o galería, recorte circular, vista previa, quitar).
+2. **Contacto:** celular de la deportista (opcional), dirección, barrio, ciudad.
+3. **Acudiente:** celular (obligatorio si es menor); "Agregar segundo acudiente" (nombre, parentesco, celular).
+4. **Emergencia:** nombre y celular (obligatorios).
+5. **Salud (opcional, datos sensibles):** EPS, tipo de sangre (select), alergias, condiciones o lesiones, medicamentos. Nota: "Es opcional. Solo lo ven la administración y tus entrenadoras."
+6. **Resumen:** todos los datos con "Editar" por sección y "Confirmar".
+
+Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada o formato no soportado; error al subir la foto con "Reintentar"; **fecha de nacimiento que indica mayoría de edad en una cuenta marcada como menor** (aviso informativo: "La academia revisará tus datos"); éxito → elegir plan.
+
+### 3.3 Elegir plan
+
+- Tarjetas de paquetes de **su modalidad y nivel** (de ambas si tiene las dos): nombre, clases por mes, precio; seleccionada / no seleccionada.
+- Interruptor **"Agregar clases personalizadas"** → selector de cantidad (+/−) con precio unitario y paquetes por cantidad destacados ("Ahorra $X").
+- **Resumen del mes:** paquete + personalizados = total en COP; nota "Pagas del 1 al 5 de cada mes".
+- Casos: sin paquetes configurados para su nivel ("La academia aún no configuró tu plan. Escríbenos por WhatsApp"); no eligió paquete; error al guardar; éxito → instalar app.
+
+### 3.4 Instalar la app y activar notificaciones
+
+- Guía iPhone ("Compartir → Agregar a pantalla de inicio", con capturas ilustrativas) y Android ("Instalar app").
+- Pedido de permiso de notificaciones con explicación ("Te avisamos de tus clases y pagos").
+- Casos: permiso concedido (éxito); **permiso denegado** (cómo activarlo desde ajustes); navegador no compatible; "Ahora no" → recordatorio discreto en Inicio.
+
+## 4. Deportista
+
+### 4.1 Inicio
+
+- Estado de la suscripción y periodo vigente.
+- **Tarjeta de pago del mes** en cada estado: Pendiente (con días restantes hasta el 5), Vencido (después del 5), Por confirmar, Confirmado, **Rechazado** (motivo + "Subir de nuevo").
+- Clases **compradas, tomadas y restantes** con barra de progreso.
+- Próximas clases (grupales y personalizadas).
+- Personalizados comprados sin agendar ("La academia te asignará fecha y hora").
+- Vacíos: sin plan, sin próximas clases. Aviso si las notificaciones están desactivadas.
+
+### 4.2 Mis clases
+
+- Vista lista y vista semana; filtros: grupales, personalizadas.
+- Detalle de clase (sheet): grupo o entrenador, fecha, hora, lugar, estado de asistencia (asistió, no asistió, pendiente).
+- Vacío: "No tienes clases programadas".
+
+### 4.3 Pagos
+
+- **Mes actual:** total con desglose (paquete + personalizados), **datos para la transferencia** (con botón copiar), fecha límite, estado.
+- **Subir comprobante:** cámara o archivo → vista previa → compresión → subida con progreso → éxito "Comprobante enviado. Queda Por confirmar".
+  - Errores: formato no soportado, archivo muy pesado, falló la subida ("Reintentar"), sin conexión, ya existe un comprobante por confirmar.
+  - Modal "¿Reemplazar comprobante?" si sube otro mientras está por confirmar.
+- **Historial** por mes con badges de estado; vacío "Aún no tienes pagos".
+- **Detalle de pago:** línea de tiempo de estados con fecha y hora, comprobante (o "Comprobante eliminado por antigüedad"), motivo del rechazo.
+
+### 4.4 Mi plan
+
+- Plan actual del mes.
+- **Cambiar plan para el próximo mes:** mismo selector que el onboarding; aviso "Aplica desde el 1 de {mes}".
+- Cambio programado visible con opción "Cancelar cambio" (modal de confirmación).
+- Éxito: toast "Tu plan cambia el 1 de {mes}".
+
+### 4.5 Mi perfil
+
+- Datos en modo lectura, foto, usuario visible.
+- Nota "Para cambiar tus datos, escríbele a la academia".
+- Estado de notificaciones con "Activar".
+
+## 5. Entrenador
+
+### 5.1 Inicio
+
+- Clases de hoy (hora, grupo, cantidad de deportistas) con botón "Tomar asistencia".
+- Personalizados asignados hoy y próximos.
+- Vacío: "No tienes clases hoy".
+
+### 5.2 Tomar asistencia
+
+- Lista del grupo: foto, nombre, presente / ausente; "Marcar todas presentes"; contador "12 de 15".
+- **Sin conexión:** banner; cada marca queda **"Pendiente de sincronizar"**; al volver la red, "Sincronizando…" y luego "Sincronizado".
+- **Conflicto:** "Otra persona cambió esta asistencia" (se muestra el valor final y quién lo cambió).
+- Guardar: éxito (toast), error (reintentar), modal "¿Salir sin guardar?".
+- Vacío: grupo sin deportistas.
+
+### 5.3 Mis deportistas
+
+- Lista con búsqueda; ficha con datos, plan, asistencia.
+- Sección de salud visible solo con permiso; para quien no lo tiene: "Información restringida".
+
+### 5.4 Agenda
+
+- Semana con clases grupales y personalizadas; detalle en sheet.
+
+## 6. Admin
+
+### 6.1 Inicio
+
+- Indicadores: pagos por confirmar, pagos vencidos, deportistas activas, clases de hoy.
+- Alertas: fecha de nacimiento que no coincide con la marca de menor; deportistas sin plan; aceptaciones de términos pendientes.
+
+### 6.2 Deportistas
+
+- **Tabla/lista:** búsqueda, filtros (modalidad, nivel, estado de pago, activa/inactiva), orden, paginación; vacío y "sin resultados".
+- **Crear deportista (formulario):** primer nombre (obligatorio), segundo nombre (opcional), primer apellido (obligatorio), segundo apellido (opcional), tipo y número de documento (obligatorio), marca **"Es adulta"** (por defecto no), modalidad(es) y nivel.
+  - Errores: campos obligatorios, documento ya registrado, formato de documento.
+  - **Éxito: tarjeta de credenciales** con usuario generado y contraseña, botón copiar, aviso "Entrégalas a la deportista. No se volverán a mostrar."
+- **Ficha de la deportista** con pestañas: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (versión, fecha, acudiente).
+  - **Cambiar nivel o modalidad:** modal con nivel actual → nuevo, confirmación y toast.
+  - **Editar datos:** formulario con "¿Salir sin guardar?".
+- **Dar de baja:** modal destructivo "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer." escribiendo el nombre para confirmar; éxito y estado "Inactiva".
+
+### 6.3 Entrenadores
+
+- Lista, alta (mismos campos de nombre y documento; siempre adulto) con tarjeta de credenciales, ficha con grupos y personalizados asignados, dar de baja (modal destructivo).
+
+### 6.4 Paquetes
+
+- **Paquetes estándar:** lista por modalidad y nivel; crear/editar en sheet (nombre, modalidad, nivel 1–5 o Recreativo, clases por mes, precio); borrar con modal ("Las deportistas con este plan…").
+- **Personalizados:** precio unitario (inicia en $45.000) y paquetes por cantidad (X clases → precio, con ahorro calculado).
+- Casos: precio inválido, paquete duplicado para el mismo nivel, borrar un paquete en uso (bloqueado con explicación), éxito con toast.
+
+### 6.5 Grupos y horarios
+
+- Grupos por disciplina, modalidad y nivel; días y horas; entrenador.
+- **Vista semanal** de todos los grupos.
+- Casos: choque de horario (advertencia), grupo sin entrenador, borrar grupo con deportistas (modal), éxito.
+
+### 6.6 Personalizados
+
+- **Agendar:** deportista (solo con créditos disponibles, muestra cuántos), entrenador, fecha y hora.
+- Lista de próximos y pasados; reprogramar y cancelar (modal).
+- Casos: sin créditos, choque con otra clase del entrenador, éxito.
+
+### 6.7 Pagos
+
+- **Bandeja "Por confirmar"** ordenada por fecha de envío.
+- **Visor del comprobante:** imagen con zoom o PDF, datos del pago (deportista, mes, monto esperado, fecha de envío).
+- **Confirmar** (modal de confirmación → toast) y **Rechazar** (motivo obligatorio, con opciones rápidas: monto incorrecto, ilegible, no llegó la transferencia, otro).
+- Filtros por mes y estado; vencidos después del día 5; historial de cada pago.
+- Vacío: "No hay pagos por confirmar".
+
+### 6.8 Asistencia
+
+- Consultar y corregir por clase o por deportista; registro de quién cambió qué.
+
+### 6.9 Configuración
+
+- **Recordatorios de pago:** cada cuántos días y a qué hora.
+- **Retención de comprobantes:** meses (por defecto 12).
+- **Datos para la transferencia** que ve la deportista.
+- **Términos y política:** versión vigente, publicar nueva versión (modal: "Todas las usuarias deberán aceptarla de nuevo").
+- Cada sección con guardar, éxito y error.
+
+## 7. Componentes nuevos
+
+- Diálogo, diálogo de confirmación y diálogo destructivo con confirmación escrita.
+- Sheet (lateral en escritorio, inferior en móvil).
+- Stepper de pasos.
+- Subida de archivo con cámara, vista previa, progreso y error.
+- Visor de imagen (zoom) y PDF.
+- Selector de fecha y de hora.
+- Calendario semanal.
+- Tabla de datos con filtros, orden y paginación.
+- Tarjetas de indicadores con barra de progreso.
+- Selector de cantidad (+/−).
+- Resumen de precio en COP.
+- Badges de estado de pago: Pendiente, Vencido, Por confirmar, Confirmado, Rechazado (colores de éxito y advertencia con contraste AA).
+- Línea de tiempo de estados.
+- Avatar con foto e iniciales.
+- Tarjeta de credenciales con copiar.
+- Banner sin conexión e indicador de sincronización.
+- Avisos de instalar la app y de activar notificaciones.
+- Menú de usuario, tooltip, buscador, resumen de errores de formulario.
+
+## Pendiente de definir antes de diseñar
+
+- **Datos bancarios:** qué se muestra para la transferencia (banco, número de cuenta, Nequi o Daviplata).
+- **PDFs de la deportista:** qué documentos se suben y quién los sube.
