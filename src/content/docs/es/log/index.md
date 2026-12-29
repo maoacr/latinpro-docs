@@ -381,3 +381,17 @@ Confirmado: la fecha de aplicación puede ser pasada (registro retroactivo) o fu
 El dueño quiere que el sistema calcule el valor del primer mes según el horario del grupo (sesiones restantes desde la fecha de ingreso) y el paquete que elija, en lugar de un valor escrito por el admin. Fórmula pendiente de confirmar.
 
 Resuelto: valor por clase × clases restantes en el horario de su grupo (con tope); el admin define el grupo en el alta; el admin puede ajustar con motivo (auditado).
+
+## L60 — 2026-12-29 — Pantallas de Pagos de la deportista (P3): campos, titular, contacto, vencido
+
+Respuestas del dueño (opciones elegidas, textuales):
+
+> 1. "Fecha del pago" y "Referencia de la transferencia": — Agregarlas como opcionales (migración)
+> 2. "Titular" en la pantalla Bre-B: — Agregar titular a cada llave
+> 3. "Contactar a la academia" en un pago rechazado: — WhatsApp de la academia
+> 4. "Vencido": — a que se refeeriria con vencido ? → Sí, solo como etiqueta
+
+- Al subir el comprobante hay dos campos opcionales, fecha del pago y referencia de la transferencia, que se guardan con el pago y los ve el admin.
+- Cada llave Bre-B tiene un titular opcional, que configura el admin y se muestra con su propio botón de copiar cuando existe.
+- "Contactar a la academia" en un pago rechazado abre el WhatsApp de la academia configurado.
+- "Vencido" es solo una etiqueta: un pago pendiente pasado el día de vencimiento (configurable, hoy 5, America/Bogota) sin comprobante enviado se ve como Vencido; sin recargo, bloqueo ni aviso.

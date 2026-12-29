@@ -381,3 +381,17 @@ Confirmed: the effective date may be in the past (backdating) or the future (sch
 Owner wants the system to compute the first-month amount from the group's schedule (remaining sessions from the join date) and the package she chooses, instead of an amount typed by the admin. Formula pending confirmation.
 
 Resolved: price per class × classes left in her group's schedule (capped); the admin sets the group at registration; the admin can adjust with a reason (audited).
+
+## L60 — 2026-12-29 — Athlete Pagos screens (P3): fields, account holder, contact, overdue
+
+Owner answers (verbatim choices):
+
+> 1. "Fecha del pago" y "Referencia de la transferencia": — Agregarlas como opcionales (migración)
+> 2. "Titular" en la pantalla Bre-B: — Agregar titular a cada llave
+> 3. "Contactar a la academia" en un pago rechazado: — WhatsApp de la academia
+> 4. "Vencido": — a que se refeeriria con vencido ? → Sí, solo como etiqueta
+
+- Receipt upload gets two optional fields, payment date and transfer reference, stored with the payment and shown to the admin.
+- Each Bre-B key gets an optional account holder ("Titular"), set by the admin and shown with its own copy button when present.
+- "Contactar a la academia" on a rejected payment opens the academy WhatsApp from settings.
+- "Vencido" is a display label only: a pending payment past the due day (setting, today 5, America/Bogota) without a submitted receipt shows as Vencido; no surcharge, block or notice.
