@@ -438,3 +438,14 @@ Answer to the proposal of building the groups and schedules screens on a separat
 - With no rooms (ADR-0036), a clash is a **coach** with two classes at the same time. It shows a warning and does not block saving (design brief 6.5).
 - Deleting a group removes its schedule and its athletes' memberships and keeps the charges already created.
 - Not decided by the owner yet (see Open topics): deactivating a coach who has groups, and whether a clash should block saving.
+
+## L64 — 2026-12-29 — Automatic first-month charge (P5)
+
+Built under the assignment of L63, following L58 and L59. There are no new owner words in this entry: it records what was built and the choices made where the ADRs were silent.
+
+- The admin chooses the athlete's group when registering her, or later in her profile. It is optional, because a level may not have groups yet.
+- Before choosing, the athlete sees what she pays for the rest of the month and the full total from the next one.
+- Join date, late login within the month, rounding, adjustment and the cases without an automatic charge: see ADR-0037 (L64 items).
+- Example with invented numbers: package of 8 classes for $180.000, group on Tuesdays and Thursdays, joined on Thursday, January 16, 2031. There are 5 classes left, so she pays 180.000 ÷ 8 × 5 = $112.500 in January and $180.000 from February.
+- Deleting a group shows how many athletes are really in it, not everyone of its level.
+- Not decided by the owner yet (see Open topics): first login after the month she joined, due date of the first-month charge, holidays, and personalized classes in that month.

@@ -29,6 +29,10 @@ Each topic moves out of this list once it has an accepted ADR.
 - [ ] Deactivating a coach who still has groups: block it until they are reassigned, or let the admin reassign them in the same step (L63).
 - [ ] Whether a schedule clash should block saving a group; today it only warns (ADR-0010, L63).
 - [ ] Coach profile screen for the admin: it has no design yet (ADR-0030, L63).
+- [ ] First login after the month she joined: the classes of that first month are not charged automatically; today the admin charges them by hand, and only for the current month (ADR-0037, L64).
+- [ ] Due date of a first-month charge: it has none in the ADRs; today it shows as Vencido only once its month ends (ADR-0037, L64).
+- [ ] Holidays: the schedule does not know them, so the first-month charge counts those classes and the admin adjusts it (ADR-0010, ADR-0037, L64).
+- [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
 
 ## Phase 2
 

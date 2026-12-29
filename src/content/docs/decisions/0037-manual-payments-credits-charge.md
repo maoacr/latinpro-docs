@@ -6,13 +6,18 @@ description: Admin may confirm a payment without a receipt with a warning and au
 - **Status**: Accepted
 - **Date**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52, L57
+- **Log**: L51, L52, L57, L58, L59, L64
 
 ## Decision
 
 ## Resolved (log L57)
 
 - **Automatic prorated first month (L59, refines L58):** for an athlete who joins after the due window, the admin sets discipline, modality, level and **group** at registration. When she chooses her package on first login, the system creates the first-month charge: package price ÷ package classes per month × classes left in her group's schedule from her join date to month end (capped at the package's classes). Her package applies in full from the next month. The admin can adjust the computed classes or amount with a required reason (audited).
+  - **Join date (L64):** the day the admin puts her in a group of that discipline, modality and level. It counts, even if she logs in days later.
+  - **Joined on the due days, first login later (L64):** she pays the full package of that month, as L58 says.
+  - **Amount (L64):** rounded once to the nearest whole peso. The charge keeps the package price, classes and group of that moment; a later change of plan does not touch it.
+  - **Adjustment (L64):** only while the payment is Pendiente. Every correction keeps classes and amount before and after, the reason and who made it; the athlete sees the new amount, not the reason.
+  - **No automatic charge (L64):** without a group, with no classes left, or when she first chooses a plan after the month she joined. The admin can create the first-month charge by hand (L58) from her Pagos tab.
 - **Joining mid-month (L58):** an athlete who joins on days 1–5 (the end day is the admin setting `payment_due_end_day`, default 5) pays the full package for that month (her first plan applies to the current month and its charge is created right away). One who joins after day 5 gets a **manual first-month charge** created by the admin: number of classes left in the month, group/schedule she joins, and the amount to pay, written by hand; she sees that pending payment after logging in. From the next month everything follows the normal flow (day-1 charge, package selection). This refines L57 "first plan mid-month → first charge next month".
 
 - Personalized price: unit price × quantity, unless an active bundle exists for exactly that quantity (then the bundle price).

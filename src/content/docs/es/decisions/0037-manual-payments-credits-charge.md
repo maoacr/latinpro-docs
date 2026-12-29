@@ -6,13 +6,18 @@ description: El admin puede confirmar un pago sin comprobante con advertencia y 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52, L57
+- **Log**: L51, L52, L57, L58, L59, L64
 
 ## Decisión
 
 ## Resuelto (log L57)
 
 - **Primer mes proporcional automático (L59, precisa L58):** para una deportista que entra después de la ventana de pago, el admin define disciplina, modalidad, nivel y **grupo** en el alta. Cuando ella elige su paquete en el primer ingreso, el sistema crea el cobro del primer mes: precio del paquete ÷ clases del paquete por mes × clases que quedan en el horario de su grupo desde su fecha de ingreso hasta fin de mes (con tope en las clases del paquete). Su paquete rige completo desde el mes siguiente. El admin puede ajustar las clases o el valor calculados con motivo obligatorio (auditado).
+  - **Fecha de ingreso (L64):** el día en que el admin la pone en un grupo de esa disciplina, modalidad y nivel. Cuenta esa fecha, aunque ella entre a la app días después.
+  - **Ingresó en los días de pago y entró a la app después (L64):** paga el paquete completo de ese mes, como dice L58.
+  - **Valor (L64):** se redondea una sola vez al peso más cercano. El cobro conserva el precio, las clases y el grupo de ese momento; un cambio de plan posterior no lo toca.
+  - **Ajuste (L64):** solo mientras el pago está Pendiente. Cada corrección conserva las clases y el valor de antes y de después, el motivo y quién la hizo; la deportista ve el valor nuevo, no el motivo.
+  - **Sin cobro automático (L64):** si no tiene grupo, si no quedan clases, o si elige su primer plan después del mes en que ingresó. El admin puede crear a mano el cobro del primer mes (L58) desde la pestaña Pagos de ella.
 - **Ingreso a mitad de mes (L58):** si la deportista entra del día 1 al 5 (el día final es el parámetro del admin `payment_due_end_day`, por defecto 5), paga el paquete completo de ese mes (su primer plan aplica al mes en curso y el cobro se genera en el momento). Si entra después del día 5, el admin crea un **cobro manual del primer mes**: cantidad de clases que le quedan en el mes, grupo/horario al que se suma y el valor a pagar, escrito a mano; ella ve ese pago pendiente al ingresar. Desde el mes siguiente todo sigue el flujo normal (cobro el día 1, elección de paquete). Esto precisa L57 "primer plan a mitad de mes → primer cobro el mes siguiente".
 
 - Precio de personalizados: precio unitario × cantidad, salvo que exista un paquete activo con exactamente esa cantidad (entonces, el precio del paquete).
