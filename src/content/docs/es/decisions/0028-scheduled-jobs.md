@@ -23,3 +23,7 @@ description: pg_cron de Supabase ejecuta tareas cada hora que llaman route handl
 - La lógica de las tareas vive en una sola base de código.
 - Las tareas son idempotentes.
 - Cada ejecución queda registrada.
+
+## Implementación (L56)
+
+- pg_cron se activa por migración (`20261228220000_level_history_followups.sql`). Primera tarea: `apply-scheduled-level-changes`, horario `1 5 * * *` UTC (00:01 America/Bogota), ejecutable solo por `service_role`. Verificado en latin-dev.
