@@ -12,6 +12,8 @@ description: Admin may confirm a payment without a receipt with a warning and au
 
 ## Resolved (log L57)
 
+- **Joining mid-month (L58):** an athlete who joins on days 1–5 pays the full package for that month (her first plan applies to the current month and its charge is created right away). One who joins after day 5 gets a **manual first-month charge** created by the admin: number of classes left in the month, group/schedule she joins, and the amount to pay, written by hand; she sees that pending payment after logging in. From the next month everything follows the normal flow (day-1 charge, package selection). This refines L57 "first plan mid-month → first charge next month".
+
 - Personalized price: unit price × quantity, unless an active bundle exists for exactly that quantity (then the bundle price).
 - First plan chosen mid-month: the first charge is on day 1 of the next month.
 - Inactive or retired athletes get no charge on day 1.

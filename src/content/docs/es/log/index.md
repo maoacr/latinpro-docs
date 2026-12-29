@@ -365,3 +365,9 @@ Confirmado: la fecha de aplicación puede ser pasada (registro retroactivo) o fu
 - Un crédito devuelto por cancelación del admin cuenta desde el mes de la clase cancelada (ese mes o el siguiente).
 
 > 7. El mes de la lase cancelada y el mes en que se hizo la cancelacion es practicamente lo mismo porque las clases personalizadas por unidad o paquetes es por mes o para el mes que se paga
+
+## L58 — 2026-12-29 — Ingreso a mitad de mes
+
+> Aqui hay un caso de uso y es que si la niña entre del 1 al 5 de cualquier mes de la academia, entonces paga el paquete normal y completo, pero si entra el 8, 10, 4, 16 y cualquier otro dia del mes, entonces lo que deberia pasar es qe el Admin crea la cuenta de la niña en el sistema y crea de manera manual la cantidad de clases que le quedarian a la deportista para ese mes lectivo y define de que grupo u horario haria parte ademas de escribir manualmente el valor de lo que debera pagar para ese mes, para que este deportista despues de ingresar al sistema pueda ver este valor y pago pendiente por un valor diferente a los paquetes completos normales y apartir del siguiente mes el proceso es el tradicional donde el cobro se empieza a hacer desde el dia 1 y se escogen los paquetes del sistema y todo normal lo que ya hemos hablado
+
+- **Ingreso a mitad de mes (L58):** si la deportista entra del día 1 al 5, paga el paquete completo de ese mes (su primer plan aplica al mes en curso y el cobro se genera en el momento). Si entra después del día 5, el admin crea un **cobro manual del primer mes**: cantidad de clases que le quedan en el mes, grupo/horario al que se suma y el valor a pagar, escrito a mano; ella ve ese pago pendiente al ingresar. Desde el mes siguiente todo sigue el flujo normal (cobro el día 1, elección de paquete). Esto precisa L57 "primer plan a mitad de mes → primer cobro el mes siguiente".

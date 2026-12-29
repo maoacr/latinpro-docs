@@ -365,3 +365,9 @@ Confirmed: the effective date may be in the past (backdating) or the future (sch
 - A credit returned by admin cancellation counts from the cancelled class's month (same or next month).
 
 > 7. El mes de la lase cancelada y el mes en que se hizo la cancelacion es practicamente lo mismo porque las clases personalizadas por unidad o paquetes es por mes o para el mes que se paga
+
+## L58 — 2026-12-29 — Joining mid-month
+
+> Aqui hay un caso de uso y es que si la niña entre del 1 al 5 de cualquier mes de la academia, entonces paga el paquete normal y completo, pero si entra el 8, 10, 4, 16 y cualquier otro dia del mes, entonces lo que deberia pasar es qe el Admin crea la cuenta de la niña en el sistema y crea de manera manual la cantidad de clases que le quedarian a la deportista para ese mes lectivo y define de que grupo u horario haria parte ademas de escribir manualmente el valor de lo que debera pagar para ese mes, para que este deportista despues de ingresar al sistema pueda ver este valor y pago pendiente por un valor diferente a los paquetes completos normales y apartir del siguiente mes el proceso es el tradicional donde el cobro se empieza a hacer desde el dia 1 y se escogen los paquetes del sistema y todo normal lo que ya hemos hablado
+
+- **Joining mid-month (L58):** an athlete who joins on days 1–5 pays the full package for that month (her first plan applies to the current month and its charge is created right away). One who joins after day 5 gets a **manual first-month charge** created by the admin: number of classes left in the month, group/schedule she joins, and the amount to pay, written by hand; she sees that pending payment after logging in. From the next month everything follows the normal flow (day-1 charge, package selection). This refines L57 "first plan mid-month → first charge next month".
