@@ -395,3 +395,19 @@ Respuestas del dueño (opciones elegidas, textuales):
 - Cada llave Bre-B tiene un titular opcional, que configura el admin y se muestra con su propio botón de copiar cuando existe.
 - "Contactar a la academia" en un pago rechazado abre el WhatsApp de la academia configurado.
 - "Vencido" es solo una etiqueta: un pago pendiente pasado el día de vencimiento (configurable, hoy 5, America/Bogota) sin comprobante enviado se ve como Vencido; sin recargo, bloqueo ni aviso.
+
+## L61 — 2026-12-29 — Link de contacto de P3 y alcance de Pagos del admin (P4)
+
+Respuestas del dueño (opciones elegidas, textuales):
+
+> - WhatsApp de "Contactar a la academia": — Alcanza así
+> - Gestión de llaves Bre-B en P4: — Sí, en P4
+> - "Registrar pago manual": — En la ficha y en el visor
+> - Advertencia del pago manual: — Sí, esa propuesta
+> - Pestañas y filtros: — Pestañas + mes + vencidos
+
+- "Contactar a la academia" abre el WhatsApp de la academia que usan la landing y el login (una constante del sitio, no un ajuste del admin).
+- Pagos del admin (P4): bandeja con las pestañas Por confirmar / Confirmados / Rechazados, filtro por mes y filtro de vencidos; visor del comprobante con Confirmar, Rechazar (motivos rápidos, motivo obligatorio) y Registrar pago manual; la ficha de la deportista suma una pestaña Pagos, también con Registrar pago manual.
+- Advertencia del pago manual: "Vas a confirmar este pago sin comprobante de la deportista. Quedará registrado quién lo confirmó y el motivo." con un "Motivo del pago manual" obligatorio.
+- Configuración › llaves Bre-B entra en P4: agregar, editar etiqueta y titular, eliminar con confirmación (al menos una llave activa).
+- Avisar al admin cuando llega un comprobante (ADR-0012) requiere una infraestructura de notificaciones que todavía no existe: queda diferido.

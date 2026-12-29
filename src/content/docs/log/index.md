@@ -395,3 +395,19 @@ Owner answers (verbatim choices):
 - Each Bre-B key gets an optional account holder ("Titular"), set by the admin and shown with its own copy button when present.
 - "Contactar a la academia" on a rejected payment opens the academy WhatsApp from settings.
 - "Vencido" is a display label only: a pending payment past the due day (setting, today 5, America/Bogota) without a submitted receipt shows as Vencido; no surcharge, block or notice.
+
+## L61 — 2026-12-29 — P3 contact link and admin Pagos (P4) scope
+
+Owner answers (verbatim choices):
+
+> - WhatsApp for "Contactar a la academia": — Alcanza así
+> - Bre-B key management in P4: — Sí, en P4
+> - "Registrar pago manual": — En la ficha y en el visor
+> - Manual payment warning: — Sí, esa propuesta
+> - Tabs and filters: — Pestañas + mes + vencidos
+
+- "Contactar a la academia" opens the academy WhatsApp used by the landing and the login (a site constant, not an admin setting).
+- Admin Pagos (P4): to-confirm inbox with the tabs Por confirmar / Confirmados / Rechazados, a month filter and an overdue filter; receipt viewer with Confirmar, Rechazar (quick reasons, mandatory reason) and Registrar pago manual; the athlete profile gets a Pagos tab with Registrar pago manual too.
+- Manual payment warning: "Vas a confirmar este pago sin comprobante de la deportista. Quedará registrado quién lo confirmó y el motivo." with a mandatory "Motivo del pago manual".
+- Settings › Bre-B keys is part of P4: add, edit label and account holder, delete with confirmation (at least one active key).
+- Notifying the admin when a receipt arrives (ADR-0012) needs notification infrastructure that does not exist yet: deferred.
