@@ -424,3 +424,17 @@ Owner answers (verbatim choices):
 - Vercel Preview now has the latin-dev URL, anon key and service role key, so preview deployments work against latin-dev (ADR-0020). The `…-git-main-…` alias is the production deployment of main; a latin-dev preview of main comes from `vercel deploy` without `--prod`.
 - Demo data for development only: `pnpm seed:dev-demo -- --project-ref <dev ref>` (refuses any other project; reuses the active package of each catalog slot).
 - From now on every new migration goes to latin-dev first and to latin-prod when merged to main; a migration already applied to production is never edited.
+
+## L63 — 2026-12-29 — Admin coaches, groups and schedules
+
+> De ahora en adelante tu estas a cargo del proyecto, como Softfware Engineer y Product owner, y Forware Deploy Engineer , arranquemos a trabajar.
+
+Answer to the proposal of building the groups and schedules screens on a separate branch, following the ADRs where the design differs.
+
+- Order: coaches (every group needs an active one), then groups, then schedules. The automatic first month (ADR-0037, L59) comes after them.
+- A coach is registered with the athlete's identity fields (ADR-0006), always as an adult, and her credentials are shown once.
+- A group has a **name**, as in the design. It is not unique, because several groups may share discipline, modality and level (L49).
+- A group trains on one or more days, Monday to Sunday, each with its start and end time.
+- With no rooms (ADR-0036), a clash is a **coach** with two classes at the same time. It shows a warning and does not block saving (design brief 6.5).
+- Deleting a group removes its schedule and its athletes' memberships and keeps the charges already created.
+- Not decided by the owner yet (see Open topics): deactivating a coach who has groups, and whether a clash should block saving.

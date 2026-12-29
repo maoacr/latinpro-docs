@@ -6,7 +6,7 @@ description: El admin configura los horarios de entrenamiento; la app recuerda l
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11
+- **Log**: L10, L11, L63
 
 ## Decisión
 
@@ -15,6 +15,11 @@ description: El admin configura los horarios de entrenamiento; la app recuerda l
 
 - El admin agenda las clases personalizadas (entrenador, fecha y hora).
 - Los recordatorios llegan como **notificaciones push de la PWA** (Web Push).
+
+**Grupos (log L63).** Un grupo tiene un nombre (de 1 a 60 caracteres, no único), un entrenador activo y uno o más
+horarios semanales con día (de lunes a domingo), hora de inicio y hora de fin. El grupo y sus horarios se guardan juntos o no se guarda nada.
+Los horarios de un mismo grupo no se pueden cruzar. Un entrenador con dos clases a la misma hora genera una advertencia de choque que no
+impide guardar; no hay salas (ADR-0036).
 
 ## Consecuencias
 

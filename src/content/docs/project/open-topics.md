@@ -26,6 +26,9 @@ Each topic moves out of this list once it has an accepted ADR.
 
 - [x] `pwa` repository remote: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Pricing of a personalized quantity that matches no bundle (ADR-0013).
+- [ ] Deactivating a coach who still has groups: block it until they are reassigned, or let the admin reassign them in the same step (L63).
+- [ ] Whether a schedule clash should block saving a group; today it only warns (ADR-0010, L63).
+- [ ] Coach profile screen for the admin: it has no design yet (ADR-0030, L63).
 
 ## Phase 2
 

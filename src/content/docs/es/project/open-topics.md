@@ -26,6 +26,9 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 
 - [x] Remoto del repositorio `pwa`: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Precio de una cantidad de personalizados que no coincide con ningún paquete (ADR-0013).
+- [ ] Dar de baja a un entrenador que todavía tiene grupos: impedirlo hasta reasignarlos, o dejar que el admin los reasigne en el mismo paso (L63).
+- [ ] Si un choque de horario debe impedir guardar el grupo; hoy solo advierte (ADR-0010, L63).
+- [ ] Ficha del entrenador para el admin: todavía no tiene diseño (ADR-0030, L63).
 
 ## Fase 2
 

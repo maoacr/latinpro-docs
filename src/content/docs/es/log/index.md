@@ -424,3 +424,17 @@ Respuestas del dueño (opciones elegidas, textuales):
 - Vercel Preview tiene la URL, la anon key y la service role key de latin-dev, así que los deploys de preview funcionan contra latin-dev (ADR-0020). El alias `…-git-main-…` es el deploy de producción de main; un preview de main sobre latin-dev se hace con `vercel deploy` sin `--prod`.
 - Datos de demostración solo para desarrollo: `pnpm seed:dev-demo -- --project-ref <ref de dev>` (rechaza cualquier otro proyecto; reutiliza el paquete activo de cada lugar del catálogo).
 - De acá en adelante cada migración nueva va primero a latin-dev y a latin-prod al mergearse a main; una migración ya aplicada en producción nunca se edita.
+
+## L63 — 2026-12-29 — Entrenadores, grupos y horarios del admin
+
+> De ahora en adelante tu estas a cargo del proyecto, como Softfware Engineer y Product owner, y Forware Deploy Engineer , arranquemos a trabajar.
+
+Respuesta a la propuesta de construir las pantallas de grupos y horarios en una rama aparte, siguiendo los ADR donde el diseño no coincide.
+
+- Orden: entrenadores (todo grupo necesita uno activo), después grupos y después horarios. El primer mes automático (ADR-0037, L59) va después.
+- El entrenador se registra con los campos de identidad de la deportista (ADR-0006), siempre como adulto, y sus credenciales se muestran una sola vez.
+- El grupo tiene un **nombre**, como en el diseño. No es único, porque varios grupos pueden compartir disciplina, modalidad y nivel (L49).
+- El grupo entrena uno o más días, de lunes a domingo, cada uno con su hora de inicio y de fin.
+- Sin salas (ADR-0036), un choque es un **entrenador** con dos clases a la misma hora. Se muestra una advertencia y no impide guardar (brief de diseño 6.5).
+- Borrar un grupo elimina su horario y la pertenencia de sus deportistas, y conserva los cobros ya creados.
+- Sin decisión del dueño todavía (ver Temas abiertos): dar de baja a un entrenador que tiene grupos, y si un choque debe impedir guardar.
