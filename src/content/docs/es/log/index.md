@@ -353,3 +353,15 @@ Confirmado: la fecha de aplicación puede ser pasada (registro retroactivo) o fu
 > Fechas anteriores al alta: ¿se puede poner un "Aplica desde" anterior a la fecha de alta de la deportista? No
 > Cancelar un cambio "Programado": ¿agregamos la opción en el historial? Si
 > Motivo al desactivar entrenadores y admins: ¿también lo necesitan, o solo las deportistas? Si, mejor que este .
+
+## L57 — 2026-12-29 — Reglas de pagos
+
+- Precio de personalizados: precio unitario × cantidad, salvo que exista un paquete activo con exactamente esa cantidad (entonces, el precio del paquete).
+- Primer plan elegido a mitad de mes: el primer cobro es el día 1 del mes siguiente.
+- Las deportistas inactivas o retiradas no reciben cobro el día 1.
+- Los créditos de personalizados comprados quedan disponibles solo cuando el pago está Confirmado.
+- El pago manual también se permite cuando ya hay un comprobante "Por confirmar".
+- Límites de tamaño (configurables por el admin): comprobantes 5 MB, documentos 10 MB.
+- Un crédito devuelto por cancelación del admin cuenta desde el mes de la clase cancelada (ese mes o el siguiente).
+
+> 7. El mes de la lase cancelada y el mes en que se hizo la cancelacion es practicamente lo mismo porque las clases personalizadas por unidad o paquetes es por mes o para el mes que se paga

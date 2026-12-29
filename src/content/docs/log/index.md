@@ -353,3 +353,15 @@ Confirmed: the effective date may be in the past (backdating) or the future (sch
 > Fechas anteriores al alta: ¿se puede poner un "Aplica desde" anterior a la fecha de alta de la deportista? No
 > Cancelar un cambio "Programado": ¿agregamos la opción en el historial? Si
 > Motivo al desactivar entrenadores y admins: ¿también lo necesitan, o solo las deportistas? Si, mejor que este .
+
+## L57 — 2026-12-29 — Payment rules
+
+- Personalized price: unit price × quantity, unless an active bundle exists for exactly that quantity (then the bundle price).
+- First plan chosen mid-month: the first charge is on day 1 of the next month.
+- Inactive or retired athletes get no charge on day 1.
+- Bought personalized credits become available only when the payment is Confirmed.
+- Manual payment is also allowed when a receipt is already "Por confirmar".
+- File size limits (admin-configurable): receipts 5 MB, documents 10 MB.
+- A credit returned by admin cancellation counts from the cancelled class's month (same or next month).
+
+> 7. El mes de la lase cancelada y el mes en que se hizo la cancelacion es practicamente lo mismo porque las clases personalizadas por unidad o paquetes es por mes o para el mes que se paga

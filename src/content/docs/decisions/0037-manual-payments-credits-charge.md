@@ -6,9 +6,20 @@ description: Admin may confirm a payment without a receipt with a warning and au
 - **Status**: Accepted
 - **Date**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52
+- **Log**: L51, L52, L57
 
 ## Decision
+
+## Resolved (log L57)
+
+- Personalized price: unit price × quantity, unless an active bundle exists for exactly that quantity (then the bundle price).
+- First plan chosen mid-month: the first charge is on day 1 of the next month.
+- Inactive or retired athletes get no charge on day 1.
+- Bought personalized credits become available only when the payment is Confirmed.
+- Manual payment is also allowed when a receipt is already "Por confirmar".
+- File size limits (admin-configurable): receipts 5 MB, documents 10 MB.
+- A credit returned by admin cancellation counts from the cancelled class's month (same or next month).
+
 
 **Manual payment.** The admin can register a payment without a receipt (e.g. cash). The payment is marked as **manual**, the UI shows a
 visible warning that no receipt was received from the athlete, and the audit log records who registered it, when, and why.
