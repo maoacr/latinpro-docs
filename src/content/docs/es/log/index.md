@@ -441,11 +441,16 @@ Respuesta a la propuesta de construir las pantallas de grupos y horarios en una 
 
 ## L64 — 2026-12-29 — Cobro automático del primer mes (P5)
 
-Construido con el encargo de L63, siguiendo L58 y L59. Esta entrada no tiene palabras nuevas del dueño: registra lo construido y lo que se eligió donde los ADR no decían nada.
+Construido con el encargo de L63, siguiendo L58 y L59.
+
+- Dueño, ante la pregunta "¿Lo subo con las dos reglas que te sugerí: cobrar el mes de ingreso aunque abra la app después, y 5 días de plazo para el primer pago?": "Si claro, el paso a paso lo diriges tu, tenemos que avanzar con ese MVP para salir a produccion cuanto antes".
+- Decidido con esa respuesta: el mes en que ingresó se cobra aunque abra la app en un mes posterior, y el cobro del primer mes vence 5 días después de crearse (ADR-0037).
+
+Lo demás registra lo construido y lo que se eligió donde los ADR no decían nada:
 
 - El admin elige el grupo de la deportista al registrarla, o después en su perfil. Es opcional, porque un nivel puede no tener grupos todavía.
 - Antes de elegir, la deportista ve cuánto paga por lo que queda del mes y el total completo desde el mes siguiente.
-- Fecha de ingreso, entrada tardía a la app en el mismo mes, redondeo, ajuste y casos sin cobro automático: ver ADR-0037 (puntos L64).
+- Fecha de ingreso, valor si ingresó en los días de pago, redondeo, ajuste y casos sin cobro automático: ver ADR-0037 (puntos L64).
 - Ejemplo con números inventados: paquete de 8 clases por $180.000, grupo de martes y jueves, ingreso el jueves 16 de enero de 2031. Quedan 5 clases, así que paga 180.000 ÷ 8 × 5 = $112.500 en enero y $180.000 desde febrero.
 - Al borrar un grupo se muestra cuántas deportistas están de verdad en él, no todas las de su nivel.
-- Sin decisión del dueño todavía (ver Temas abiertos): primer ingreso a la app después del mes en que se inscribió, fecha límite del cobro del primer mes, festivos y clases personalizadas en ese mes.
+- Sin decisión del dueño todavía (ver Temas abiertos): los meses entre el ingreso y la elección del plan, los festivos y las clases personalizadas en el primer mes.

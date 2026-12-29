@@ -441,11 +441,16 @@ Answer to the proposal of building the groups and schedules screens on a separat
 
 ## L64 — 2026-12-29 — Automatic first-month charge (P5)
 
-Built under the assignment of L63, following L58 and L59. There are no new owner words in this entry: it records what was built and the choices made where the ADRs were silent.
+Built under the assignment of L63, following L58 and L59.
+
+- Owner, asked "¿Lo subo con las dos reglas que te sugerí: cobrar el mes de ingreso aunque abra la app después, y 5 días de plazo para el primer pago?": "Si claro, el paso a paso lo diriges tu, tenemos que avanzar con ese MVP para salir a produccion cuanto antes".
+- Decided with that answer: the month she joined is charged even if she opens the app in a later month, and the first-month charge is due 5 days after it is created (ADR-0037).
+
+The rest records what was built and the choices made where the ADRs were silent:
 
 - The admin chooses the athlete's group when registering her, or later in her profile. It is optional, because a level may not have groups yet.
 - Before choosing, the athlete sees what she pays for the rest of the month and the full total from the next one.
-- Join date, late login within the month, rounding, adjustment and the cases without an automatic charge: see ADR-0037 (L64 items).
+- Join date, amount when she joined on the due days, rounding, adjustment and the cases without an automatic charge: see ADR-0037 (L64 items).
 - Example with invented numbers: package of 8 classes for $180.000, group on Tuesdays and Thursdays, joined on Thursday, January 16, 2031. There are 5 classes left, so she pays 180.000 ÷ 8 × 5 = $112.500 in January and $180.000 from February.
 - Deleting a group shows how many athletes are really in it, not everyone of its level.
-- Not decided by the owner yet (see Open topics): first login after the month she joined, due date of the first-month charge, holidays, and personalized classes in that month.
+- Not decided by the owner yet (see Open topics): the months between joining and choosing a plan, holidays, and personalized classes in the first month.
