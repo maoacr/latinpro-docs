@@ -35,6 +35,13 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - precio de la clase personalizada individual (por defecto 45.000);
   - llaves Bre-B.
 
+## Resuelto (log L56)
+
+- Una tarea diaria a las 00:01 (America/Bogota) aplica los cambios de nivel programados en su fecha.
+- "Aplica desde" no puede ser anterior a la fecha de alta de la deportista.
+- El admin puede cancelar un cambio "Programado" desde el historial de nivel (con confirmación; auditado).
+- Desactivar entrenadores y admins también pide un motivo de la misma lista.
+
 ## Resuelto (log L54)
 
 - Los motivos de cambio de estado (Inactiva y Retirada) son una lista fija: Lesión, Cambio de ciudad, Motivos económicos, Cambio de academia, Otro. "Otro" abre un campo de texto obligatorio.

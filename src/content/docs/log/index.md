@@ -341,3 +341,15 @@ Confirmed: the effective date may be in the past (backdating) or the future (sch
 
 - Admin mobile "Más" opens the "Estructura movil mas" list (Entrenadores, Paquetes, Personalizados, Documentos, Asistencia, Configuración, Mi cuenta, Cerrar sesión).
 - Coach and athlete mobile follow their "Entrenador/Deportista · movil · …" boards (icon header, avatar, inset bar with blue pill), like admin.
+
+## L56 — 2026-12-28 — Scheduled level changes and staff reasons
+
+- A daily job at 00:01 (America/Bogota) applies scheduled level changes on their effective date.
+- "Aplica desde" cannot be earlier than the athlete's registration date.
+- The admin can cancel a "Programado" change from the level history (with confirmation; audited).
+- Deactivating coaches and admins also requires a reason from the same list.
+
+> Cambios de nivel programados: ¿hago una tarea diaria que los aplique en su fecha? : Si, puede ser ejecutado a las 00:01 hrs
+> Fechas anteriores al alta: ¿se puede poner un "Aplica desde" anterior a la fecha de alta de la deportista? No
+> Cancelar un cambio "Programado": ¿agregamos la opción en el historial? Si
+> Motivo al desactivar entrenadores y admins: ¿también lo necesitan, o solo las deportistas? Si, mejor que este .

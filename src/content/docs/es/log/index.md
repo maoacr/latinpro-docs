@@ -341,3 +341,15 @@ Confirmado: la fecha de aplicación puede ser pasada (registro retroactivo) o fu
 
 - "Más" del admin en móvil abre la lista de "Estructura movil mas" (Entrenadores, Paquetes, Personalizados, Documentos, Asistencia, Configuración, Mi cuenta, Cerrar sesión).
 - Entrenadora y deportista en móvil siguen sus pantallas "Entrenador/Deportista · movil · …" (encabezado con ícono, avatar, barra con pastilla azul), igual que el admin.
+
+## L56 — 2026-12-28 — Cambios de nivel programados y motivos del personal
+
+- Una tarea diaria a las 00:01 (America/Bogota) aplica los cambios de nivel programados en su fecha.
+- "Aplica desde" no puede ser anterior a la fecha de alta de la deportista.
+- El admin puede cancelar un cambio "Programado" desde el historial de nivel (con confirmación; auditado).
+- Desactivar entrenadores y admins también pide un motivo de la misma lista.
+
+> Cambios de nivel programados: ¿hago una tarea diaria que los aplique en su fecha? : Si, puede ser ejecutado a las 00:01 hrs
+> Fechas anteriores al alta: ¿se puede poner un "Aplica desde" anterior a la fecha de alta de la deportista? No
+> Cancelar un cambio "Programado": ¿agregamos la opción en el historial? Si
+> Motivo al desactivar entrenadores y admins: ¿también lo necesitan, o solo las deportistas? Si, mejor que este .

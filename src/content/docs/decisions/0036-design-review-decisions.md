@@ -35,6 +35,13 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - single personalized class price (default 45,000);
   - Bre-B keys.
 
+## Resolved (log L56)
+
+- A daily job at 00:01 (America/Bogota) applies scheduled level changes on their effective date.
+- "Aplica desde" cannot be earlier than the athlete's registration date.
+- The admin can cancel a "Programado" change from the level history (with confirmation; audited).
+- Deactivating coaches and admins also requires a reason from the same list.
+
 ## Resolved (log L54)
 
 - Status reasons (Inactiva and Retirada) are a fixed list: Lesión, Cambio de ciudad, Motivos económicos, Cambio de academia, Otro. "Otro" opens a required free-text field.
