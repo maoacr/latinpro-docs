@@ -12,6 +12,7 @@ description: Admin may confirm a payment without a receipt with a warning and au
 
 ## Resolved (log L57)
 
+- **Automatic prorated first month (L59, refines L58):** for an athlete who joins after the due window, the admin sets discipline, modality, level and **group** at registration. When she chooses her package on first login, the system creates the first-month charge: package price ÷ package classes per month × classes left in her group's schedule from her join date to month end (capped at the package's classes). Her package applies in full from the next month. The admin can adjust the computed classes or amount with a required reason (audited).
 - **Joining mid-month (L58):** an athlete who joins on days 1–5 (the end day is the admin setting `payment_due_end_day`, default 5) pays the full package for that month (her first plan applies to the current month and its charge is created right away). One who joins after day 5 gets a **manual first-month charge** created by the admin: number of classes left in the month, group/schedule she joins, and the amount to pay, written by hand; she sees that pending payment after logging in. From the next month everything follows the normal flow (day-1 charge, package selection). This refines L57 "first plan mid-month → first charge next month".
 
 - Personalized price: unit price × quantity, unless an active bundle exists for exactly that quantity (then the bundle price).

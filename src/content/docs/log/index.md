@@ -379,3 +379,5 @@ Confirmed: the effective date may be in the past (backdating) or the future (sch
 > Como el sistema conoce los horarios de clases, el sistema mismo deberia poder hacer la cuenta y definir cuanto debe pagar realmente la persona por las clases restantes a las que realmente pueda asistir ese mes deacuerdo a su fecha de entrada y basados en el paquete que escoja
 
 Owner wants the system to compute the first-month amount from the group's schedule (remaining sessions from the join date) and the package she chooses, instead of an amount typed by the admin. Formula pending confirmation.
+
+Resolved: price per class × classes left in her group's schedule (capped); the admin sets the group at registration; the admin can adjust with a reason (audited).

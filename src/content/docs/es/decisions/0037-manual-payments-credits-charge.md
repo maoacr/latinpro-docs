@@ -12,6 +12,7 @@ description: El admin puede confirmar un pago sin comprobante con advertencia y 
 
 ## Resuelto (log L57)
 
+- **Primer mes proporcional automático (L59, precisa L58):** para una deportista que entra después de la ventana de pago, el admin define disciplina, modalidad, nivel y **grupo** en el alta. Cuando ella elige su paquete en el primer ingreso, el sistema crea el cobro del primer mes: precio del paquete ÷ clases del paquete por mes × clases que quedan en el horario de su grupo desde su fecha de ingreso hasta fin de mes (con tope en las clases del paquete). Su paquete rige completo desde el mes siguiente. El admin puede ajustar las clases o el valor calculados con motivo obligatorio (auditado).
 - **Ingreso a mitad de mes (L58):** si la deportista entra del día 1 al 5 (el día final es el parámetro del admin `payment_due_end_day`, por defecto 5), paga el paquete completo de ese mes (su primer plan aplica al mes en curso y el cobro se genera en el momento). Si entra después del día 5, el admin crea un **cobro manual del primer mes**: cantidad de clases que le quedan en el mes, grupo/horario al que se suma y el valor a pagar, escrito a mano; ella ve ese pago pendiente al ingresar. Desde el mes siguiente todo sigue el flujo normal (cobro el día 1, elección de paquete). Esto precisa L57 "primer plan a mitad de mes → primer cobro el mes siguiente".
 
 - Precio de personalizados: precio unitario × cantidad, salvo que exista un paquete activo con exactamente esa cantidad (entonces, el precio del paquete).

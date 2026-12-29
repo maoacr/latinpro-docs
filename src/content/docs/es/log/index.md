@@ -379,3 +379,5 @@ Confirmado: la fecha de aplicación puede ser pasada (registro retroactivo) o fu
 > Como el sistema conoce los horarios de clases, el sistema mismo deberia poder hacer la cuenta y definir cuanto debe pagar realmente la persona por las clases restantes a las que realmente pueda asistir ese mes deacuerdo a su fecha de entrada y basados en el paquete que escoja
 
 El dueño quiere que el sistema calcule el valor del primer mes según el horario del grupo (sesiones restantes desde la fecha de ingreso) y el paquete que elija, en lugar de un valor escrito por el admin. Fórmula pendiente de confirmar.
+
+Resuelto: valor por clase × clases restantes en el horario de su grupo (con tope); el admin define el grupo en el alta; el admin puede ajustar con motivo (auditado).
