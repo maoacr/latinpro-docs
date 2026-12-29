@@ -411,3 +411,16 @@ Owner answers (verbatim choices):
 - Manual payment warning: "Vas a confirmar este pago sin comprobante de la deportista. Quedará registrado quién lo confirmó y el motivo." with a mandatory "Motivo del pago manual".
 - Settings › Bre-B keys is part of P4: add, edit label and account holder, delete with confirmation (at least one active key).
 - Notifying the admin when a receipt arrives (ADR-0012) needs notification infrastructure that does not exist yet: deferred.
+
+## L62 — 2026-12-29 — Environments: preview on latin-dev, production migrated and closed
+
+> crees que debamos realizar migraciones ya o mas adelante cuando esten mas ppulidos los flujos y el sistema
+
+> Listo el pus, lo hice con el valor que esta en Session Pooler
+
+> Listo, usuario creado y funcioonando en producion
+
+- Production (latin-prod) has every migration (pushed through the session pooler, port 5432), the function grants checked (authenticated yes, anon no), its first admin (`pnpm admin:bootstrap`) and the Vercel production deployment with its service role key. It stays closed (admin only) until launch: legal texts first.
+- Vercel Preview now has the latin-dev URL, anon key and service role key, so preview deployments work against latin-dev (ADR-0020). The `…-git-main-…` alias is the production deployment of main; a latin-dev preview of main comes from `vercel deploy` without `--prod`.
+- Demo data for development only: `pnpm seed:dev-demo -- --project-ref <dev ref>` (refuses any other project; reuses the active package of each catalog slot).
+- From now on every new migration goes to latin-dev first and to latin-prod when merged to main; a migration already applied to production is never edited.

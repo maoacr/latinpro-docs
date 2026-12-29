@@ -411,3 +411,16 @@ Respuestas del dueño (opciones elegidas, textuales):
 - Advertencia del pago manual: "Vas a confirmar este pago sin comprobante de la deportista. Quedará registrado quién lo confirmó y el motivo." con un "Motivo del pago manual" obligatorio.
 - Configuración › llaves Bre-B entra en P4: agregar, editar etiqueta y titular, eliminar con confirmación (al menos una llave activa).
 - Avisar al admin cuando llega un comprobante (ADR-0012) requiere una infraestructura de notificaciones que todavía no existe: queda diferido.
+
+## L62 — 2026-12-29 — Entornos: preview sobre latin-dev, producción migrada y cerrada
+
+> crees que debamos realizar migraciones ya o mas adelante cuando esten mas ppulidos los flujos y el sistema
+
+> Listo el pus, lo hice con el valor que esta en Session Pooler
+
+> Listo, usuario creado y funcioonando en producion
+
+- Producción (latin-prod) tiene todas las migraciones (aplicadas por el session pooler, puerto 5432), los permisos de las funciones verificados (authenticated sí, anon no), su primer admin (`pnpm admin:bootstrap`) y el deploy de producción de Vercel con su service role key. Queda cerrada (solo el admin) hasta el lanzamiento: antes, los textos legales.
+- Vercel Preview tiene la URL, la anon key y la service role key de latin-dev, así que los deploys de preview funcionan contra latin-dev (ADR-0020). El alias `…-git-main-…` es el deploy de producción de main; un preview de main sobre latin-dev se hace con `vercel deploy` sin `--prod`.
+- Datos de demostración solo para desarrollo: `pnpm seed:dev-demo -- --project-ref <ref de dev>` (rechaza cualquier otro proyecto; reutiliza el paquete activo de cada lugar del catálogo).
+- De acá en adelante cada migración nueva va primero a latin-dev y a latin-prod al mergearse a main; una migración ya aplicada en producción nunca se edita.
