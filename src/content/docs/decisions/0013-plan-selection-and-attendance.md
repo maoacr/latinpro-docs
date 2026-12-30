@@ -6,7 +6,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L67, L68, L70, L73
+- **Log**: L13, L67, L68, L70, L73, L74
 
 ## Decision
 
@@ -26,7 +26,7 @@ description: The athlete picks her monthly package and personalized classes; coa
   > El administrador previamente va a configurar el valor de cada clase adicional de personalizados, además de crear los diferentes precios por X cantidades o llamados paquetes de clases, para que a la deportista le haga ir más económico.
 
   The admin sets a unit price per additional personalized class and price tiers for X quantities (bundles) that are cheaper per class.
-- (c) Personalized classes bought become credit for the month; the admin schedules them afterwards (date, time, coach), per ADR-0010.
+- (c) Personalized classes bought become credit for the month once the payment is confirmed; the athlete then books them (date, hour, coach), per ADR-0038. Until log L74 the admin scheduled them.
 
 ## Attendance (log L67)
 

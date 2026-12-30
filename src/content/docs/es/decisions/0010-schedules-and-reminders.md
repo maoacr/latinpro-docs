@@ -6,14 +6,14 @@ description: El admin configura los horarios de entrenamiento; la app recuerda l
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11, L63, L65
+- **Log**: L10, L11, L63, L65, L74
 
 ## Decisión
 
 - Desde el panel de administración, el admin configura qué grupo (disciplina, modalidad, nivel) entrena qué días de la semana y a qué horas.
 - La app envía recordatorios de las clases programadas, tanto grupales como personalizadas.
 
-- El admin agenda las clases personalizadas (entrenador, fecha y hora).
+- La deportista agenda sus clases personalizadas (entrenador, fecha y hora), y el admin puede hacerlo por ella; el horario de los grupos cabe en el de la academia (ADR-0038, log L74).
 - Los recordatorios llegan como **notificaciones push de la PWA** (Web Push).
 
 **Grupos (log L63).** Un grupo tiene un nombre (de 1 a 60 caracteres, no único), un entrenador activo y uno o más

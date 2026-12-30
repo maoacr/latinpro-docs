@@ -34,7 +34,8 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - meses de retención de comprobantes (por defecto 12);
   - precio de la clase personalizada individual (por defecto 45.000);
   - llaves Bre-B;
-  - días que tiene un entrenador para marcar una clase (por defecto 7, log L67; todavía no tiene campo en "Configuración").
+  - días que tiene un entrenador para marcar una clase (por defecto 7, log L67; todavía no tiene campo en "Configuración");
+  - duración de una clase personalizada (60 minutos por defecto) y anticipación de los cambios de la deportista (24 horas por defecto), todavía sin campo en "Configuración" (ADR-0038).
 
 ## Resuelto (log L56)
 

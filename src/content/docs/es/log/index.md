@@ -574,3 +574,29 @@ A la propuesta de que el admin vea en la ficha de cada deportista el paquete que
 - "Plan y nivel" muestra el paquete de este mes, su total y el cambio para el mes siguiente. Queda claro cuando todavía no ha elegido.
 - Solo de lectura: lo elige la deportista (ADR-0013). No está decidido si el admin también puede asignar uno.
 - Un paquete que ya no se ofrece aparece como "Inactivo": ella lo conserva hasta que elija otro (ADR-0013).
+
+## L74 — 2026-12-30 — Horario de la academia, y la deportista agenda sus personalizadas
+
+El dueño escribió:
+
+> Vamos a hablar sobre los personalizados, que son slots de 1 hora, y los horarios de clase. Resulta que la academia tiene un horario de servicio de 8 de la mañana a 12 del mediodía y de 2 de la tarde a 8 de la noche. Pero en la academia tenemos también entrenadores, y estos entrenadores no trabajan todos los días, solamente con ciertos grupos de trabajo o a ciertas horas. Entonces lo ideal sería que el sistema fuera súper granular hasta el punto en el que el administrador puede configurar el horario de servicio que tiene en la academia, un horario general, pero que pueda ajustar si algún día no abre por alguna razón. Puede ser porque es un día festivo, o si por algún motivo personal solo puede abrir mediodía. Entonces el administrador debe tener la capacidad de bloquear o cerrar ciertos espacios en algunos días y algunos rangos horarios, o todo el día por algún motivo. Y basado en este horario general de la disponibilidad del servicio, es que vamos a poder agendar los horarios de las clases de los diferentes grupos. Entonces, por otro lado, resulta que los personalizados, después de hablar con el dueño de la academia, decidimos que el deportista tiene la facultad, la habilidad o la capacidad de escoger a qué profesor quiere en el personalizado y la hora en la que quiere el personalizado, todo dentro de la disponibilidad general de la academia, porque usualmente los personalizados se hacen los sábados y domingos, o en algunos horarios de las tardes. Pero entonces la idea es que después de que la niña paga y confirma, el pago es confirmado, entonces la niña puede agendar sus clases los días que prefiera y con el profesor que prefiera. ¿Cómo te parece esta dinámica completa de el manejo de horarios? Igual también procesa la información de tal manera que la entiendas y puedas cubrir la mayoría de los edge cases o casos de uso extremos del sistema para el manejo de horarios entre la academia, los docentes y los deportistas.
+
+Y después: "Efectivamente son bloques de una hora".
+
+- Queda en el ADR-0038. Reemplaza "el admin las agenda" del ADR-0010, L11 y L14.
+- Supuesto, dicho al dueño y sin objeción: el admin define las horas de cada entrenador, y el entrenador no aprueba cada clase.
+- **Fuera de las palabras del dueño, decidido por el equipo:** el horario empieza igual todos los días de la semana; las horas libres van una tras otra desde cada apertura; si mientras tanto se agenda una clase, la app pregunta otra vez; un cierre cancela clases de grupo y un cambio del horario habitual no.
+- Las fechas de los festivos siguen la ley y se compararon con una lista publicada de los 19 festivos de 2027.
+
+## L75 — 2026-12-30 — 24 horas de anticipación, y el admin decide si una clase se repone
+
+A la pregunta de hasta cuándo puede cambiar una clase la deportista, y de si una clase de grupo perdida por un cierre se descuenta o se repone, el dueño respondió:
+
+> Para responderte tus preguntas, me parece bien que los cambios de hora deban ser una solicitud mínimo 24 horas antes, y si una clase es cancelada por el administrador, yo creo que sí habría que reponerla, o no. Otra opción que tendríamos sería que el administrador, en el momento de cerrar la clase, configure en el sistema si la clase es reponible o se repone o no para todos sus clientes.
+
+Luego se le presentó al dueño la lectura del equipo: los cambios de ella con 24 horas o más se aplican solos, sin aprobación; una clase que se repone recibe una nueva fecha para todo el grupo, o queda pendiente; una que no se repone no se descuenta; una personalizada que cancela la academia siempre se devuelve. A la pregunta de si cambiaba algo, el dueño respondió:
+
+> No, así está perfecto
+
+- Queda en el ADR-0038. También cambia el ADR-0037, donde solo el admin podía cancelar una personalizada.
+- Decidido por el equipo: una reposición dura lo mismo que la clase original y cuenta en su mes.

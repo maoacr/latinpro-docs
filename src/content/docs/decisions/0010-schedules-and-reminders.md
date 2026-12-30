@@ -6,14 +6,14 @@ description: The admin configures training schedules; the app reminds athletes o
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11, L63, L65
+- **Log**: L10, L11, L63, L65, L74
 
 ## Decision
 
 - From the admin panel, the admin configures which group (discipline, modality, level) trains on which weekdays and at what times.
 - The app sends reminders of scheduled classes, both group classes and personalized classes.
 
-- The admin schedules personalized classes (coach, date, and time).
+- The athlete books her personalized classes (coach, date and hour), and the admin can do it for her; the timetable of the groups fits inside the hours of the academy (ADR-0038, log L74).
 - Reminders are delivered as **PWA push notifications** (Web Push).
 
 **Groups (log L63).** A group has a name (1 to 60 characters, not unique), an active coach, and one or more

@@ -113,7 +113,8 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 - **Monthly payment card** in each state: Pendiente (Pending, with days left until the 5th), Vencido (Overdue, after the 5th), Por confirmar (Awaiting confirmation), Confirmado (Confirmed), **Rechazado** (Rejected; reason + "Subir de nuevo" — Upload again).
 - Classes **purchased, taken, and remaining** with a progress bar.
 - Upcoming classes (group and private).
-- Purchased private classes not yet scheduled ("La academia te asignará fecha y hora" — The academy will assign you a date and time).
+- Purchased private classes not yet booked, with "Agendar clase" (Book a class; ADR-0038).
+- **"Cambios en tus clases"** (Changes in your classes): cancelled classes, their reason and their make-up (ADR-0038).
 - Empty: no plan, no upcoming classes. Notice if notifications are disabled.
 
 ### 4.2 My classes
@@ -221,12 +222,14 @@ Same module as 4.5 (no guardian or health sections).
 - Groups by discipline, modality, and level; days and times; coach.
 - **Weekly view** of all groups.
 - Cases: several groups at the same time in a single card, with no clash warning (L65), group without a coach, deleting a group with athletes (modal), success.
+- **Academy hours (ADR-0038):** usual week with several ranges per day, closures and extra hours by date, upcoming holidays to close or not, and classes to be made up. Each coach has the same screen for her hours.
+- **Changes that affect classes:** dialog with the classes affected and "¿Se reponen?" (Are they made up?) before confirming.
 
 ### 6.6 Private classes
 
-- **Schedule:** athlete (only with available credits, shows how many), coach, date and time.
+- **Book (admin for an athlete, or the athlete herself; ADR-0038):** athlete (only with available credits, shows how many), coach, date and hour, offering only the free ones.
 - List of upcoming and past; reschedule and cancel (modal).
-- Cases: no credits, clash with another of the coach's classes, success.
+- Cases: no credits, an hour somebody else just took, less than 24 hours left (athlete), success.
 
 ### 6.7 Payments
 

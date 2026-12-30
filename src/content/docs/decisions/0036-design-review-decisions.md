@@ -34,7 +34,8 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - receipt retention in months (default 12);
   - single personalized class price (default 45,000);
   - Bre-B keys;
-  - days a coach has to mark a class (default 7, log L67; it has no field in "Configuración" yet).
+  - days a coach has to mark a class (default 7, log L67; it has no field in "Configuración" yet);
+  - length of a personalized class (default 60 minutes) and notice for the changes of an athlete (default 24 hours), without a field in "Configuración" yet (ADR-0038).
 
 ## Resolved (log L56)
 

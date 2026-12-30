@@ -113,7 +113,8 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 - **Tarjeta de pago del mes** en cada estado: Pendiente (con días restantes hasta el 5), Vencido (después del 5), Por confirmar, Confirmado, **Rechazado** (motivo + "Subir de nuevo").
 - Clases **compradas, tomadas y restantes** con barra de progreso.
 - Próximas clases (grupales y personalizadas).
-- Personalizados comprados sin agendar ("La academia te asignará fecha y hora").
+- Personalizados comprados sin agendar, con "Agendar clase" (ADR-0038).
+- **"Cambios en tus clases"**: clases canceladas, su motivo y su reposición (ADR-0038).
 - Vacíos: sin plan, sin próximas clases. Aviso si las notificaciones están desactivadas.
 
 ### 4.2 Mis clases
@@ -221,12 +222,14 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 - Grupos por disciplina, modalidad y nivel; días y horas; entrenador.
 - **Vista semanal** de todos los grupos.
 - Casos: varios grupos a la misma hora en una sola tarjeta, sin advertencia de choque (L65), grupo sin entrenador, borrar grupo con deportistas (modal), éxito.
+- **Horario de la academia (ADR-0038):** semana habitual con varias franjas por día, cierres y horas extra por fecha, próximos festivos para cerrar o no, y clases por reponer. Cada entrenador tiene la misma pantalla para sus horas.
+- **Cambios que afectan clases:** modal con las clases afectadas y "¿Se reponen?" antes de confirmar.
 
 ### 6.6 Personalizados
 
-- **Agendar:** deportista (solo con créditos disponibles, muestra cuántos), entrenador, fecha y hora.
+- **Agendar (el admin por una deportista, o ella misma; ADR-0038):** deportista (solo con créditos disponibles, muestra cuántos), entrenador, fecha y hora, ofreciendo solo las libres.
 - Lista de próximos y pasados; reprogramar y cancelar (modal).
-- Casos: sin créditos, choque con otra clase del entrenador, éxito.
+- Casos: sin créditos, una hora que alguien más acaba de tomar, menos de 24 horas de anticipación (deportista), éxito.
 
 ### 6.7 Pagos
 

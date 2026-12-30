@@ -6,7 +6,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L67, L68, L70, L73
+- **Log**: L13, L67, L68, L70, L73, L74
 
 ## Decisión
 
@@ -26,7 +26,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
   > El administrador previamente va a configurar el valor de cada clase adicional de personalizados, además de crear los diferentes precios por X cantidades o llamados paquetes de clases, para que a la deportista le haga ir más económico.
 
   El admin define un precio unitario por clase personalizada adicional y tramos de precio por X cantidades (paquetes) más baratos por clase.
-- (c) Las personalizadas compradas quedan como crédito del mes; el admin las agenda después (fecha, hora, entrenador), según ADR-0010.
+- (c) Las personalizadas compradas quedan como crédito del mes cuando el pago está confirmado; la deportista las agenda (fecha, hora, entrenador), según ADR-0038. Hasta el log L74 las agendaba el admin.
 
 ## Asistencia (log L67)
 

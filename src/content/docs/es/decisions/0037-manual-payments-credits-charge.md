@@ -1,12 +1,12 @@
 ---
 title: 'ADR-0037: Pagos manuales, créditos de personalizados y cobro mensual'
-description: El admin puede confirmar un pago sin comprobante con advertencia y auditoría; solo el admin cancela clases y la cancelación devuelve el crédito; el cobro del mes se genera el día 1.
+description: El admin puede confirmar un pago sin comprobante con advertencia y auditoría; solo el admin cancela clases de grupo y una cancelación de la academia devuelve el crédito; el cobro del mes se genera el día 1.
 ---
 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52, L57, L58, L59, L64
+- **Log**: L51, L52, L57, L58, L59, L64, L75
 
 ## Decisión
 
@@ -36,8 +36,8 @@ una advertencia visible de que no se recibió el comprobante de la deportista, y
 
 **Créditos de personalizados.**
 
-- Solo el **admin** puede cancelar una clase agendada (grupal o personalizada), con **motivo obligatorio** que queda registrado.
-- Cancelar devuelve el crédito de cada clase personalizada afectada, y se notifica a cada deportista afectada (Web Push y centro de notificaciones).
+- Solo el **admin** puede cancelar una clase de grupo, con **motivo obligatorio** que queda registrado. Una personalizada la cancela el admin, con un motivo, o la deportista hasta 24 horas antes (ADR-0038, log L75).
+- Cuando cancela el admin, vuelve el crédito de cada clase personalizada afectada, y se notifica a cada deportista afectada (Web Push y centro de notificaciones).
 - Una clase perdida por inasistencia de la deportista **no** devuelve el crédito.
 - Contadores: compradas = agendadas + disponibles; tomadas = clases realizadas con asistencia registrada.
 
