@@ -6,7 +6,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L67
+- **Log**: L13, L67, L68
 
 ## Decisión
 
@@ -34,6 +34,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
 - La lista trae a las deportistas que estaban en el grupo el día de la clase.
 - El admin ve quién marcó o corrigió a cada deportista y cuándo. Borrar un grupo conserva su asistencia.
 - En la ficha de la deportista, "Asistencias del mes" cuenta solo las clases ya marcadas, y "Clases tomadas" las que asistió de las que paga ese mes.
+- En "Inicio" la deportista ve solo los totales de su mes: clases tomadas de las que paga y cuántas le quedan (log L68). Una clase a la que faltó no cuenta como tomada. Cuáles fueron y quién las marcó lo ven su entrenador y el admin.
 
 ## Abierto
 

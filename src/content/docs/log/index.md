@@ -504,3 +504,16 @@ Asked whether attendance could wait until after the launch, the owner answered:
 - The coach enters from "Asistencia" or from a class of her "Agenda". The admin has "Asistencia" and a tab with the same name in the profile of each athlete.
 - It works without signal, as decided in ADR-0027.
 - Assumed, to confirm with the owner (see Open topics): 7 days for the coach to mark or correct, no limit for the admin, "Asistencias del mes" over the marked classes, and athletes do not see their attendance yet.
+
+## L68 — 2026-12-29 — "Inicio" for the three roles
+
+Asked whether to start the "Inicio" screens, blank until now, and a draft of the legal texts, the owner answered:
+
+> Si
+
+- **Athlete:** her next class, every payment still open (or the one of this month once confirmed) in each of its states, and the classes of her month: paid, taken and left (ADR-0012). Without a plan, the designed empty state.
+- **Coach:** her classes of today, one card per time (L65), each one leading to its attendance. The screen is titled "Hoy", as designed.
+- **Admin:** active athletes, payments to confirm, overdue payments and today's attendance with its number of classes. It warns about athletes whose birth date contradicts the minor mark (ADR-0021), without a plan, or without the current terms accepted; each warning opens to show who they are.
+- Today's attendance percentage uses only the athletes already marked, as in L67.
+- Left out because they do not exist yet: documents, personalized classes with a date and the notifications notice. Left out because of earlier decisions: rooms, schedule clashes and documents that expire (ADR-0033, ADR-0036, L65).
+- Assumed, to confirm with the owner (see Open topics): the athlete sees totals and not class by class, and a missed group class is not subtracted from the ones she has left.

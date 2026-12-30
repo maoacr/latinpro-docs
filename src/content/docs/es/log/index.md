@@ -504,3 +504,16 @@ A la pregunta de si la asistencia podía esperar hasta después del lanzamiento,
 - El entrenador entra desde "Asistencia" o desde una clase de su "Agenda". El admin tiene "Asistencia" y una pestaña con ese nombre en la ficha de cada deportista.
 - Funciona sin señal, como quedó decidido en ADR-0027.
 - Supuesto y por confirmar con el dueño (ver Temas abiertos): 7 días para que el entrenador marque o corrija, sin límite para el admin, "Asistencias del mes" sobre las clases marcadas, y las deportistas todavía no ven su asistencia.
+
+## L68 — 2026-12-29 — "Inicio" para los tres roles
+
+A la pregunta de si arrancar con las pantallas de "Inicio", que hasta ahora salían en blanco, y con un borrador de los textos legales, el dueño respondió:
+
+> Si
+
+- **Deportista:** su próxima clase, cada pago que siga abierto (o el de este mes cuando ya está confirmado) en cada uno de sus estados, y las clases de su mes: pagadas, tomadas y las que le quedan (ADR-0012). Sin plan, el estado vacío del diseño.
+- **Entrenador:** sus clases de hoy, una tarjeta por hora (L65), y cada una lleva a su asistencia. La pantalla se titula "Hoy", como en el diseño.
+- **Admin:** deportistas activas, pagos por confirmar, pagos vencidos y la asistencia de hoy con su número de clases. Avisa de las deportistas cuya fecha de nacimiento contradice la marca de menor de edad (ADR-0021), sin plan o sin los términos vigentes aceptados; cada aviso se abre para mostrar quiénes son.
+- El porcentaje de asistencia de hoy usa solo a las deportistas ya marcadas, igual que en L67.
+- Quedó por fuera porque todavía no existe: documentos, clases personalizadas con fecha y el aviso de notificaciones. Quedó por fuera por decisiones anteriores: salas, choques de horario y documentos que vencen (ADR-0033, ADR-0036, L65).
+- Supuesto y por confirmar con el dueño (ver Temas abiertos): la deportista ve totales y no clase por clase, y una clase de grupo a la que faltó no se descuenta de las que le quedan.

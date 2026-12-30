@@ -6,7 +6,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L67
+- **Log**: L13, L67, L68
 
 ## Decision
 
@@ -34,6 +34,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 - The list holds the athletes who were in the group on the day of the class.
 - The admin sees who marked or corrected each athlete and when. Deleting a group keeps its attendance.
 - In the athlete's profile, "Asistencias del mes" counts only the classes already marked, and "Clases tomadas" the ones she came to out of the ones she pays that month.
+- In "Inicio" the athlete sees only the totals of her month: classes taken out of the ones she pays, and how many are left (log L68). A missed class does not count as taken. Which classes, and who marked them, stay with her coach and the admin.
 
 ## Open
 

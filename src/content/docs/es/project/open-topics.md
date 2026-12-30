@@ -40,7 +40,8 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [ ] La foto de una deportista retirada: borrarla de inmediato, como sus documentos, o conservarla; hoy se conserva (ADR-0014, L66).
 - [ ] Días que tiene un entrenador para marcar o corregir una clase; hoy son 7, y el admin no tiene límite (ADR-0013, L67).
 - [ ] Si una clase que nadie marcó cuenta en "Asistencias del mes"; hoy no cuenta (ADR-0013, L67).
-- [ ] Si las deportistas ven su propia asistencia; hoy no la ven (ADR-0013, L67).
+- [ ] Si las deportistas ven su asistencia clase por clase; hoy ven solo los totales de su mes en "Inicio" (ADR-0013, L67, L68).
+- [ ] Si una clase de grupo a la que faltó se descuenta de las que le quedan en el mes; hoy no se descuenta (ADR-0009, ADR-0013, L68).
 
 ## Fase 2
 

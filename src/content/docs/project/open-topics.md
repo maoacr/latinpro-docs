@@ -40,7 +40,8 @@ Each topic moves out of this list once it has an accepted ADR.
 - [ ] The photo of a retired athlete: delete it at once, like her documents, or keep it; today it is kept (ADR-0014, L66).
 - [ ] Days a coach has to mark or correct a class; today 7, and the admin has no limit (ADR-0013, L67).
 - [ ] Whether a class nobody marked counts in "Asistencias del mes"; today it does not (ADR-0013, L67).
-- [ ] Whether athletes see their own attendance; today they do not (ADR-0013, L67).
+- [ ] Whether athletes see their attendance class by class; today they see only the totals of their month in "Inicio" (ADR-0013, L67, L68).
+- [ ] Whether a group class she missed is subtracted from the ones she has left this month; today it is not (ADR-0009, ADR-0013, L68).
 
 ## Phase 2
 
