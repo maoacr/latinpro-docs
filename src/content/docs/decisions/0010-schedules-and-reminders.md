@@ -6,7 +6,7 @@ description: The admin configures training schedules; the app reminds athletes o
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11, L63, L65, L74
+- **Log**: L10, L11, L63, L65, L74, L76
 
 ## Decision
 
@@ -23,9 +23,9 @@ The slots of a group cannot overlap. There are no rooms (ADR-0036).
 **Several groups at the same time (log L65, owner).** It is normal for a coach to have several levels at the same time, so there is no
 clash warning. Groups with the same start and end time are shown together, in a single card:
 
-- **Admin, "Grupos y horarios":** each card separates its groups by coach, with the number of active athletes in each one.
-- **Coach, "Agenda":** only her groups, read-only.
-- **Athlete, "Mis clases":** a list with the day and hours of each class of her groups.
+- **Admin, "Grupos y horarios":** each card separates its groups by coach, with the number of active athletes in each one. The same calendar has the personalized classes, the closures and extra hours of the academy, the cancelled classes and the make-ups, week by week from this one (log L76).
+- **Coach, "Agenda":** the same calendar for this week with only her classes, read-only.
+- **Athlete, "Mis clases":** "Lista" or "Semana", with all her classes, only the ones of her groups or only the personalized ones. A group class opens its detail: day and hours, coach and, if it does not happen, why and when it is made up.
 
 ## Consequences
 

@@ -6,7 +6,7 @@ description: El admin configura los horarios de entrenamiento; la app recuerda l
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11, L63, L65, L74
+- **Log**: L10, L11, L63, L65, L74, L76
 
 ## Decisión
 
@@ -23,9 +23,9 @@ Los horarios de un mismo grupo no se pueden cruzar. No hay salas (ADR-0036).
 **Varios grupos a la misma hora (log L65, dueño).** Es normal que un entrenador tenga varios niveles a la misma hora, así que no hay
 advertencia de choque. Los grupos con la misma hora de inicio y de fin se muestran juntos, en una sola tarjeta:
 
-- **Admin, "Grupos y horarios":** cada tarjeta separa sus grupos por entrenador, con el número de deportistas activas de cada uno.
-- **Entrenador, "Agenda":** solo sus grupos, sin poder editarlos.
-- **Deportista, "Mis clases":** una lista con el día y las horas de cada clase de sus grupos.
+- **Admin, "Grupos y horarios":** cada tarjeta separa sus grupos por entrenador, con el número de deportistas activas de cada uno. El mismo calendario tiene las personalizadas, los cierres y las horas extra de la academia, las clases canceladas y las reposiciones, semana por semana desde la actual (log L76).
+- **Entrenador, "Agenda":** el mismo calendario de esta semana, solo con sus clases, sin poder editarlas.
+- **Deportista, "Mis clases":** "Lista" o "Semana", con todas sus clases, solo las grupales o solo las personalizadas. Una clase de grupo abre su detalle: día y horas, entrenador y, si no se da, por qué y cuándo se repone.
 
 ## Consecuencias
 

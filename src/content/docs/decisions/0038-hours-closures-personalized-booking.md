@@ -6,7 +6,7 @@ description: The admin sets the hours of the academy, its closures and the hours
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75
+- **Log**: L74, L75, L76
 
 ## Context
 
@@ -27,6 +27,7 @@ and when each coach works.
 
 - The admin sets the usual week of each coach and her dated exceptions. The coach does not approve anything, and athletes do not read the reason of an exception.
 - These hours are only for personalized classes. A coach without hours is not offered, and the list of coaches says so.
+- Each coach reads her usual week and her dates in "Agenda › Mis horas", next to the closures and extra hours of the academy (log L76).
 
 ### Booking
 

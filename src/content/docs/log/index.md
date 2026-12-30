@@ -600,3 +600,17 @@ Then the reading of the team was put to the owner: her changes 24 hours or more 
 
 - Recorded in ADR-0038. It also changes ADR-0037, where only the admin could cancel a personalized class.
 - Decided by the team: a make-up lasts as long as the original class and counts in its month.
+
+## L76 — 2026-12-30 — The week of the three roles
+
+After the hours of the academy and the booking of personalized classes, the owner asked:
+
+> hiciste un gran trabajo, cuentame algo, estan completas todas las vistas de gestion de horarios y tiempos de la academia, el entnrenador y la deportista
+
+The team answered that three were missing: one calendar for the admin with groups and personalized classes together, the hours the admin gave each coach, and the week view of the athlete with the detail of a group class. To "¿Empiezo con esas tres vistas?" the owner answered:
+
+> Sí, empieza
+
+- Recorded in ADR-0010 (views) and ADR-0038 (who reads the hours).
+- **Not in the owner's words, decided by the team:** the calendars go from this week to about two months ahead, without past weeks, because the timetable keeps no history; a personalized class that was cancelled leaves the calendar, since its hour is free again; the coach sees only this week, as before; the athlete reads the name of the coach of her groups, and does not see her attendance yet.
+- There was no artboard for the hours of the coach, for changing the week, or for closures, cancelled classes and make-ups inside the calendar. They reuse the parts of the other screens.

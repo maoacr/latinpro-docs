@@ -600,3 +600,17 @@ Luego se le presentó al dueño la lectura del equipo: los cambios de ella con 2
 
 - Queda en el ADR-0038. También cambia el ADR-0037, donde solo el admin podía cancelar una personalizada.
 - Decidido por el equipo: una reposición dura lo mismo que la clase original y cuenta en su mes.
+
+## L76 — 2026-12-30 — La semana de los tres roles
+
+Después de los horarios de la academia y de la agenda de personalizadas, el dueño preguntó:
+
+> hiciste un gran trabajo, cuentame algo, estan completas todas las vistas de gestion de horarios y tiempos de la academia, el entnrenador y la deportista
+
+El equipo respondió que faltaban tres: un solo calendario del admin con grupos y personalizadas, las horas que el admin le asignó a cada entrenador, y la vista de semana de la deportista con el detalle de una clase de grupo. A "¿Empiezo con esas tres vistas?" el dueño respondió:
+
+> Sí, empieza
+
+- Queda en el ADR-0010 (vistas) y en el ADR-0038 (quién lee las horas).
+- **Fuera de las palabras del dueño, decidido por el equipo:** los calendarios van desde esta semana hasta unos dos meses adelante, sin semanas pasadas, porque el horario de los grupos no guarda historia; una personalizada cancelada sale del calendario, porque su hora queda libre otra vez; el entrenador ve solo esta semana, como antes; la deportista lee el nombre del entrenador de sus grupos, y todavía no ve su asistencia.
+- No había artboard para las horas del entrenador, para cambiar de semana, ni para los cierres, las clases canceladas y las reposiciones dentro del calendario. Reutilizan las piezas de las otras pantallas.

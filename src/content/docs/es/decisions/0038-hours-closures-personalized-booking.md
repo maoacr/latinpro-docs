@@ -6,7 +6,7 @@ description: El admin define el horario de la academia, sus cierres y las horas 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75
+- **Log**: L74, L75, L76
 
 ## Contexto
 
@@ -27,6 +27,7 @@ y cuándo trabaja cada entrenador.
 
 - El admin define la semana habitual de cada entrenador y sus fechas especiales. El entrenador no aprueba nada, y las deportistas no leen el motivo de una fecha especial.
 - Esas horas son solo para las personalizadas. Un entrenador sin horas no se ofrece, y la lista de entrenadores lo dice.
+- Cada entrenador lee su semana habitual y sus fechas en "Agenda › Mis horas", junto con los cierres y las horas extra de la academia (log L76).
 
 ### Agendar
 
