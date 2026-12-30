@@ -212,7 +212,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 6.4 Paquetes
 
-- **Paquetes estándar:** lista por modalidad y nivel; crear/editar en sheet (nombre, modalidad, nivel 1–5 o Recreativo, clases por mes, precio); borrar con modal ("Las deportistas con este plan…").
+- **Paquetes estándar:** lista por modalidad y nivel; crear/editar en sheet (nombre, modalidad, nivel (Prenivel, 1–5) o Recreativo, clases por mes, precio); borrar con modal ("Las deportistas con este plan…").
 - **Personalizados:** precio unitario (inicia en $45.000) y paquetes por cantidad (X clases → precio, con ahorro calculado).
 - Casos: precio inválido, paquete duplicado para el mismo nivel, borrar un paquete en uso (bloqueado con explicación), éxito con toast.
 
@@ -220,7 +220,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 - Grupos por disciplina, modalidad y nivel; días y horas; entrenador.
 - **Vista semanal** de todos los grupos.
-- Casos: choque de horario (advertencia), grupo sin entrenador, borrar grupo con deportistas (modal), éxito.
+- Casos: varios grupos a la misma hora en una sola tarjeta, sin advertencia de choque (L65), grupo sin entrenador, borrar grupo con deportistas (modal), éxito.
 
 ### 6.6 Personalizados
 

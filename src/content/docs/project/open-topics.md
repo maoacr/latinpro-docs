@@ -26,6 +26,14 @@ Each topic moves out of this list once it has an accepted ADR.
 
 - [x] `pwa` repository remote: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Pricing of a personalized quantity that matches no bundle (ADR-0013).
+- [ ] Deactivating a coach who still has groups: block it until they are reassigned, or let the admin reassign them in the same step (L63).
+- [ ] Whether Recreational stays a single group without levels, or is also split into levels 2 to 5 (ADR-0009, L65).
+- [ ] Whether level 1 novice and advanced share packages and prices; today they do (ADR-0009, L65).
+- [ ] Whether cheerleading launches in phase 1 with its own packages; the app already allows it (ADR-0008, ADR-0023, L65).
+- [ ] Coach profile screen for the admin: it has no design yet (ADR-0030, L63).
+- [ ] Months between the one she joined and the one she chooses her plan: the app does not charge them, nor the current month if she chooses after the due days; today the admin can only charge the current month by hand (ADR-0037, L64).
+- [ ] Holidays: the schedule does not know them, so the first-month charge counts those classes and the admin adjusts it (ADR-0010, ADR-0037, L64).
+- [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
 
 ## Phase 2
 

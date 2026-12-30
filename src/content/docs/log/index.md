@@ -424,3 +424,62 @@ Owner answers (verbatim choices):
 - Vercel Preview now has the latin-dev URL, anon key and service role key, so preview deployments work against latin-dev (ADR-0020). The `…-git-main-…` alias is the production deployment of main; a latin-dev preview of main comes from `vercel deploy` without `--prod`.
 - Demo data for development only: `pnpm seed:dev-demo -- --project-ref <dev ref>` (refuses any other project; reuses the active package of each catalog slot).
 - From now on every new migration goes to latin-dev first and to latin-prod when merged to main; a migration already applied to production is never edited.
+
+## L63 — 2026-12-29 — Admin coaches, groups and schedules
+
+> De ahora en adelante tu estas a cargo del proyecto, como Softfware Engineer y Product owner, y Forware Deploy Engineer , arranquemos a trabajar.
+
+Answer to the proposal of building the groups and schedules screens on a separate branch, following the ADRs where the design differs.
+
+- Order: coaches (every group needs an active one), then groups, then schedules. The automatic first month (ADR-0037, L59) comes after them.
+- A coach is registered with the athlete's identity fields (ADR-0006), always as an adult, and her credentials are shown once.
+- A group has a **name**, as in the design. It is not unique, because several groups may share discipline, modality and level (L49).
+- A group trains on one or more days, Monday to Sunday, each with its start and end time.
+- With no rooms (ADR-0036), a clash is a **coach** with two classes at the same time. It shows a warning and does not block saving (design brief 6.5).
+- Deleting a group removes its schedule and its athletes' memberships and keeps the charges already created.
+- Not decided by the owner yet (see Open topics): deactivating a coach who has groups, and whether a clash should block saving.
+
+## L64 — 2026-12-29 — Automatic first-month charge (P5)
+
+Built under the assignment of L63, following L58 and L59.
+
+- Owner, asked "¿Lo subo con las dos reglas que te sugerí: cobrar el mes de ingreso aunque abra la app después, y 5 días de plazo para el primer pago?": "Si claro, el paso a paso lo diriges tu, tenemos que avanzar con ese MVP para salir a produccion cuanto antes".
+- Decided with that answer: the month she joined is charged even if she opens the app in a later month, and the first-month charge is due 5 days after it is created (ADR-0037).
+
+The rest records what was built and the choices made where the ADRs were silent:
+
+- The admin chooses the athlete's group when registering her, or later in her profile. It is optional, because a level may not have groups yet.
+- Before choosing, the athlete sees what she pays for the rest of the month and the full total from the next one.
+- Join date, amount when she joined on the due days, rounding, adjustment and the cases without an automatic charge: see ADR-0037 (L64 items).
+- Example with invented numbers: package of 8 classes for $180.000, group on Tuesdays and Thursdays, joined on Thursday, January 16, 2031. There are 5 classes left, so she pays 180.000 ÷ 8 × 5 = $112.500 in January and $180.000 from February.
+- Deleting a group shows how many athletes are really in it, not everyone of its level.
+- Not decided by the owner yet (see Open topics): the months between joining and choosing a plan, holidays, and personalized classes in the first month.
+
+## L65 — 2026-12-29 — Prelevel, Porras, level 1 novice and advanced, and the schedule view
+
+> ya di vuelta y probe y en escencia funiona pero creo que hay cosas que corregir o mejorar.
+>
+> Quiero que sepas varias cosas. Lo primero es que aparte de los 5 niveles, también existe uno que se llama prenivel. Ahora, te voy a dictar cuáles son los horarios de la academia para que los comprendas cómo quedarán conformados los grupos o configurados los grupos en el sistema. Los niños de prenivel entrenan los días martes y jueves de 4 de la tarde a 6 de la tarde. Y los días sábados de 10 de la mañana a 12 del mediodía. Las niñas de porras que es un solo grupo sin importar su edad, y tampoco tienen nivel, entrenan los días martes y jueves de 5:30 p.m. a 7:30 p.m. y los días sábados de 4 de la tarde a 6 de la tarde. Y por último, el nivel 1 de gimnasia está subdividido en novato y avanzado. Los niños de nivel 1 novato entrenan lunes, miércoles y viernes de 3:30 de la tarde a 5:30 de la tarde. Y los niños de nivel 1 avanzado entrenan los lunes, miércoles y viernes de 5:30 de la tarde a 7:30 de la tarde. Para todos los demás niveles, que en este caso serían nivel 2, nivel 3, nivel 4 y nivel 5 de gimnasia, tanto competitiva como recreativa, entrenan los lunes, miércoles y viernes de 3:30 de la tarde a 5:30 de la tarde.
+>
+> Esto te lo cuento para que entiendas que después de realizar la configuración o cargar los distintos grupos y asignar los distintos profesores, es muy probable que un profesor esté manejando para el sistema diferentes niveles de gimnasia a la misma hora, y esto no debe ser un problema. Y también me gustaría que buscaras la mejor manera de mostrarme esto, tanto como profesor como administrador y como deportista, claro, aunque entiendo que como deportista ya tengo asignado un único nivel, y mostrarme cuáles son mis horarios es relativamente sencillo para el sistema.
+
+Academy timetable, from that message:
+
+| Group | Days | Hours |
+| --- | --- | --- |
+| Prelevel (Prenivel) | Tuesday and Thursday | 16:00 to 18:00 |
+| Prelevel (Prenivel) | Saturday | 10:00 to 12:00 |
+| Cheerleading (Porras) | Tuesday and Thursday | 17:30 to 19:30 |
+| Cheerleading (Porras) | Saturday | 16:00 to 18:00 |
+| Level 1 novice (novato) | Monday, Wednesday and Friday | 15:30 to 17:30 |
+| Level 1 advanced (avanzado) | Monday, Wednesday and Friday | 17:30 to 19:30 |
+| Levels 2, 3, 4 and 5, and Recreational | Monday, Wednesday and Friday | 15:30 to 17:30 |
+
+Decided with that message:
+
+- **Prelevel** is one more Competitive level, before level 1 (ADR-0009).
+- **Cheerleading** is a single group, with neither modality nor level (ADR-0008).
+- A coach with several levels at the same time is normal: the clash warning of L63 is removed (ADR-0010).
+- The schedule shows one card per time with all its groups inside. The admin sees them by coach, the coach sees hers in "Agenda" and the athlete sees her classes in "Mis clases" (ADR-0010).
+
+Assumed, to confirm with the owner (see Open topics): Recreational stays a single group without levels, level 1 novice and advanced share packages, and cheerleading is part of phase 1 with its own packages.

@@ -6,7 +6,7 @@ description: The admin configures training schedules; the app reminds athletes o
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11
+- **Log**: L10, L11, L63, L65
 
 ## Decision
 
@@ -15,6 +15,17 @@ description: The admin configures training schedules; the app reminds athletes o
 
 - The admin schedules personalized classes (coach, date, and time).
 - Reminders are delivered as **PWA push notifications** (Web Push).
+
+**Groups (log L63).** A group has a name (1 to 60 characters, not unique), an active coach, and one or more
+weekly slots with weekday (Monday to Sunday), start time and end time. A group and its slots are saved together or not at all.
+The slots of a group cannot overlap. There are no rooms (ADR-0036).
+
+**Several groups at the same time (log L65, owner).** It is normal for a coach to have several levels at the same time, so there is no
+clash warning. Groups with the same start and end time are shown together, in a single card:
+
+- **Admin, "Grupos y horarios":** each card separates its groups by coach, with the number of active athletes in each one.
+- **Coach, "Agenda":** only her groups, read-only.
+- **Athlete, "Mis clases":** a list with the day and hours of each class of her groups.
 
 ## Consequences
 

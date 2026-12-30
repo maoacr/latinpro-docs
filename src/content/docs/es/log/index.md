@@ -424,3 +424,62 @@ Respuestas del dueño (opciones elegidas, textuales):
 - Vercel Preview tiene la URL, la anon key y la service role key de latin-dev, así que los deploys de preview funcionan contra latin-dev (ADR-0020). El alias `…-git-main-…` es el deploy de producción de main; un preview de main sobre latin-dev se hace con `vercel deploy` sin `--prod`.
 - Datos de demostración solo para desarrollo: `pnpm seed:dev-demo -- --project-ref <ref de dev>` (rechaza cualquier otro proyecto; reutiliza el paquete activo de cada lugar del catálogo).
 - De acá en adelante cada migración nueva va primero a latin-dev y a latin-prod al mergearse a main; una migración ya aplicada en producción nunca se edita.
+
+## L63 — 2026-12-29 — Entrenadores, grupos y horarios del admin
+
+> De ahora en adelante tu estas a cargo del proyecto, como Softfware Engineer y Product owner, y Forware Deploy Engineer , arranquemos a trabajar.
+
+Respuesta a la propuesta de construir las pantallas de grupos y horarios en una rama aparte, siguiendo los ADR donde el diseño no coincide.
+
+- Orden: entrenadores (todo grupo necesita uno activo), después grupos y después horarios. El primer mes automático (ADR-0037, L59) va después.
+- El entrenador se registra con los campos de identidad de la deportista (ADR-0006), siempre como adulto, y sus credenciales se muestran una sola vez.
+- El grupo tiene un **nombre**, como en el diseño. No es único, porque varios grupos pueden compartir disciplina, modalidad y nivel (L49).
+- El grupo entrena uno o más días, de lunes a domingo, cada uno con su hora de inicio y de fin.
+- Sin salas (ADR-0036), un choque es un **entrenador** con dos clases a la misma hora. Se muestra una advertencia y no impide guardar (brief de diseño 6.5).
+- Borrar un grupo elimina su horario y la pertenencia de sus deportistas, y conserva los cobros ya creados.
+- Sin decisión del dueño todavía (ver Temas abiertos): dar de baja a un entrenador que tiene grupos, y si un choque debe impedir guardar.
+
+## L64 — 2026-12-29 — Cobro automático del primer mes (P5)
+
+Construido con el encargo de L63, siguiendo L58 y L59.
+
+- Dueño, ante la pregunta "¿Lo subo con las dos reglas que te sugerí: cobrar el mes de ingreso aunque abra la app después, y 5 días de plazo para el primer pago?": "Si claro, el paso a paso lo diriges tu, tenemos que avanzar con ese MVP para salir a produccion cuanto antes".
+- Decidido con esa respuesta: el mes en que ingresó se cobra aunque abra la app en un mes posterior, y el cobro del primer mes vence 5 días después de crearse (ADR-0037).
+
+Lo demás registra lo construido y lo que se eligió donde los ADR no decían nada:
+
+- El admin elige el grupo de la deportista al registrarla, o después en su perfil. Es opcional, porque un nivel puede no tener grupos todavía.
+- Antes de elegir, la deportista ve cuánto paga por lo que queda del mes y el total completo desde el mes siguiente.
+- Fecha de ingreso, valor si ingresó en los días de pago, redondeo, ajuste y casos sin cobro automático: ver ADR-0037 (puntos L64).
+- Ejemplo con números inventados: paquete de 8 clases por $180.000, grupo de martes y jueves, ingreso el jueves 16 de enero de 2031. Quedan 5 clases, así que paga 180.000 ÷ 8 × 5 = $112.500 en enero y $180.000 desde febrero.
+- Al borrar un grupo se muestra cuántas deportistas están de verdad en él, no todas las de su nivel.
+- Sin decisión del dueño todavía (ver Temas abiertos): los meses entre el ingreso y la elección del plan, los festivos y las clases personalizadas en el primer mes.
+
+## L65 — 2026-12-29 — Prenivel, porras, nivel 1 novato y avanzado, y la vista de horarios
+
+> ya di vuelta y probe y en escencia funiona pero creo que hay cosas que corregir o mejorar.
+>
+> Quiero que sepas varias cosas. Lo primero es que aparte de los 5 niveles, también existe uno que se llama prenivel. Ahora, te voy a dictar cuáles son los horarios de la academia para que los comprendas cómo quedarán conformados los grupos o configurados los grupos en el sistema. Los niños de prenivel entrenan los días martes y jueves de 4 de la tarde a 6 de la tarde. Y los días sábados de 10 de la mañana a 12 del mediodía. Las niñas de porras que es un solo grupo sin importar su edad, y tampoco tienen nivel, entrenan los días martes y jueves de 5:30 p.m. a 7:30 p.m. y los días sábados de 4 de la tarde a 6 de la tarde. Y por último, el nivel 1 de gimnasia está subdividido en novato y avanzado. Los niños de nivel 1 novato entrenan lunes, miércoles y viernes de 3:30 de la tarde a 5:30 de la tarde. Y los niños de nivel 1 avanzado entrenan los lunes, miércoles y viernes de 5:30 de la tarde a 7:30 de la tarde. Para todos los demás niveles, que en este caso serían nivel 2, nivel 3, nivel 4 y nivel 5 de gimnasia, tanto competitiva como recreativa, entrenan los lunes, miércoles y viernes de 3:30 de la tarde a 5:30 de la tarde.
+>
+> Esto te lo cuento para que entiendas que después de realizar la configuración o cargar los distintos grupos y asignar los distintos profesores, es muy probable que un profesor esté manejando para el sistema diferentes niveles de gimnasia a la misma hora, y esto no debe ser un problema. Y también me gustaría que buscaras la mejor manera de mostrarme esto, tanto como profesor como administrador y como deportista, claro, aunque entiendo que como deportista ya tengo asignado un único nivel, y mostrarme cuáles son mis horarios es relativamente sencillo para el sistema.
+
+Horario de la academia, según ese mensaje:
+
+| Grupo | Días | Horas |
+| --- | --- | --- |
+| Prenivel | Martes y jueves | 16:00 a 18:00 |
+| Prenivel | Sábado | 10:00 a 12:00 |
+| Porras | Martes y jueves | 17:30 a 19:30 |
+| Porras | Sábado | 16:00 a 18:00 |
+| Nivel 1 novato | Lunes, miércoles y viernes | 15:30 a 17:30 |
+| Nivel 1 avanzado | Lunes, miércoles y viernes | 17:30 a 19:30 |
+| Niveles 2, 3, 4 y 5, y Recreativo | Lunes, miércoles y viernes | 15:30 a 17:30 |
+
+Decidido con ese mensaje:
+
+- **Prenivel** es un nivel más de Competitivo, antes del 1 (ADR-0009).
+- **Porras** es un solo grupo, sin modalidad ni nivel (ADR-0008).
+- Un entrenador con varios niveles a la misma hora es normal: se quita la advertencia de choque de L63 (ADR-0010).
+- El horario muestra una tarjeta por horario con todos sus grupos adentro. El admin los ve por entrenador, el entrenador ve los suyos en "Agenda" y la deportista ve sus clases en "Mis clases" (ADR-0010).
+
+Supuesto y por confirmar con el dueño (ver Temas abiertos): Recreativo sigue como un solo grupo sin niveles, nivel 1 novato y avanzado comparten paquetes, y porras entra en la fase 1 con sus propios paquetes.
