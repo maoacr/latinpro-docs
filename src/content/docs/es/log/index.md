@@ -493,3 +493,14 @@ Supuesto y por confirmar con el dueño (ver Temas abiertos): Recreativo sigue co
 - Cada deportista agrega, cambia o quita su propia foto en "Mi cuenta" (ADR-0035). Es opcional (ADR-0022). El admin la ve en la lista de deportistas y en su perfil.
 - Las fotos son privadas (ADR-0014): solo las pueden abrir su dueña y los admins activos.
 - Sin decisión del dueño todavía (ver Temas abiertos): corregir un documento, que el admin cambie la foto de una deportista, que las entrenadoras vean las fotos de sus deportistas, y qué pasa con la foto de una deportista retirada.
+
+## L67 — 2026-12-29 — Asistencia desde el primer día
+
+A la pregunta de si la asistencia podía esperar hasta después del lanzamiento, el dueño respondió:
+
+> Desde el primer día
+
+- La asistencia entra en el MVP: los entrenadores marcan las clases de sus grupos y el admin las consulta y las corrige (ADR-0013). Cubre las clases de grupo; las personalizadas esperan a que se puedan agendar.
+- El entrenador entra desde "Asistencia" o desde una clase de su "Agenda". El admin tiene "Asistencia" y una pestaña con ese nombre en la ficha de cada deportista.
+- Funciona sin señal, como quedó decidido en ADR-0027.
+- Supuesto y por confirmar con el dueño (ver Temas abiertos): 7 días para que el entrenador marque o corrija, sin límite para el admin, "Asistencias del mes" sobre las clases marcadas, y las deportistas todavía no ven su asistencia.

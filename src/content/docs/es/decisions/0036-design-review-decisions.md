@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46
+- **Log**: L45, L46, L67
 
 ## Contexto
 
@@ -33,7 +33,8 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - anticipación del recordatorio de clase (por defecto 1 hora);
   - meses de retención de comprobantes (por defecto 12);
   - precio de la clase personalizada individual (por defecto 45.000);
-  - llaves Bre-B.
+  - llaves Bre-B;
+  - días que tiene un entrenador para marcar una clase (por defecto 7, log L67; todavía no tiene campo en "Configuración").
 
 ## Resuelto (log L56)
 

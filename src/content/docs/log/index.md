@@ -493,3 +493,14 @@ Assumed, to confirm with the owner (see Open topics): Recreational stays a singl
 - Each athlete adds, changes or removes her own photo in "Mi cuenta" (ADR-0035). It is optional (ADR-0022). The admin sees it in the athlete list and in her profile.
 - Photos are private (ADR-0014): only their owner and active admins can open them.
 - Not decided by the owner yet (see Open topics): correcting a document, the admin changing an athlete's photo, coaches seeing the photos of their athletes, and what happens to the photo of a retired athlete.
+
+## L67 — 2026-12-29 — Attendance from day one
+
+Asked whether attendance could wait until after the launch, the owner answered:
+
+> Desde el primer día
+
+- Attendance enters the MVP: coaches mark the classes of their groups and the admin checks and corrects them (ADR-0013). It covers group classes; personalized classes wait until they can be scheduled.
+- The coach enters from "Asistencia" or from a class of her "Agenda". The admin has "Asistencia" and a tab with the same name in the profile of each athlete.
+- It works without signal, as decided in ADR-0027.
+- Assumed, to confirm with the owner (see Open topics): 7 days for the coach to mark or correct, no limit for the admin, "Asistencias del mes" over the marked classes, and athletes do not see their attendance yet.

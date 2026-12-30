@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46
+- **Log**: L45, L46, L67
 
 ## Context
 
@@ -33,7 +33,8 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - class reminder lead time (default 1 hour);
   - receipt retention in months (default 12);
   - single personalized class price (default 45,000);
-  - Bre-B keys.
+  - Bre-B keys;
+  - days a coach has to mark a class (default 7, log L67; it has no field in "Configuración" yet).
 
 ## Resolved (log L56)
 

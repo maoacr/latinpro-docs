@@ -6,7 +6,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13
+- **Log**: L13, L67
 
 ## Decision
 
@@ -26,6 +26,14 @@ description: The athlete picks her monthly package and personalized classes; coa
 
   The admin sets a unit price per additional personalized class and price tiers for X quantities (bundles) that are cheaper per class.
 - (c) Personalized classes bought become credit for the month; the admin schedules them afterwards (date, time, coach), per ADR-0010.
+
+## Attendance (log L67)
+
+- Attendance is part of the launch. A coach marks "Asiste" or "No asiste" for the athletes of her own groups; the admin does it for any group.
+- A class can be marked from its own day on, never before. A coach has 7 days, the day of the class included (setting `attendance_coach_days`); the admin has no limit.
+- The list holds the athletes who were in the group on the day of the class.
+- The admin sees who marked or corrected each athlete and when. Deleting a group keeps its attendance.
+- In the athlete's profile, "Asistencias del mes" counts only the classes already marked, and "Clases tomadas" the ones she came to out of the ones she pays that month.
 
 ## Open
 
