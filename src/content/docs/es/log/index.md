@@ -483,3 +483,13 @@ Decidido con ese mensaje:
 - El horario muestra una tarjeta por horario con todos sus grupos adentro. El admin los ve por entrenador, el entrenador ve los suyos en "Agenda" y la deportista ve sus clases en "Mis clases" (ADR-0010).
 
 Supuesto y por confirmar con el dueño (ver Temas abiertos): Recreativo sigue como un solo grupo sin niveles, nivel 1 novato y avanzado comparten paquetes, y porras entra en la fase 1 con sus propios paquetes.
+
+## L66 — 2026-12-29 — Editar entrenadores y fotos de perfil
+
+> También veo que un entrenador después de creado no se puede editar. Y me gustaría que pudieran subir una foto de perfil, tanto las deportistas en sus perfiles, como a la hora de crear los entrenadores para ver la fotografía en un círculo al lado de toda su información en las cards de entrenadores.
+
+- El admin edita a un entrenador: sus nombres y su foto. El usuario y el documento quedan como están, porque son los datos con los que ingresa (ADR-0006, ADR-0007), igual que en el perfil de la deportista.
+- El admin agrega la foto del entrenador al crearlo o al editarlo, y se ve en un círculo al lado de su información en la lista de entrenadores. Sin foto, se ven sus iniciales.
+- Cada deportista agrega, cambia o quita su propia foto en "Mi cuenta" (ADR-0035). Es opcional (ADR-0022). El admin la ve en la lista de deportistas y en su perfil.
+- Las fotos son privadas (ADR-0014): solo las pueden abrir su dueña y los admins activos.
+- Sin decisión del dueño todavía (ver Temas abiertos): corregir un documento, que el admin cambie la foto de una deportista, que las entrenadoras vean las fotos de sus deportistas, y qué pasa con la foto de una deportista retirada.

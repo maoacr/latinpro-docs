@@ -6,7 +6,7 @@ description: Files live in a private Supabase Storage bucket, are compressed bef
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16
+- **Log**: L15, L16, L66
 
 ## Context
 
@@ -32,6 +32,10 @@ through short-lived signed URLs.
 | --- | --- |
 | Payment receipt image | Deleted automatically after a period configurable by the admin (default 12 months). |
 | Athlete PDF documents | Kept while the athlete is active; deleted immediately when the admin deactivates the athlete. |
+| Profile photo (log L66) | Deleted at once when it is replaced or removed. |
+
+**Profile photos (log L66).** Their bucket is separate and nobody writes to it from the browser: the server checks the real content,
+rebuilds the file without metadata and uploads it. Only the owner and active admins can open a photo, with links of 5 minutes.
 
 Deleting a receipt file never deletes the payment record (amount, period, status history, who confirmed).
 

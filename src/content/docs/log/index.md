@@ -483,3 +483,13 @@ Decided with that message:
 - The schedule shows one card per time with all its groups inside. The admin sees them by coach, the coach sees hers in "Agenda" and the athlete sees her classes in "Mis clases" (ADR-0010).
 
 Assumed, to confirm with the owner (see Open topics): Recreational stays a single group without levels, level 1 novice and advanced share packages, and cheerleading is part of phase 1 with its own packages.
+
+## L66 — 2026-12-29 — Edit coaches and profile photos
+
+> También veo que un entrenador después de creado no se puede editar. Y me gustaría que pudieran subir una foto de perfil, tanto las deportistas en sus perfiles, como a la hora de crear los entrenadores para ver la fotografía en un círculo al lado de toda su información en las cards de entrenadores.
+
+- The admin edits a coach: her names and her photo. Her username and document stay as they are, because she signs in with them (ADR-0006, ADR-0007), the same as in the athlete's profile.
+- The admin adds the photo of a coach when creating or editing her, and it shows in a circle next to her information in the coach list. Without a photo, her initials.
+- Each athlete adds, changes or removes her own photo in "Mi cuenta" (ADR-0035). It is optional (ADR-0022). The admin sees it in the athlete list and in her profile.
+- Photos are private (ADR-0014): only their owner and active admins can open them.
+- Not decided by the owner yet (see Open topics): correcting a document, the admin changing an athlete's photo, coaches seeing the photos of their athletes, and what happens to the photo of a retired athlete.

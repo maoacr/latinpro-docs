@@ -34,6 +34,10 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [ ] Meses entre el ingreso y la elección del plan: la app no los cobra, ni el mes en curso si ella elige después de los días de pago; hoy el admin solo puede cobrar a mano el mes en curso (ADR-0037, L64).
 - [ ] Festivos: el horario no los conoce, así que el cobro del primer mes cuenta esas clases y el admin lo ajusta (ADR-0010, ADR-0037, L64).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
+- [ ] Corregir el documento de un entrenador o una deportista después de crear la cuenta: también es la contraseña, así que hoy nadie puede cambiarlo en la app (ADR-0006, ADR-0007, L66).
+- [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
+- [ ] Si las entrenadoras ven las fotos de sus deportistas; el diseño las dibuja en la lista de asistencia, y hoy no las ven (ADR-0036, L66).
+- [ ] La foto de una deportista retirada: borrarla de inmediato, como sus documentos, o conservarla; hoy se conserva (ADR-0014, L66).
 
 ## Fase 2
 

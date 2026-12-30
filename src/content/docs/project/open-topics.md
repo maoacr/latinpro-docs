@@ -34,6 +34,10 @@ Each topic moves out of this list once it has an accepted ADR.
 - [ ] Months between the one she joined and the one she chooses her plan: the app does not charge them, nor the current month if she chooses after the due days; today the admin can only charge the current month by hand (ADR-0037, L64).
 - [ ] Holidays: the schedule does not know them, so the first-month charge counts those classes and the admin adjusts it (ADR-0010, ADR-0037, L64).
 - [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
+- [ ] Correcting the document of a coach or an athlete after creating the account: it is also the password, so today nobody can change it in the app (ADR-0006, ADR-0007, L66).
+- [ ] Whether the admin can add or remove the photo of an athlete; today only she does (ADR-0035, L66).
+- [ ] Whether coaches see the photos of their athletes; the design draws them in the attendance list, and today they do not (ADR-0036, L66).
+- [ ] The photo of a retired athlete: delete it at once, like her documents, or keep it; today it is kept (ADR-0014, L66).
 
 ## Phase 2
 
