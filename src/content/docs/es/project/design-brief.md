@@ -120,7 +120,7 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 ### 4.2 Mis clases
 
 - Vista lista y vista semana; filtros: grupales, personalizadas.
-- Detalle de clase (sheet): grupo o entrenador, fecha, hora, lugar, estado de asistencia (asistió, no asistió, pendiente).
+- Detalle de clase: grupo o entrenador, fecha y hora; si una clase de grupo no se da, por qué y cuándo se repone (L76). Sin lugar (ADR-0036), y la asistencia todavía no se le muestra a la deportista.
 - Vacío: "No tienes clases programadas".
 
 ### 4.3 Pagos
@@ -185,7 +185,8 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 5.4 Agenda
 
-- Semana con clases grupales y personalizadas; detalle en sheet.
+- Semana con clases grupales y personalizadas, cierres, clases canceladas y reposiciones.
+- **"Mis horas" (L76):** las horas que le asignó el admin, solo lectura.
 
 ## 6. Admin
 
@@ -220,7 +221,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 ### 6.5 Grupos y horarios
 
 - Grupos por disciplina, modalidad y nivel; días y horas; entrenador.
-- **Vista semanal** de todos los grupos.
+- **Vista semanal** de todos los grupos y personalizadas, con cierres, clases canceladas y reposiciones, semana por semana (L76).
 - Casos: varios grupos a la misma hora en una sola tarjeta, sin advertencia de choque (L65), grupo sin entrenador, borrar grupo con deportistas (modal), éxito.
 - **Horario de la academia (ADR-0038):** semana habitual con varias franjas por día, cierres y horas extra por fecha, próximos festivos para cerrar o no, y clases por reponer. Cada entrenador tiene la misma pantalla para sus horas.
 - **Cambios que afectan clases:** modal con las clases afectadas y "¿Se reponen?" antes de confirmar.

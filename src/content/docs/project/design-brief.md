@@ -120,7 +120,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 ### 4.2 My classes
 
 - List view and week view; filters: group, private.
-- Class detail (sheet): group or coach, date, time, place, attendance status (attended, did not attend, pending).
+- Class detail: group or coach, date and time; when a group class does not happen, why and when it is made up (L76). No place (ADR-0036), and attendance is not shown to the athlete yet.
 - Empty: "No tienes clases programadas" (You have no scheduled classes).
 
 ### 4.3 Payments
@@ -185,7 +185,8 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 5.4 Schedule
 
-- Week with group and private classes; detail in a sheet.
+- Week with group and private classes, closures, cancelled classes and make-ups.
+- **"Mis horas" (My hours, L76):** the hours the admin gave her, read-only.
 
 ## 6. Admin
 
@@ -220,7 +221,7 @@ Same module as 4.5 (no guardian or health sections).
 ### 6.5 Groups and timetables
 
 - Groups by discipline, modality, and level; days and times; coach.
-- **Weekly view** of all groups.
+- **Weekly view** of all groups and private classes, with closures, cancelled classes and make-ups, week by week (L76).
 - Cases: several groups at the same time in a single card, with no clash warning (L65), group without a coach, deleting a group with athletes (modal), success.
 - **Academy hours (ADR-0038):** usual week with several ranges per day, closures and extra hours by date, upcoming holidays to close or not, and classes to be made up. Each coach has the same screen for her hours.
 - **Changes that affect classes:** dialog with the classes affected and "¿Se reponen?" (Are they made up?) before confirming.
