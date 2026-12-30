@@ -553,4 +553,14 @@ El dueño escribió:
 - **Dirección:** tipo de vía, número y letra; "#" número y letra, "-" placa; luego casa, conjunto residencial o edificio, con su nombre, torre, piso, casa o apartamento y más detalles. La pantalla la muestra escrita en una línea.
 - **Fuera de la lista del dueño, decidido por el equipo:** "Letra" también recibe Bis, Sur, Este, Norte y Oeste; Transversal, Avenida Calle, Avenida Carrera, Circular y Autopista también son tipos de vía; una dirección sin nomenclatura (vereda, manzana y casa, kilómetro) se escribe completa en "Otra".
 - **Lo que ya estaba guardado no cambia.** Las aceptaciones de los términos son evidencia (ADR-0021): sus filas quedan como estaban, y las nuevas guardan además el nombre por partes.
-- El mapa para confirmar la ubicación es otra tarea.
+- Sin mapa: a la pregunta de cuándo agregarlo, el dueño respondió "no entonces mapa no" y "por ahora no".
+
+## L72 — 2026-12-30 — El nombre de una persona siempre va en cuatro campos
+
+Sobre la pantalla de términos y condiciones, el dueño escribió:
+
+> E los Terminos y condicioones aparece el campo para registar nmbre del acudiente pero sale en un unicocampo y no ddebe ser asi. , siempre primer nombre, segundo nombre , primer apellido y segundo apellido
+
+- Es una regla general: cada formulario donde se escribe el nombre de una persona usa primer nombre, segundo nombre, primer apellido y segundo apellido. Los segundos son opcionales (ADR-0006).
+- También cuando se publica una versión nueva de los términos y el nombre del acudiente estaba guardado en un solo campo: la pantalla lo reparte si solo hay una forma de leerlo y, si no, el acudiente lo escribe de nuevo.
+- Supuesto: el "Titular" de una llave Bre-B sigue en un solo campo, porque puede ser el nombre de la academia y debe quedar igual que en el banco.

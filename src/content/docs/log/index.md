@@ -553,4 +553,14 @@ The owner wrote:
 - **Address:** kind of road, number and letter; "#" number and letter, "-" plate; then house, residential complex or building with its name, tower, floor, house or apartment and more details. The screen reads it back on one line.
 - **Not in the owner's list, decided by the team:** "Letra" also takes Bis, Sur, Este, Norte and Oeste; Transversal, Avenida Calle, Avenida Carrera, Circular and Autopista are kinds of road too; an address without nomenclature (vereda, manzana and casa, kilometer) is written whole under "Otra".
 - **What was already saved does not change.** The acceptances of the terms are evidence (ADR-0021): their rows stay as they were, and the new ones also keep the name by parts.
-- The map to confirm the location is a separate task.
+- No map: asked when to add it, the owner answered "no entonces mapa no" and "por ahora no".
+
+## L72 — 2026-12-30 — A person's name always goes in four fields
+
+About the terms and conditions screen, the owner wrote:
+
+> E los Terminos y condicioones aparece el campo para registar nmbre del acudiente pero sale en un unicocampo y no ddebe ser asi. , siempre primer nombre, segundo nombre , primer apellido y segundo apellido
+
+- It is a general rule: every form where someone types a person's name uses first name, second name, first surname and second surname. The second ones are optional (ADR-0006).
+- Also when a new version of the terms is published and the guardian's name was saved in one field: the screen splits it when there is only one way to read it, and otherwise the guardian writes it again.
+- Assumed: the "Titular" of a Bre-B key stays in one field, because it can be the name of the academy and must match the bank.

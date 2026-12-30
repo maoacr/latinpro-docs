@@ -6,7 +6,7 @@ description: En el primer login la deportista acepta los términos y luego debe 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L71
+- **Log**: L25, L26, L71, L72
 
 ## Decisión
 
@@ -30,9 +30,9 @@ El primer login de una deportista sigue este orden obligatorio:
 | Salud | Contacto de emergencia (nombre en cuatro campos y celular) | Sí |
 | Salud (sensible) | EPS, tipo de sangre (RH), alergias, condiciones médicas o lesiones, medicamentos | No — dato sensible |
 
-## Nombres y dirección (log L71)
+## Nombres y dirección (log L71, L72)
 
-- El nombre de cada persona va en cuatro campos: primer nombre, segundo nombre, primer apellido y segundo apellido. El primero de cada par es obligatorio.
+- El nombre de una persona siempre va en cuatro campos: primer nombre, segundo nombre, primer apellido y segundo apellido. El primero de cada par es obligatorio.
 - La dirección va por partes: tipo de vía, número y letra; número y letra del cruce, y placa; y la vivienda (casa, conjunto residencial o edificio). Una dirección sin nomenclatura se escribe completa. La app también la guarda en una línea.
 - Lo que se guardó antes en un solo campo queda como estaba.
 
