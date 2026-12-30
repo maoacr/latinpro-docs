@@ -38,6 +38,10 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
 - [ ] Si las entrenadoras ven las fotos de sus deportistas; el diseño las dibuja en la lista de asistencia, y hoy no las ven (ADR-0036, L66).
 - [ ] La foto de una deportista retirada: borrarla de inmediato, como sus documentos, o conservarla; hoy se conserva (ADR-0014, L66).
+- [ ] Días que tiene un entrenador para marcar o corregir una clase; hoy son 7, y el admin no tiene límite (ADR-0013, L67).
+- [ ] Si una clase que nadie marcó cuenta en "Asistencias del mes"; hoy no cuenta (ADR-0013, L67).
+- [ ] Si las deportistas ven su asistencia clase por clase; hoy ven solo los totales de su mes en "Inicio" (ADR-0013, L67, L68).
+- [ ] Si los entrenadores pueden leer el número de documento de las deportistas de sus grupos; hoy la base de datos lo permite, ninguna pantalla lo muestra y también es la contraseña (ADR-0007, ADR-0036, L69).
 
 ## Fase 2
 

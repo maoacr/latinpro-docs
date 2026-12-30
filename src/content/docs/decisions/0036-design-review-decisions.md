@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46
+- **Log**: L45, L46, L67, L69
 
 ## Context
 
@@ -24,7 +24,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **No rooms in schedules.**
 - **Receipt upload is the image or PDF only;** no extra fields (payment date, reference, amount).
 - **Two athlete states besides active:** "Retirada" and "Inactiva", each with a reason; the admin can reactivate. This refines ADR-0014: documents are deleted immediately only on "Retirada"; document handling for "Inactiva" is pending.
-- **The coach sees, for her athletes:** contact and emergency data, health, documents and attendance. Not payments.
+- **The coach sees, for her athletes:** contact and emergency data, health, documents and attendance. Not payments. Her athletes are the ones who are in one of her groups that day, with an active account; sharing the level is not enough (log L69).
 - **Class reminder 1 hour before** (ADR-0010).
 - **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view.
 - **Admin-configurable parameters** (owner comment): business values must be settings, not code. At least:
@@ -33,7 +33,8 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - class reminder lead time (default 1 hour);
   - receipt retention in months (default 12);
   - single personalized class price (default 45,000);
-  - Bre-B keys.
+  - Bre-B keys;
+  - days a coach has to mark a class (default 7, log L67; it has no field in "Configuración" yet).
 
 ## Resolved (log L56)
 

@@ -6,7 +6,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13
+- **Log**: L13, L67, L68, L70
 
 ## Decisión
 
@@ -26,6 +26,16 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
 
   El admin define un precio unitario por clase personalizada adicional y tramos de precio por X cantidades (paquetes) más baratos por clase.
 - (c) Las personalizadas compradas quedan como crédito del mes; el admin las agenda después (fecha, hora, entrenador), según ADR-0010.
+
+## Asistencia (log L67)
+
+- La asistencia entra en el lanzamiento. Cada entrenador marca "Asiste" o "No asiste" a las deportistas de sus propios grupos; el admin puede hacerlo en cualquier grupo.
+- Una clase se puede marcar desde su mismo día, nunca antes. El entrenador tiene 7 días, contando el de la clase (configuración `attendance_coach_days`); el admin no tiene límite.
+- La lista trae a las deportistas que estaban en el grupo el día de la clase.
+- El admin ve quién marcó o corrigió a cada deportista y cuándo. Borrar un grupo conserva su asistencia.
+- En la ficha de la deportista, "Asistencias del mes" cuenta solo las clases ya marcadas, y "Clases tomadas" las que asistió de las que paga ese mes.
+- En "Inicio" la deportista ve solo los totales de su mes: clases tomadas de las que paga y cuántas le quedan (log L68). Cuáles fueron y quién las marcó lo ven su entrenador y el admin.
+- Una clase de grupo a la que falta gasta una de las que paga ese mes, igual que una personalizada (ADR-0037, log L70): "Inicio" la descuenta y dice a cuántas faltó. Una clase que nadie marcó no gasta nada hasta que alguien la marque.
 
 ## Abierto
 

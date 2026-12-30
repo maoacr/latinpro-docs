@@ -6,7 +6,7 @@ description: On first login the athlete accepts the terms and then must complete
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26
+- **Log**: L25, L26, L71, L72
 
 ## Decision
 
@@ -24,11 +24,17 @@ First login of an athlete follows this mandatory order:
 | Identity | Date of birth | Yes |
 | Identity | Profile photo | No |
 | Contact | Athlete's mobile phone | No (young athletes may not have one) |
-| Contact | Address, neighborhood (barrio), city | Yes |
+| Contact | Address by parts (L71), neighborhood (barrio), city | Yes |
 | Guardian | Guardian's mobile phone | Yes for minors |
-| Guardian | Second guardian (name, relationship, mobile phone) | No |
-| Health | Emergency contact (name and mobile phone) | Yes |
+| Guardian | Second guardian (name in four fields, relationship, mobile phone) | No |
+| Health | Emergency contact (name in four fields and mobile phone) | Yes |
 | Health (sensitive) | EPS (health insurer), blood type (RH), allergies, medical conditions or injuries, medications | No — sensitive data |
+
+## Names and address (log L71, L72)
+
+- A person's name always goes in four fields: first name, second name, first surname and second surname. The first of each is required.
+- The address goes by parts: kind of road, number and letter; number and letter of the crossing, and plate; and the home (house, residential complex or building). An address without nomenclature is written whole. The app also keeps it on one line.
+- What was saved before in a single field stays as it was.
 
 ## Consequences
 

@@ -38,6 +38,10 @@ Each topic moves out of this list once it has an accepted ADR.
 - [ ] Whether the admin can add or remove the photo of an athlete; today only she does (ADR-0035, L66).
 - [ ] Whether coaches see the photos of their athletes; the design draws them in the attendance list, and today they do not (ADR-0036, L66).
 - [ ] The photo of a retired athlete: delete it at once, like her documents, or keep it; today it is kept (ADR-0014, L66).
+- [ ] Days a coach has to mark or correct a class; today 7, and the admin has no limit (ADR-0013, L67).
+- [ ] Whether a class nobody marked counts in "Asistencias del mes"; today it does not (ADR-0013, L67).
+- [ ] Whether athletes see their attendance class by class; today they see only the totals of their month in "Inicio" (ADR-0013, L67, L68).
+- [ ] Whether coaches may read the document number of the athletes of their groups; today the database allows it, no screen shows it, and it is also the password (ADR-0007, ADR-0036, L69).
 
 ## Phase 2
 

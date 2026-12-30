@@ -493,3 +493,74 @@ Supuesto y por confirmar con el dueño (ver Temas abiertos): Recreativo sigue co
 - Cada deportista agrega, cambia o quita su propia foto en "Mi cuenta" (ADR-0035). Es opcional (ADR-0022). El admin la ve en la lista de deportistas y en su perfil.
 - Las fotos son privadas (ADR-0014): solo las pueden abrir su dueña y los admins activos.
 - Sin decisión del dueño todavía (ver Temas abiertos): corregir un documento, que el admin cambie la foto de una deportista, que las entrenadoras vean las fotos de sus deportistas, y qué pasa con la foto de una deportista retirada.
+
+## L67 — 2026-12-29 — Asistencia desde el primer día
+
+A la pregunta de si la asistencia podía esperar hasta después del lanzamiento, el dueño respondió:
+
+> Desde el primer día
+
+- La asistencia entra en el MVP: los entrenadores marcan las clases de sus grupos y el admin las consulta y las corrige (ADR-0013). Cubre las clases de grupo; las personalizadas esperan a que se puedan agendar.
+- El entrenador entra desde "Asistencia" o desde una clase de su "Agenda". El admin tiene "Asistencia" y una pestaña con ese nombre en la ficha de cada deportista.
+- Funciona sin señal, como quedó decidido en ADR-0027.
+- Supuesto y por confirmar con el dueño (ver Temas abiertos): 7 días para que el entrenador marque o corrija, sin límite para el admin, "Asistencias del mes" sobre las clases marcadas, y las deportistas todavía no ven su asistencia.
+
+## L68 — 2026-12-29 — "Inicio" para los tres roles
+
+A la pregunta de si arrancar con las pantallas de "Inicio", que hasta ahora salían en blanco, y con un borrador de los textos legales, el dueño respondió:
+
+> Si
+
+- **Deportista:** su próxima clase, cada pago que siga abierto (o el de este mes cuando ya está confirmado) en cada uno de sus estados, y las clases de su mes: pagadas, tomadas y las que le quedan (ADR-0012). Sin plan, el estado vacío del diseño.
+- **Entrenador:** sus clases de hoy, una tarjeta por hora (L65), y cada una lleva a su asistencia. La pantalla se titula "Hoy", como en el diseño.
+- **Admin:** deportistas activas, pagos por confirmar, pagos vencidos y la asistencia de hoy con su número de clases. Avisa de las deportistas cuya fecha de nacimiento contradice la marca de menor de edad (ADR-0021), sin plan o sin los términos vigentes aceptados; cada aviso se abre para mostrar quiénes son.
+- El porcentaje de asistencia de hoy usa solo a las deportistas ya marcadas, igual que en L67.
+- Quedó por fuera porque todavía no existe: documentos, clases personalizadas con fecha y el aviso de notificaciones. Quedó por fuera por decisiones anteriores: salas, choques de horario y documentos que vencen (ADR-0033, ADR-0036, L65).
+- Supuesto y por confirmar con el dueño (ver Temas abiertos): la deportista ve totales y no clase por clase. También se supuso que una clase de grupo a la que faltó no se descontaba, y L70 lo cambió.
+
+## L69 — 2026-12-29 — Un entrenador lee solo a las deportistas de sus grupos
+
+El borrador de los textos legales encontró que un entrenador podía leer los datos de salud de deportistas de su nivel que entrenan con otro. A la pregunta de si corregirlo, para que cada entrenador solo pueda leer los datos de salud de sus propios grupos, el dueño respondió:
+
+> Si
+
+- "Sus deportistas" (ADR-0036) son las que están ese día en uno de sus grupos, no todas las del mismo nivel.
+- El acceso termina al día siguiente de que la deportista sale del grupo y empieza en su primer día. Si el grupo cambia de entrenador, el acceso pasa al nuevo. Las cuentas inactivas o retiradas no cuentan.
+- La misma regla cubre nombres y documento, datos de contacto y de emergencia, y el historial de nivel. El documento también es la contraseña (ADR-0007), así que proteger solo los datos de salud habría dejado una entrada abierta.
+- A una deportista sin grupo solo la ve el admin.
+- Ninguna pantalla cambia: los entrenadores todavía no tienen una con estos datos.
+- Sigue abierto (ver Temas abiertos): un entrenador puede leer el documento de las deportistas de sus propios grupos.
+
+## L70 — 2026-12-29 — Una falta a clase de grupo gasta una clase del mes
+
+A la pregunta de si cada clase de grupo a la que falta la deportista se descuenta de su paquete del mes, el dueño respondió:
+
+> Sí, se descuenta
+
+- Es la misma regla de una clase personalizada a la que falta (ADR-0037). "Clases tomadas" siguen siendo solo las que asistió; las que le quedan descuentan las dos.
+- Supuesto: una clase que nadie marcó no gasta nada hasta que alguien la marque, como en L67. Corregir la asistencia corrige la cuenta.
+
+## L71 — 2026-12-29 — Formularios alineados, nombres en cuatro campos y dirección por partes
+
+El dueño escribió:
+
+> Hay otra cosa que no me gusta para nada y es que en los formularios de los madole a nivel de Ui , los campos estan super desalineados , no estan ajustados y esto es pura falta de criterio y de diseño.
+>
+> porotro lado e esos mismos formularios hay campos que me gustaria que fueran dferentes , Por ejemplo, en el nombre de el acudiente o contacto de emergencia, creo. Para poder registrarlo hay un único campo para colocar el nombre, cuando debería ser primer nombre, segundo nombre, primer apellido, segundo apellido. También cuando hay que registrar la dirección, que es un único campo, y esto se puede presentar para que cada persona la escriba como quiera. Y esto debería ser primero tipo de calle, llámese carrera, avenida, diagonal o calle. Segundo campo para el número. Tercer campo opcional para una letra. Luego vendrían los números de las nomenclaturas, que sería un número con una posible letra, seguido de un guión, seguido de otro número. Luego, el campo del detalle para colocar si es un conjunto residencial, y entonces cómo se llama el conjunto, o cómo se llama el edificio, y cuál es el piso, o la casa, o la torre, o el apartamento y demás. Y esta podríamos integrar una API para que detecte la dirección que está colocando el usuario y guarde ubicación en mapa. Y que la persona pueda confirmar la ubicación en el mapa o ajustarla.
+
+- **Alineación:** todos los formularios y modales usan el mismo campo y la misma rejilla. Los campos de una línea empiezan a la misma altura, aunque una etiqueta sea larga o uno de ellos muestre un error.
+- **Nombres:** primer nombre, segundo nombre, primer apellido y segundo apellido para el acudiente, el segundo acudiente y el contacto de emergencia. Como en las deportistas, el primero de cada par es obligatorio (ADR-0006).
+- **Dirección:** tipo de vía, número y letra; "#" número y letra, "-" placa; luego casa, conjunto residencial o edificio, con su nombre, torre, piso, casa o apartamento y más detalles. La pantalla la muestra escrita en una línea.
+- **Fuera de la lista del dueño, decidido por el equipo:** "Letra" también recibe Bis, Sur, Este, Norte y Oeste; Transversal, Avenida Calle, Avenida Carrera, Circular y Autopista también son tipos de vía; una dirección sin nomenclatura (vereda, manzana y casa, kilómetro) se escribe completa en "Otra".
+- **Lo que ya estaba guardado no cambia.** Las aceptaciones de los términos son evidencia (ADR-0021): sus filas quedan como estaban, y las nuevas guardan además el nombre por partes.
+- Sin mapa: a la pregunta de cuándo agregarlo, el dueño respondió "no entonces mapa no" y "por ahora no".
+
+## L72 — 2026-12-30 — El nombre de una persona siempre va en cuatro campos
+
+Sobre la pantalla de términos y condiciones, el dueño escribió:
+
+> E los Terminos y condicioones aparece el campo para registar nmbre del acudiente pero sale en un unicocampo y no ddebe ser asi. , siempre primer nombre, segundo nombre , primer apellido y segundo apellido
+
+- Es una regla general: cada formulario donde se escribe el nombre de una persona usa primer nombre, segundo nombre, primer apellido y segundo apellido. Los segundos son opcionales (ADR-0006).
+- También cuando se publica una versión nueva de los términos y el nombre del acudiente estaba guardado en un solo campo: la pantalla lo reparte si solo hay una forma de leerlo y, si no, el acudiente lo escribe de nuevo.
+- Supuesto: el "Titular" de una llave Bre-B sigue en un solo campo, porque puede ser el nombre de la academia y debe quedar igual que en el banco.

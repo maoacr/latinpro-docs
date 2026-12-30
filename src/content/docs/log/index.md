@@ -493,3 +493,74 @@ Assumed, to confirm with the owner (see Open topics): Recreational stays a singl
 - Each athlete adds, changes or removes her own photo in "Mi cuenta" (ADR-0035). It is optional (ADR-0022). The admin sees it in the athlete list and in her profile.
 - Photos are private (ADR-0014): only their owner and active admins can open them.
 - Not decided by the owner yet (see Open topics): correcting a document, the admin changing an athlete's photo, coaches seeing the photos of their athletes, and what happens to the photo of a retired athlete.
+
+## L67 — 2026-12-29 — Attendance from day one
+
+Asked whether attendance could wait until after the launch, the owner answered:
+
+> Desde el primer día
+
+- Attendance enters the MVP: coaches mark the classes of their groups and the admin checks and corrects them (ADR-0013). It covers group classes; personalized classes wait until they can be scheduled.
+- The coach enters from "Asistencia" or from a class of her "Agenda". The admin has "Asistencia" and a tab with the same name in the profile of each athlete.
+- It works without signal, as decided in ADR-0027.
+- Assumed, to confirm with the owner (see Open topics): 7 days for the coach to mark or correct, no limit for the admin, "Asistencias del mes" over the marked classes, and athletes do not see their attendance yet.
+
+## L68 — 2026-12-29 — "Inicio" for the three roles
+
+Asked whether to start the "Inicio" screens, blank until now, and a draft of the legal texts, the owner answered:
+
+> Si
+
+- **Athlete:** her next class, every payment still open (or the one of this month once confirmed) in each of its states, and the classes of her month: paid, taken and left (ADR-0012). Without a plan, the designed empty state.
+- **Coach:** her classes of today, one card per time (L65), each one leading to its attendance. The screen is titled "Hoy", as designed.
+- **Admin:** active athletes, payments to confirm, overdue payments and today's attendance with its number of classes. It warns about athletes whose birth date contradicts the minor mark (ADR-0021), without a plan, or without the current terms accepted; each warning opens to show who they are.
+- Today's attendance percentage uses only the athletes already marked, as in L67.
+- Left out because they do not exist yet: documents, personalized classes with a date and the notifications notice. Left out because of earlier decisions: rooms, schedule clashes and documents that expire (ADR-0033, ADR-0036, L65).
+- Assumed, to confirm with the owner (see Open topics): the athlete sees totals and not class by class. That a missed group class was not subtracted was also assumed, and L70 changed it.
+
+## L69 — 2026-12-29 — A coach reads only the athletes of her groups
+
+The draft of the legal texts found that a coach could read the health data of athletes of her level who train with another coach. Asked whether to fix it so that each coach can only read the health data of her own groups, the owner answered:
+
+> Si
+
+- "Her athletes" (ADR-0036) are the ones who are in one of her groups that day, not everyone of the same level.
+- Access ends the day after an athlete leaves the group, and starts on her first day in it. It follows the group when it gets another coach. Athletes with an inactive or retired account do not count.
+- The same rule covers names and document, contact and emergency data, and the level history. The document is also the password (ADR-0007), so protecting only the health data would have left a way in.
+- An athlete without a group is seen only by the admin.
+- No screen changes: coaches do not have one with these data yet.
+- Still open (see Open topics): a coach can read the document of the athletes of her own groups.
+
+## L70 — 2026-12-29 — A missed group class uses up one of the month
+
+Asked whether each group class an athlete misses is subtracted from her package of the month, the owner answered:
+
+> Sí, se descuenta
+
+- Same rule as a missed personalized class (ADR-0037). "Clases tomadas" are still only the ones she came to; the ones she has left subtract both.
+- Assumed: a class nobody has marked uses up nothing until someone marks it, as in L67. Correcting the attendance corrects the count.
+
+## L71 — 2026-12-29 — Aligned forms, names in four fields and address by parts
+
+The owner wrote:
+
+> Hay otra cosa que no me gusta para nada y es que en los formularios de los madole a nivel de Ui , los campos estan super desalineados , no estan ajustados y esto es pura falta de criterio y de diseño.
+>
+> porotro lado e esos mismos formularios hay campos que me gustaria que fueran dferentes , Por ejemplo, en el nombre de el acudiente o contacto de emergencia, creo. Para poder registrarlo hay un único campo para colocar el nombre, cuando debería ser primer nombre, segundo nombre, primer apellido, segundo apellido. También cuando hay que registrar la dirección, que es un único campo, y esto se puede presentar para que cada persona la escriba como quiera. Y esto debería ser primero tipo de calle, llámese carrera, avenida, diagonal o calle. Segundo campo para el número. Tercer campo opcional para una letra. Luego vendrían los números de las nomenclaturas, que sería un número con una posible letra, seguido de un guión, seguido de otro número. Luego, el campo del detalle para colocar si es un conjunto residencial, y entonces cómo se llama el conjunto, o cómo se llama el edificio, y cuál es el piso, o la casa, o la torre, o el apartamento y demás. Y esta podríamos integrar una API para que detecte la dirección que está colocando el usuario y guarde ubicación en mapa. Y que la persona pueda confirmar la ubicación en el mapa o ajustarla.
+
+- **Alignment:** every form and dialog uses the same field and the same grid. The fields of a line start at the same height even when a label is long or one of them shows an error.
+- **Names:** first name, second name, first surname and second surname for the guardian, the second guardian and the emergency contact. As with athletes, the first of each is required (ADR-0006).
+- **Address:** kind of road, number and letter; "#" number and letter, "-" plate; then house, residential complex or building with its name, tower, floor, house or apartment and more details. The screen reads it back on one line.
+- **Not in the owner's list, decided by the team:** "Letra" also takes Bis, Sur, Este, Norte and Oeste; Transversal, Avenida Calle, Avenida Carrera, Circular and Autopista are kinds of road too; an address without nomenclature (vereda, manzana and casa, kilometer) is written whole under "Otra".
+- **What was already saved does not change.** The acceptances of the terms are evidence (ADR-0021): their rows stay as they were, and the new ones also keep the name by parts.
+- No map: asked when to add it, the owner answered "no entonces mapa no" and "por ahora no".
+
+## L72 — 2026-12-30 — A person's name always goes in four fields
+
+About the terms and conditions screen, the owner wrote:
+
+> E los Terminos y condicioones aparece el campo para registar nmbre del acudiente pero sale en un unicocampo y no ddebe ser asi. , siempre primer nombre, segundo nombre , primer apellido y segundo apellido
+
+- It is a general rule: every form where someone types a person's name uses first name, second name, first surname and second surname. The second ones are optional (ADR-0006).
+- Also when a new version of the terms is published and the guardian's name was saved in one field: the screen splits it when there is only one way to read it, and otherwise the guardian writes it again.
+- Assumed: the "Titular" of a Bre-B key stays in one field, because it can be the name of the academy and must match the bank.
