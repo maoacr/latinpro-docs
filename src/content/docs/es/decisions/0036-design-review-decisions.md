@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L67
+- **Log**: L45, L46, L67, L69
 
 ## Contexto
 
@@ -24,7 +24,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - **No hay salones en los horarios.**
 - **La subida del comprobante es solo la imagen o el PDF;** sin campos extra (fecha de pago, referencia, monto).
 - **Dos estados de la deportista además de activa:** "Retirada" e "Inactiva", cada uno con un motivo; el admin puede reactivarla. Esto precisa ADR-0014: los documentos se eliminan de inmediato solo en "Retirada"; el manejo de documentos en "Inactiva" está pendiente.
-- **La entrenadora ve, de sus deportistas:** datos de contacto y de emergencia, salud, documentos y asistencia. No ve pagos.
+- **La entrenadora ve, de sus deportistas:** datos de contacto y de emergencia, salud, documentos y asistencia. No ve pagos. Sus deportistas son las que están ese día en uno de sus grupos, con la cuenta activa; compartir el nivel no basta (log L69).
 - **Recordatorio de clase 1 hora antes** (ADR-0010).
 - **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista.
 - **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Como mínimo:

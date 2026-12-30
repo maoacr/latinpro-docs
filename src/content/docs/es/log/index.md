@@ -517,3 +517,16 @@ A la pregunta de si arrancar con las pantallas de "Inicio", que hasta ahora sal�
 - El porcentaje de asistencia de hoy usa solo a las deportistas ya marcadas, igual que en L67.
 - Quedó por fuera porque todavía no existe: documentos, clases personalizadas con fecha y el aviso de notificaciones. Quedó por fuera por decisiones anteriores: salas, choques de horario y documentos que vencen (ADR-0033, ADR-0036, L65).
 - Supuesto y por confirmar con el dueño (ver Temas abiertos): la deportista ve totales y no clase por clase, y una clase de grupo a la que faltó no se descuenta de las que le quedan.
+
+## L69 — 2026-12-29 — Un entrenador lee solo a las deportistas de sus grupos
+
+El borrador de los textos legales encontró que un entrenador podía leer los datos de salud de deportistas de su nivel que entrenan con otro. A la pregunta de si corregirlo, para que cada entrenador solo pueda leer los datos de salud de sus propios grupos, el dueño respondió:
+
+> Si
+
+- "Sus deportistas" (ADR-0036) son las que están ese día en uno de sus grupos, no todas las del mismo nivel.
+- El acceso termina al día siguiente de que la deportista sale del grupo y empieza en su primer día. Si el grupo cambia de entrenador, el acceso pasa al nuevo. Las cuentas inactivas o retiradas no cuentan.
+- La misma regla cubre nombres y documento, datos de contacto y de emergencia, y el historial de nivel. El documento también es la contraseña (ADR-0007), así que proteger solo los datos de salud habría dejado una entrada abierta.
+- A una deportista sin grupo solo la ve el admin.
+- Ninguna pantalla cambia: los entrenadores todavía no tienen una con estos datos.
+- Sigue abierto (ver Temas abiertos): un entrenador puede leer el documento de las deportistas de sus propios grupos.

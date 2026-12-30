@@ -517,3 +517,16 @@ Asked whether to start the "Inicio" screens, blank until now, and a draft of the
 - Today's attendance percentage uses only the athletes already marked, as in L67.
 - Left out because they do not exist yet: documents, personalized classes with a date and the notifications notice. Left out because of earlier decisions: rooms, schedule clashes and documents that expire (ADR-0033, ADR-0036, L65).
 - Assumed, to confirm with the owner (see Open topics): the athlete sees totals and not class by class, and a missed group class is not subtracted from the ones she has left.
+
+## L69 — 2026-12-29 — A coach reads only the athletes of her groups
+
+The draft of the legal texts found that a coach could read the health data of athletes of her level who train with another coach. Asked whether to fix it so that each coach can only read the health data of her own groups, the owner answered:
+
+> Si
+
+- "Her athletes" (ADR-0036) are the ones who are in one of her groups that day, not everyone of the same level.
+- Access ends the day after an athlete leaves the group, and starts on her first day in it. It follows the group when it gets another coach. Athletes with an inactive or retired account do not count.
+- The same rule covers names and document, contact and emergency data, and the level history. The document is also the password (ADR-0007), so protecting only the health data would have left a way in.
+- An athlete without a group is seen only by the admin.
+- No screen changes: coaches do not have one with these data yet.
+- Still open (see Open topics): a coach can read the document of the athletes of her own groups.
