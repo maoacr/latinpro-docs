@@ -516,7 +516,7 @@ A la pregunta de si arrancar con las pantallas de "Inicio", que hasta ahora sal�
 - **Admin:** deportistas activas, pagos por confirmar, pagos vencidos y la asistencia de hoy con su número de clases. Avisa de las deportistas cuya fecha de nacimiento contradice la marca de menor de edad (ADR-0021), sin plan o sin los términos vigentes aceptados; cada aviso se abre para mostrar quiénes son.
 - El porcentaje de asistencia de hoy usa solo a las deportistas ya marcadas, igual que en L67.
 - Quedó por fuera porque todavía no existe: documentos, clases personalizadas con fecha y el aviso de notificaciones. Quedó por fuera por decisiones anteriores: salas, choques de horario y documentos que vencen (ADR-0033, ADR-0036, L65).
-- Supuesto y por confirmar con el dueño (ver Temas abiertos): la deportista ve totales y no clase por clase, y una clase de grupo a la que faltó no se descuenta de las que le quedan.
+- Supuesto y por confirmar con el dueño (ver Temas abiertos): la deportista ve totales y no clase por clase. También se supuso que una clase de grupo a la que faltó no se descontaba, y L70 lo cambió.
 
 ## L69 — 2026-12-29 — Un entrenador lee solo a las deportistas de sus grupos
 
@@ -530,3 +530,12 @@ El borrador de los textos legales encontró que un entrenador podía leer los da
 - A una deportista sin grupo solo la ve el admin.
 - Ninguna pantalla cambia: los entrenadores todavía no tienen una con estos datos.
 - Sigue abierto (ver Temas abiertos): un entrenador puede leer el documento de las deportistas de sus propios grupos.
+
+## L70 — 2026-12-29 — Una falta a clase de grupo gasta una clase del mes
+
+A la pregunta de si cada clase de grupo a la que falta la deportista se descuenta de su paquete del mes, el dueño respondió:
+
+> Sí, se descuenta
+
+- Es la misma regla de una clase personalizada a la que falta (ADR-0037). "Clases tomadas" siguen siendo solo las que asistió; las que le quedan descuentan las dos.
+- Supuesto: una clase que nadie marcó no gasta nada hasta que alguien la marque, como en L67. Corregir la asistencia corrige la cuenta.
