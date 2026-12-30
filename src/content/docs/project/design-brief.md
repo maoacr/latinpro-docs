@@ -289,10 +289,10 @@ Admin-configurable parameters (ADR-0036; business values are settings, not code)
 
 ## 8. Views added to scope (ADR-0036)
 
-- **Notifications center** (all roles): list of read and unread notifications, mark as read; empty, loading and error.
+- **Notifications center** (all roles; ADR-0039), opened from the bell of the header: list of read and unread notifications, mark as read; empty, loading and error.
 - **Audit log viewer** (admin): who changed what and when, with filters by user, entity and date; empty, no results and error.
 - **Admin accounts management** (admin): list, create with credentials card, deactivate (confirmation modal); validation errors, success and error.
-- **Sent reminders history** (admin): reminders sent by type, athlete and date with delivery status; empty and error.
+- **Sent reminders history** (admin): reminders sent by type, athlete and date with how far each one got ("Enviado", "Solo en la app", "No salió"); empty and error.
 - **Unlock account** (admin): accounts locked by failed attempts (ADR-0007) with "Desbloquear" (Unlock; confirmation modal); success toast and error.
 - **Reactivate athlete** (admin): from "Retirada" or "Inactiva" (with the reason shown), confirmation modal; success toast and error.
 - **Private class credits** (athlete): purchased, scheduled, taken and remaining private classes for the month; empty ("no credits") and error.

@@ -10,7 +10,7 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 ## Decidido
 
 - [x] **Identidad y cuentas**: ADR-0005, 0006, 0007, 0015.
-- [x] **Dominio (fase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023, 0038.
+- [x] **Dominio (fase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023, 0038, 0039.
 - [x] **Pagos**: ADR-0012, 0013.
 - [x] **Archivos**: ADR-0014.
 - [x] **Backend, framework, deploys, entornos**: ADR-0016, 0017, 0018, 0019, 0020.
@@ -33,7 +33,7 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [ ] Ficha del entrenador para el admin: todavía no tiene diseño (ADR-0030, L63).
 - [ ] Meses entre el ingreso y la elección del plan: la app no los cobra, ni el mes en curso si ella elige después de los días de pago; hoy el admin solo puede cobrar a mano el mes en curso (ADR-0037, L64).
 - [ ] Los cierres y el cobro del primer mes: los días cerrados no se restan de sus clases, así que el admin lo ajusta (ADR-0037, ADR-0038, L64).
-- [ ] Avisar por fuera de la app que una clase se canceló: hoy las deportistas y los entrenadores lo leen al abrirla (ADR-0010, ADR-0038).
+- [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa un cambio de horario, y cuánto tiempo se guardan (ADR-0039).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
 - [ ] Corregir el documento de un entrenador o una deportista después de crear la cuenta: también es la contraseña, así que hoy nadie puede cambiarlo en la app (ADR-0006, ADR-0007, L66).
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
