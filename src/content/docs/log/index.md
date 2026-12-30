@@ -564,3 +564,13 @@ About the terms and conditions screen, the owner wrote:
 - It is a general rule: every form where someone types a person's name uses first name, second name, first surname and second surname. The second ones are optional (ADR-0006).
 - Also when a new version of the terms is published and the guardian's name was saved in one field: the screen splits it when there is only one way to read it, and otherwise the guardian writes it again.
 - Assumed: the "Titular" of a Bre-B key stays in one field, because it can be the name of the academy and must match the bank.
+
+## L73 — 2026-12-30 — The admin sees the package each athlete chose
+
+Offered that the admin sees, in each athlete's profile, the package she chose, the owner answered:
+
+> Haz lo del paquete
+
+- "Plan y nivel" shows the package of this month, its total and a change for next month. It is clear when she has not chosen yet.
+- Read-only: the athlete chooses it (ADR-0013). Whether the admin may also assign one is not decided.
+- A package that is no longer offered shows as "Inactivo": she keeps it until she chooses another (ADR-0013).

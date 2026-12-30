@@ -18,4 +18,6 @@ description: Vitest para pruebas unitarias y de integración, Playwright para pr
 ## Consecuencias
 
 - Las pruebas end-to-end se ejecutan contra el proyecto de Supabase de desarrollo o un Supabase local, nunca contra producción (ADR-0020).
+- La CI levanta su propio Supabase local en cada pull request: aplica las migraciones, corre las pruebas de base de datos (pgTAP) y después las pruebas end-to-end. No usa secretos ni se conecta a ningún proyecto remoto.
+- Una prueba end-to-end omitida hace fallar la CI, así que un chequeo en verde significa que corrieron todas.
 - Los cambios de comportamiento se escriben primero con su prueba.

@@ -6,7 +6,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L67, L68, L70
+- **Log**: L13, L67, L68, L70, L73
 
 ## Decisión
 
@@ -14,6 +14,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
   Puede activar un toggle para agregar clases personalizadas y configurar la cantidad; el sistema le muestra el total de ese mes.
 - Cada mes la deportista puede cambiar de plan y la cantidad de personalizadas, con efecto para el mes siguiente.
   La selección se mantiene de un mes a otro hasta que la cambie.
+- El admin ve en su ficha ("Plan y nivel") el paquete que eligió y el cambio para el mes siguiente, sin poder cambiarlos (log L73).
 - La asistencia la marca y la corrige un entrenador o el admin. Determina las clases tomadas y restantes
   (las clases sin usar se pierden al cerrar el mes, ADR-0009).
 

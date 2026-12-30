@@ -18,4 +18,6 @@ description: Vitest for unit and integration tests, Playwright for end-to-end te
 ## Consequences
 
 - End-to-end tests run against the development Supabase project or a local Supabase, never production (ADR-0020).
+- CI starts its own local Supabase on every pull request: it applies the migrations, runs the pgTAP database tests, and then the end-to-end tests. It uses no secret and reaches no remote project.
+- An end-to-end test that is skipped fails CI, so a green check means every test ran.
 - Behavior changes are written test-first.

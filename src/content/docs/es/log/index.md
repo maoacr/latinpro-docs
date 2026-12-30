@@ -564,3 +564,13 @@ Sobre la pantalla de términos y condiciones, el dueño escribió:
 - Es una regla general: cada formulario donde se escribe el nombre de una persona usa primer nombre, segundo nombre, primer apellido y segundo apellido. Los segundos son opcionales (ADR-0006).
 - También cuando se publica una versión nueva de los términos y el nombre del acudiente estaba guardado en un solo campo: la pantalla lo reparte si solo hay una forma de leerlo y, si no, el acudiente lo escribe de nuevo.
 - Supuesto: el "Titular" de una llave Bre-B sigue en un solo campo, porque puede ser el nombre de la academia y debe quedar igual que en el banco.
+
+## L73 — 2026-12-30 — El admin ve el paquete que eligió cada deportista
+
+A la propuesta de que el admin vea en la ficha de cada deportista el paquete que eligió, el dueño respondió:
+
+> Haz lo del paquete
+
+- "Plan y nivel" muestra el paquete de este mes, su total y el cambio para el mes siguiente. Queda claro cuando todavía no ha elegido.
+- Solo de lectura: lo elige la deportista (ADR-0013). No está decidido si el admin también puede asignar uno.
+- Un paquete que ya no se ofrece aparece como "Inactivo": ella lo conserva hasta que elija otro (ADR-0013).
