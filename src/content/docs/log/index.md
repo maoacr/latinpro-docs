@@ -516,4 +516,13 @@ Asked whether to start the "Inicio" screens, blank until now, and a draft of the
 - **Admin:** active athletes, payments to confirm, overdue payments and today's attendance with its number of classes. It warns about athletes whose birth date contradicts the minor mark (ADR-0021), without a plan, or without the current terms accepted; each warning opens to show who they are.
 - Today's attendance percentage uses only the athletes already marked, as in L67.
 - Left out because they do not exist yet: documents, personalized classes with a date and the notifications notice. Left out because of earlier decisions: rooms, schedule clashes and documents that expire (ADR-0033, ADR-0036, L65).
-- Assumed, to confirm with the owner (see Open topics): the athlete sees totals and not class by class, and a missed group class is not subtracted from the ones she has left.
+- Assumed, to confirm with the owner (see Open topics): the athlete sees totals and not class by class. That a missed group class was not subtracted was also assumed, and L70 changed it.
+
+## L70 — 2026-12-29 — A missed group class uses up one of the month
+
+Asked whether each group class an athlete misses is subtracted from her package of the month, the owner answered:
+
+> Sí, se descuenta
+
+- Same rule as a missed personalized class (ADR-0037). "Clases tomadas" are still only the ones she came to; the ones she has left subtract both.
+- Assumed: a class nobody has marked uses up nothing until someone marks it, as in L67. Correcting the attendance corrects the count.
