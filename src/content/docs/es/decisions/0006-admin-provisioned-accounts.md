@@ -6,7 +6,7 @@ description: Solo el admin crea cuentas de deportistas y entrenadores; los usuar
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L5, L6, L8
+- **Log**: L5, L6, L8, L66
 
 ## Contexto
 
@@ -37,7 +37,8 @@ Ejemplo: María José De la Cruz Peña → `mariadelacruzp`.
 2. Cuando se acaban las letras, o no hay segundo apellido, se agrega un sufijo numérico desde 2
    (`mariagomezperez2`, `mariagomez2`).
 
-**Cambios.** Por ahora las deportistas no pueden cambiar su usuario ni su contraseña.
+**Cambios.** Por ahora las deportistas no pueden cambiar su usuario ni su contraseña. El admin puede corregir los nombres de una
+deportista o un entrenador; el usuario, que ya se entregó, no cambia con el nombre nuevo (log L66).
 
 **Menores.** La deportista usa la cuenta. Los tutores no tienen cuenta.
 

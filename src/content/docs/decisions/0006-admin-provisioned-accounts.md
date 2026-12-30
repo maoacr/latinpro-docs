@@ -6,7 +6,7 @@ description: Only the admin creates athlete and coach accounts; usernames follow
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L5, L6, L8
+- **Log**: L5, L6, L8, L66
 
 ## Context
 
@@ -37,7 +37,8 @@ Example: María José De la Cruz Peña → `mariadelacruzp`.
 2. When the letters run out, or there is no second surname, append a numeric suffix starting at 2
    (`mariagomezperez2`, `mariagomez2`).
 
-**Changes.** For now athletes cannot change their username or password.
+**Changes.** For now athletes cannot change their username or password. The admin can correct the names of an athlete or a
+coach; the username, already handed over, does not follow the new name (log L66).
 
 **Minors.** The athlete uses the account. Guardians have no account.
 

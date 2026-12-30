@@ -6,7 +6,7 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L43
+- **Log**: L43, L66
 
 ## Decisión
 
@@ -19,3 +19,4 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 - RLS: cada usuario actualiza solo su propio perfil.
 - Cambiar la fecha de nacimiento la vuelve a comparar con la marca de menor y avisa al admin si no coincide (ADR-0022).
 - Las ediciones quedan auditadas (quién cambió qué y cuándo).
+- Construido hasta ahora: la foto de la deportista (log L66). Mientras los entrenadores no tengan "Mi cuenta", el admin pone su foto.
