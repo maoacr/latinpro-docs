@@ -6,7 +6,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L67, L68, L70
+- **Log**: L13, L67, L68, L70, L73
 
 ## Decision
 
@@ -14,6 +14,7 @@ description: The athlete picks her monthly package and personalized classes; coa
   She can turn on a toggle to add personalized classes and set the quantity; the system shows the total for that month.
 - Every month the athlete can change plan and personalized quantity, effective for the next month.
   The selection carries over month to month until changed.
+- The admin sees the package she chose, and a change for next month, in her profile ("Plan y nivel"), without changing it (log L73).
 - Attendance is marked and corrected by a coach or the admin. It drives classes taken and remaining
   (unused classes are lost at month close, ADR-0009).
 
