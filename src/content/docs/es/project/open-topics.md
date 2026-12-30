@@ -27,7 +27,9 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [x] Remoto del repositorio `pwa`: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Precio de una cantidad de personalizados que no coincide con ningún paquete (ADR-0013).
 - [ ] Dar de baja a un entrenador que todavía tiene grupos: impedirlo hasta reasignarlos, o dejar que el admin los reasigne en el mismo paso (L63).
-- [ ] Si un choque de horario debe impedir guardar el grupo; hoy solo advierte (ADR-0010, L63).
+- [ ] Si Recreativo sigue como un solo grupo sin niveles, o también se divide en niveles 2 a 5 (ADR-0009, L65).
+- [ ] Si nivel 1 novato y avanzado comparten paquetes y precios; hoy sí (ADR-0009, L65).
+- [ ] Si porras sale en la fase 1 con sus propios paquetes; la app ya lo permite (ADR-0008, ADR-0023, L65).
 - [ ] Ficha del entrenador para el admin: todavía no tiene diseño (ADR-0030, L63).
 - [ ] Meses entre el ingreso y la elección del plan: la app no los cobra, ni el mes en curso si ella elige después de los días de pago; hoy el admin solo puede cobrar a mano el mes en curso (ADR-0037, L64).
 - [ ] Festivos: el horario no los conoce, así que el cobro del primer mes cuenta esas clases y el admin lo ajusta (ADR-0010, ADR-0037, L64).

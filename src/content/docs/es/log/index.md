@@ -454,3 +454,32 @@ Lo demás registra lo construido y lo que se eligió donde los ADR no decían na
 - Ejemplo con números inventados: paquete de 8 clases por $180.000, grupo de martes y jueves, ingreso el jueves 16 de enero de 2031. Quedan 5 clases, así que paga 180.000 ÷ 8 × 5 = $112.500 en enero y $180.000 desde febrero.
 - Al borrar un grupo se muestra cuántas deportistas están de verdad en él, no todas las de su nivel.
 - Sin decisión del dueño todavía (ver Temas abiertos): los meses entre el ingreso y la elección del plan, los festivos y las clases personalizadas en el primer mes.
+
+## L65 — 2026-12-29 — Prenivel, porras, nivel 1 novato y avanzado, y la vista de horarios
+
+> ya di vuelta y probe y en escencia funiona pero creo que hay cosas que corregir o mejorar.
+>
+> Quiero que sepas varias cosas. Lo primero es que aparte de los 5 niveles, también existe uno que se llama prenivel. Ahora, te voy a dictar cuáles son los horarios de la academia para que los comprendas cómo quedarán conformados los grupos o configurados los grupos en el sistema. Los niños de prenivel entrenan los días martes y jueves de 4 de la tarde a 6 de la tarde. Y los días sábados de 10 de la mañana a 12 del mediodía. Las niñas de porras que es un solo grupo sin importar su edad, y tampoco tienen nivel, entrenan los días martes y jueves de 5:30 p.m. a 7:30 p.m. y los días sábados de 4 de la tarde a 6 de la tarde. Y por último, el nivel 1 de gimnasia está subdividido en novato y avanzado. Los niños de nivel 1 novato entrenan lunes, miércoles y viernes de 3:30 de la tarde a 5:30 de la tarde. Y los niños de nivel 1 avanzado entrenan los lunes, miércoles y viernes de 5:30 de la tarde a 7:30 de la tarde. Para todos los demás niveles, que en este caso serían nivel 2, nivel 3, nivel 4 y nivel 5 de gimnasia, tanto competitiva como recreativa, entrenan los lunes, miércoles y viernes de 3:30 de la tarde a 5:30 de la tarde.
+>
+> Esto te lo cuento para que entiendas que después de realizar la configuración o cargar los distintos grupos y asignar los distintos profesores, es muy probable que un profesor esté manejando para el sistema diferentes niveles de gimnasia a la misma hora, y esto no debe ser un problema. Y también me gustaría que buscaras la mejor manera de mostrarme esto, tanto como profesor como administrador y como deportista, claro, aunque entiendo que como deportista ya tengo asignado un único nivel, y mostrarme cuáles son mis horarios es relativamente sencillo para el sistema.
+
+Horario de la academia, según ese mensaje:
+
+| Grupo | Días | Horas |
+| --- | --- | --- |
+| Prenivel | Martes y jueves | 16:00 a 18:00 |
+| Prenivel | Sábado | 10:00 a 12:00 |
+| Porras | Martes y jueves | 17:30 a 19:30 |
+| Porras | Sábado | 16:00 a 18:00 |
+| Nivel 1 novato | Lunes, miércoles y viernes | 15:30 a 17:30 |
+| Nivel 1 avanzado | Lunes, miércoles y viernes | 17:30 a 19:30 |
+| Niveles 2, 3, 4 y 5, y Recreativo | Lunes, miércoles y viernes | 15:30 a 17:30 |
+
+Decidido con ese mensaje:
+
+- **Prenivel** es un nivel más de Competitivo, antes del 1 (ADR-0009).
+- **Porras** es un solo grupo, sin modalidad ni nivel (ADR-0008).
+- Un entrenador con varios niveles a la misma hora es normal: se quita la advertencia de choque de L63 (ADR-0010).
+- El horario muestra una tarjeta por horario con todos sus grupos adentro. El admin los ve por entrenador, el entrenador ve los suyos en "Agenda" y la deportista ve sus clases en "Mis clases" (ADR-0010).
+
+Supuesto y por confirmar con el dueño (ver Temas abiertos): Recreativo sigue como un solo grupo sin niveles, nivel 1 novato y avanzado comparten paquetes, y porras entra en la fase 1 con sus propios paquetes.

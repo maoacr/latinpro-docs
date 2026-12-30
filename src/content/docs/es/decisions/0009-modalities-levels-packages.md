@@ -1,12 +1,12 @@
 ---
 title: 'ADR-0009: Modalidades, niveles y paquetes de clases'
-description: Modalidades competitiva y recreativa, niveles 1-5, paquetes mensuales y clases personalizadas.
+description: Modalidades competitiva y recreativa, Prenivel y niveles 1-5, paquetes mensuales y clases personalizadas.
 ---
 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L9, L10
+- **Log**: L9, L10, L65
 
 ## Decisión
 
@@ -14,13 +14,16 @@ description: Modalidades competitiva y recreativa, niveles 1-5, paquetes mensual
 
 | Modalidad | Niveles | Reglas |
 | --- | --- | --- |
-| Competitivo | 1 a 5 | Promociones de nivel cada año; el admin puede cambiar el nivel de una deportista en cualquier momento. |
+| Competitivo | Prenivel y 1 a 5 | Promociones de nivel cada año; el admin puede cambiar el nivel de una deportista en cualquier momento. |
 | Recreativo | Ninguno (un solo grupo) | — |
 
 Una deportista puede tener **ambas** modalidades a la vez.
 
+**Prenivel (L65, dueño)** va antes del nivel 1. **Nivel 1** se divide en **novato** y **avanzado**, que entrenan en horarios distintos:
+son dos grupos del nivel 1 (ADR-0010) y comparten sus paquetes. Pasar de novato a avanzado es cambiar de grupo.
+
 **Paquetes mensuales estándar.** Un paquete da X clases por mes. Hay paquetes estándar para Recreativo y
-para cada nivel de Competitivo 1-5. El admin los crea, consulta, edita y borra (CRUD).
+para cada nivel de Competitivo (Prenivel y 1-5). El admin los crea, consulta, edita y borra (CRUD).
 Las clases sin usar **se pierden al cerrar el mes** (no se acumulan).
 
 **Clases personalizadas (Personalizados).** Clases exclusivas uno a uno entre entrenador y deportista,

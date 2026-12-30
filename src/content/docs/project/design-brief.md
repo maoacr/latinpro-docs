@@ -212,7 +212,7 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 6.4 Packages
 
-- **Standard packages:** list by modality and level; create/edit in a sheet (name, modality, level 1–5 or Recreativo — Recreational, classes per month, price); delete with a modal ("Las deportistas con este plan…" — Athletes on this plan…).
+- **Standard packages:** list by modality and level; create/edit in a sheet (name, modality, level (Prelevel, 1–5) or Recreativo — Recreational, classes per month, price); delete with a modal ("Las deportistas con este plan…" — Athletes on this plan…).
 - **Private classes:** unit price (starts at $45.000) and quantity bundles (X classes → price, with calculated savings).
 - Cases: invalid price, duplicate package for the same level, deleting a package in use (blocked with explanation), success with toast.
 
@@ -220,7 +220,7 @@ Same module as 4.5 (no guardian or health sections).
 
 - Groups by discipline, modality, and level; days and times; coach.
 - **Weekly view** of all groups.
-- Cases: schedule clash (warning), group without a coach, deleting a group with athletes (modal), success.
+- Cases: several groups at the same time in a single card, with no clash warning (L65), group without a coach, deleting a group with athletes (modal), success.
 
 ### 6.6 Private classes
 
