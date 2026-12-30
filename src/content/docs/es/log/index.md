@@ -539,3 +539,18 @@ A la pregunta de si cada clase de grupo a la que falta la deportista se descuent
 
 - Es la misma regla de una clase personalizada a la que falta (ADR-0037). "Clases tomadas" siguen siendo solo las que asistió; las que le quedan descuentan las dos.
 - Supuesto: una clase que nadie marcó no gasta nada hasta que alguien la marque, como en L67. Corregir la asistencia corrige la cuenta.
+
+## L71 — 2026-12-29 — Formularios alineados, nombres en cuatro campos y dirección por partes
+
+El dueño escribió:
+
+> Hay otra cosa que no me gusta para nada y es que en los formularios de los madole a nivel de Ui , los campos estan super desalineados , no estan ajustados y esto es pura falta de criterio y de diseño.
+>
+> porotro lado e esos mismos formularios hay campos que me gustaria que fueran dferentes , Por ejemplo, en el nombre de el acudiente o contacto de emergencia, creo. Para poder registrarlo hay un único campo para colocar el nombre, cuando debería ser primer nombre, segundo nombre, primer apellido, segundo apellido. También cuando hay que registrar la dirección, que es un único campo, y esto se puede presentar para que cada persona la escriba como quiera. Y esto debería ser primero tipo de calle, llámese carrera, avenida, diagonal o calle. Segundo campo para el número. Tercer campo opcional para una letra. Luego vendrían los números de las nomenclaturas, que sería un número con una posible letra, seguido de un guión, seguido de otro número. Luego, el campo del detalle para colocar si es un conjunto residencial, y entonces cómo se llama el conjunto, o cómo se llama el edificio, y cuál es el piso, o la casa, o la torre, o el apartamento y demás. Y esta podríamos integrar una API para que detecte la dirección que está colocando el usuario y guarde ubicación en mapa. Y que la persona pueda confirmar la ubicación en el mapa o ajustarla.
+
+- **Alineación:** todos los formularios y modales usan el mismo campo y la misma rejilla. Los campos de una línea empiezan a la misma altura, aunque una etiqueta sea larga o uno de ellos muestre un error.
+- **Nombres:** primer nombre, segundo nombre, primer apellido y segundo apellido para el acudiente, el segundo acudiente y el contacto de emergencia. Como en las deportistas, el primero de cada par es obligatorio (ADR-0006).
+- **Dirección:** tipo de vía, número y letra; "#" número y letra, "-" placa; luego casa, conjunto residencial o edificio, con su nombre, torre, piso, casa o apartamento y más detalles. La pantalla la muestra escrita en una línea.
+- **Fuera de la lista del dueño, decidido por el equipo:** "Letra" también recibe Bis, Sur, Este, Norte y Oeste; Transversal, Avenida Calle, Avenida Carrera, Circular y Autopista también son tipos de vía; una dirección sin nomenclatura (vereda, manzana y casa, kilómetro) se escribe completa en "Otra".
+- **Lo que ya estaba guardado no cambia.** Las aceptaciones de los términos son evidencia (ADR-0021): sus filas quedan como estaban, y las nuevas guardan además el nombre por partes.
+- El mapa para confirmar la ubicación es otra tarea.

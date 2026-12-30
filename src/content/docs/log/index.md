@@ -539,3 +539,18 @@ Asked whether each group class an athlete misses is subtracted from her package 
 
 - Same rule as a missed personalized class (ADR-0037). "Clases tomadas" are still only the ones she came to; the ones she has left subtract both.
 - Assumed: a class nobody has marked uses up nothing until someone marks it, as in L67. Correcting the attendance corrects the count.
+
+## L71 — 2026-12-29 — Aligned forms, names in four fields and address by parts
+
+The owner wrote:
+
+> Hay otra cosa que no me gusta para nada y es que en los formularios de los madole a nivel de Ui , los campos estan super desalineados , no estan ajustados y esto es pura falta de criterio y de diseño.
+>
+> porotro lado e esos mismos formularios hay campos que me gustaria que fueran dferentes , Por ejemplo, en el nombre de el acudiente o contacto de emergencia, creo. Para poder registrarlo hay un único campo para colocar el nombre, cuando debería ser primer nombre, segundo nombre, primer apellido, segundo apellido. También cuando hay que registrar la dirección, que es un único campo, y esto se puede presentar para que cada persona la escriba como quiera. Y esto debería ser primero tipo de calle, llámese carrera, avenida, diagonal o calle. Segundo campo para el número. Tercer campo opcional para una letra. Luego vendrían los números de las nomenclaturas, que sería un número con una posible letra, seguido de un guión, seguido de otro número. Luego, el campo del detalle para colocar si es un conjunto residencial, y entonces cómo se llama el conjunto, o cómo se llama el edificio, y cuál es el piso, o la casa, o la torre, o el apartamento y demás. Y esta podríamos integrar una API para que detecte la dirección que está colocando el usuario y guarde ubicación en mapa. Y que la persona pueda confirmar la ubicación en el mapa o ajustarla.
+
+- **Alignment:** every form and dialog uses the same field and the same grid. The fields of a line start at the same height even when a label is long or one of them shows an error.
+- **Names:** first name, second name, first surname and second surname for the guardian, the second guardian and the emergency contact. As with athletes, the first of each is required (ADR-0006).
+- **Address:** kind of road, number and letter; "#" number and letter, "-" plate; then house, residential complex or building with its name, tower, floor, house or apartment and more details. The screen reads it back on one line.
+- **Not in the owner's list, decided by the team:** "Letra" also takes Bis, Sur, Este, Norte and Oeste; Transversal, Avenida Calle, Avenida Carrera, Circular and Autopista are kinds of road too; an address without nomenclature (vereda, manzana and casa, kilometer) is written whole under "Otra".
+- **What was already saved does not change.** The acceptances of the terms are evidence (ADR-0021): their rows stay as they were, and the new ones also keep the name by parts.
+- The map to confirm the location is a separate task.
