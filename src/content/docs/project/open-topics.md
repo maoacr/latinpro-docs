@@ -10,7 +10,7 @@ Each topic moves out of this list once it has an accepted ADR.
 ## Decided
 
 - [x] **Identity and accounts**: ADR-0005, 0006, 0007, 0015.
-- [x] **Domain (phase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023.
+- [x] **Domain (phase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023, 0038.
 - [x] **Payments**: ADR-0012, 0013.
 - [x] **Files**: ADR-0014.
 - [x] **Backend, framework, deploys, environments**: ADR-0016, 0017, 0018, 0019, 0020.
@@ -32,7 +32,8 @@ Each topic moves out of this list once it has an accepted ADR.
 - [ ] Whether cheerleading launches in phase 1 with its own packages; the app already allows it (ADR-0008, ADR-0023, L65).
 - [ ] Coach profile screen for the admin: it has no design yet (ADR-0030, L63).
 - [ ] Months between the one she joined and the one she chooses her plan: the app does not charge them, nor the current month if she chooses after the due days; today the admin can only charge the current month by hand (ADR-0037, L64).
-- [ ] Holidays: the schedule does not know them, so the first-month charge counts those classes and the admin adjusts it (ADR-0010, ADR-0037, L64).
+- [ ] Closures and the first-month charge: closed days are not subtracted from its classes, so the admin adjusts it (ADR-0037, ADR-0038, L64).
+- [ ] Telling athletes and coaches of a cancelled class outside the app: today they read it when they open it (ADR-0010, ADR-0038).
 - [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
 - [ ] Correcting the document of a coach or an athlete after creating the account: it is also the password, so today nobody can change it in the app (ADR-0006, ADR-0007, L66).
 - [ ] Whether the admin can add or remove the photo of an athlete; today only she does (ADR-0035, L66).

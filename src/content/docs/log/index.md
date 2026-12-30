@@ -574,3 +574,29 @@ Offered that the admin sees, in each athlete's profile, the package she chose, t
 - "Plan y nivel" shows the package of this month, its total and a change for next month. It is clear when she has not chosen yet.
 - Read-only: the athlete chooses it (ADR-0013). Whether the admin may also assign one is not decided.
 - A package that is no longer offered shows as "Inactivo": she keeps it until she chooses another (ADR-0013).
+
+## L74 — 2026-12-30 — Academy hours, and the athlete books her personalized classes
+
+The owner wrote:
+
+> Vamos a hablar sobre los personalizados, que son slots de 1 hora, y los horarios de clase. Resulta que la academia tiene un horario de servicio de 8 de la mañana a 12 del mediodía y de 2 de la tarde a 8 de la noche. Pero en la academia tenemos también entrenadores, y estos entrenadores no trabajan todos los días, solamente con ciertos grupos de trabajo o a ciertas horas. Entonces lo ideal sería que el sistema fuera súper granular hasta el punto en el que el administrador puede configurar el horario de servicio que tiene en la academia, un horario general, pero que pueda ajustar si algún día no abre por alguna razón. Puede ser porque es un día festivo, o si por algún motivo personal solo puede abrir mediodía. Entonces el administrador debe tener la capacidad de bloquear o cerrar ciertos espacios en algunos días y algunos rangos horarios, o todo el día por algún motivo. Y basado en este horario general de la disponibilidad del servicio, es que vamos a poder agendar los horarios de las clases de los diferentes grupos. Entonces, por otro lado, resulta que los personalizados, después de hablar con el dueño de la academia, decidimos que el deportista tiene la facultad, la habilidad o la capacidad de escoger a qué profesor quiere en el personalizado y la hora en la que quiere el personalizado, todo dentro de la disponibilidad general de la academia, porque usualmente los personalizados se hacen los sábados y domingos, o en algunos horarios de las tardes. Pero entonces la idea es que después de que la niña paga y confirma, el pago es confirmado, entonces la niña puede agendar sus clases los días que prefiera y con el profesor que prefiera. ¿Cómo te parece esta dinámica completa de el manejo de horarios? Igual también procesa la información de tal manera que la entiendas y puedas cubrir la mayoría de los edge cases o casos de uso extremos del sistema para el manejo de horarios entre la academia, los docentes y los deportistas.
+
+And later: "Efectivamente son bloques de una hora".
+
+- Recorded in ADR-0038. It replaces "the admin schedules them" of ADR-0010, L11 and L14.
+- Assumed and told to the owner, who raised no objection: the admin sets the hours of each coach, and the coach does not approve each class.
+- **Not in the owner's words, decided by the team:** the hours start every day of the week; free hours go one after another from each opening; a class booked meanwhile makes the app ask again; a closure cancels group classes and a change of the usual hours does not.
+- The dates of the holidays follow the law and were compared with a published list of the 19 holidays of 2027.
+
+## L75 — 2026-12-30 — 24 hours of notice, and the admin decides whether a class is made up
+
+Asked until when the athlete can change a class, and whether a group class lost to a closure is subtracted or made up, the owner answered:
+
+> Para responderte tus preguntas, me parece bien que los cambios de hora deban ser una solicitud mínimo 24 horas antes, y si una clase es cancelada por el administrador, yo creo que sí habría que reponerla, o no. Otra opción que tendríamos sería que el administrador, en el momento de cerrar la clase, configure en el sistema si la clase es reponible o se repone o no para todos sus clientes.
+
+Then the reading of the team was put to the owner: her changes 24 hours or more ahead apply on their own, without approval; a class made up gets a new date for the whole group, or stays pending; one not made up is not subtracted; a personalized class cancelled by the academy is always returned. Asked whether to change something, the owner answered:
+
+> No, así está perfecto
+
+- Recorded in ADR-0038. It also changes ADR-0037, where only the admin could cancel a personalized class.
+- Decided by the team: a make-up lasts as long as the original class and counts in its month.
