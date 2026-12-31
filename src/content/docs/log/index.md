@@ -624,3 +624,12 @@ With the schedules in production, the team asked: "¿empiezo con los avisos al c
 - Recorded in ADR-0039. It completes ADR-0010, ADR-0012, ADR-0028, ADR-0036, ADR-0037 and ADR-0038.
 - **Not in the owner's words, decided by the team:** the notices of make-ups, classes brought back, personalized classes, confirmed or rejected payments and new receipts; no names, groups, reasons or amounts on the phone; signing out stops the notices of that device; reminders of classes only for athletes; the bell in the header, and "Enviado" in place of "Entregado", because no push service tells whether the notice was shown.
 - The icon of the installed app is the L and the P of the logo, because the existing icon cuts the P.
+
+## L78 — 2026-12-30 — The notice says what it is about
+
+The owner turned the notices on in production, a real one arrived, and the owner wrote:
+
+> Veo que la notificación en sí misma no trae ninguna información y si es posible sería chévere que no tuviera que abrir completamente para saber de qué se trata, sino que nativamente me mostrará un poco más de información. De lo contrario, déjala así sin problema.
+
+- Recorded in ADR-0039. It replaces the part of L77 that kept groups and reasons out of the phone.
+- **Not in the owner's words, decided by the team:** which facts go on the phone and which do not. The name of an athlete, the amounts and the reasons that are only hers stay inside the app, because many athletes are minors and anyone can read a locked screen. For the same reason, the fields of the reason of a group class ask for no names or health data.

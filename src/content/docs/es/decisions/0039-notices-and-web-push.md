@@ -1,12 +1,12 @@
 ---
 title: 'ADR-0039: Avisos y Web Push'
-description: La base de datos escribe un aviso por cada cambio y recordatorio; cada quien lee los suyos en el centro de notificaciones, y al celular llega una versión discreta.
+description: La base de datos escribe un aviso por cada cambio y recordatorio; cada quien lee los suyos en el centro de notificaciones, y el celular muestra casi todo, sin abrir la app.
 ---
 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/notices-web-push
-- **Log**: L77
+- **Log**: L77, L78
 
 ## Contexto
 
@@ -33,7 +33,9 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 
 ### Qué dice cada lugar
 
-- **Celular:** que algo cambió y cuándo. Nunca el nombre de una persona o de un grupo, un motivo o un valor. Eso se lee dentro de la app.
+- **Celular:** lo necesario para saber de qué se trata sin abrir la app (L78). Una clase de grupo lleva su grupo, día, hora, motivo y si se repone; un cierre de varios días, sus fechas y grupos; una personalizada, su día y hora y, para la deportista, el entrenador; un pago, su mes.
+- **Nunca en el celular:** el nombre de una deportista, un valor, ni el motivo de una personalizada o de un comprobante rechazado. En su lugar dice que el motivo está en la app. Los campos donde el admin escribe el motivo de una clase de grupo piden no poner nombres ni datos de salud.
+- Los días van con su fecha, porque el aviso se puede leer al día siguiente. Solo el recordatorio de una clase del mismo día dice "hoy".
 - **Centro de notificaciones:** todo, solo para ella. La base de datos le entrega a cada persona únicamente sus avisos.
 - **Historial del admin** ("Configuración › Recordatorios"): solo los recordatorios de clase y de pago, con hasta dónde llegó cada uno: "Enviado", "Solo en la app" (sin celular activado) o "No salió".
 

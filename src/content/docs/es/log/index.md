@@ -624,3 +624,12 @@ Con los horarios en producción, el equipo preguntó: "¿empiezo con los avisos 
 - Queda en el ADR-0039. Completa el ADR-0010, el ADR-0012, el ADR-0028, el ADR-0036, el ADR-0037 y el ADR-0038.
 - **Fuera de las palabras del dueño, decidido por el equipo:** los avisos de reposiciones, clases retomadas, personalizadas, pagos confirmados o rechazados y comprobantes nuevos; en el celular no van nombres, grupos, motivos ni valores; cerrar sesión detiene los avisos de ese dispositivo; los recordatorios de clase son solo para las deportistas; la campana en el encabezado, y "Enviado" en lugar de "Entregado", porque ningún servicio push informa si el aviso se mostró.
 - El icono de la app instalada es la L y la P del logo, porque el icono que existía corta la P.
+
+## L78 — 2026-12-30 — El aviso dice de qué se trata
+
+El dueño activó los avisos en producción, le llegó uno real y escribió:
+
+> Veo que la notificación en sí misma no trae ninguna información y si es posible sería chévere que no tuviera que abrir completamente para saber de qué se trata, sino que nativamente me mostrará un poco más de información. De lo contrario, déjala así sin problema.
+
+- Queda en el ADR-0039. Reemplaza la parte de L77 que dejaba los grupos y los motivos fuera del celular.
+- **Fuera de las palabras del dueño, decidido por el equipo:** qué datos van en el celular y cuáles no. El nombre de una deportista, los valores y los motivos que son solo de ella se quedan dentro de la app, porque muchas deportistas son menores y cualquiera puede leer una pantalla bloqueada. Por lo mismo, los campos del motivo de una clase de grupo piden no poner nombres ni datos de salud.
