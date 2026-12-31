@@ -200,10 +200,10 @@ Same module as 4.5, with names, document, mobile phone, photo and notices (L89),
 
 - **Table/list:** search, filters (modality, level, payment status, active/inactive), sorting, pagination; empty and "no results".
 - **Create athlete (form, ADR-0036):** required fields only **first name**, **first surname**, **document type** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) and **document number**; middle name and second surname optional; error if that type + number already exists; **"Es adulta"** (Is an adult) flag (default no), discipline, modality, level and **group** assigned by the admin, all optional (L50, L59); the second modality is added later in the profile.
-  - Optional collapsible section **"Datos adicionales (opcional)"** (Additional data, optional) with any ADR-0022 field the admin already has (date of birth, contact, guardian, emergency, health); the athlete completes the rest in onboarding.
+  - Optional collapsible section **"Datos adicionales (opcional)"** (Additional data, optional) with what the academy already has: date of birth, mobile phone, address, one or two guardians and emergency contact. Not health, which waits for the authorization (L92). The athlete reviews it and completes the rest in onboarding.
   - Errors: required fields, document already registered, document format.
   - **Success: credentials card** with generated username and password, copy button, notice "Entrégalas a la deportista. No se volverán a mostrar." (Give them to the athlete. They won't be shown again.)
-- **Athlete profile** with tabs: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (Data · Plan and level · Payments · Attendance · Private classes · Accepted terms — version, date, guardian).
+- **Athlete profile** with tabs: Datos · Salud · Plan y nivel · Pagos · Asistencia · Personalizados · Documentos · Términos (Data · Health · Plan and level · Payments · Attendance · Private classes · Documents · Terms — version, date, who accepted). Datos, Salud and Términos are only read, and say when she has not completed them (L92).
   - **Change level or modality:** modal with current level → new, confirmation and toast.
   - **Edit data:** form with "¿Salir sin guardar?" (Leave without saving?).
   - **Documents tab:** upload a document for the athlete, view, **delete one** (confirmation modal) and **delete all of the athlete's documents** (destructive modal with typed confirmation); success and error for each action.
