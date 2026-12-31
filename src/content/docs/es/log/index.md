@@ -660,3 +660,13 @@ La app ya escribía todo menos el motivo, así que el equipo lo entendió como e
 Se le contó al dueño cómo funciona, con el nuevo entrenador de cada grupo elegido en el mismo paso. A "¿Llevo la baja y eliminación de entrenadores a producción?" el dueño respondió:
 
 > si
+
+## L81 — 2026-12-30 — Los entrenadores siguen el horario de la academia
+
+> ok, sigamos trabajando. Resulta que en el tema de los horarios de los entrenadores veo yo que hay que cargar los horarios de cada entrenador y no me gusta esto porque me parece que es duplicar trabajos. ¿Por qué? Porque al crear un entrenador, por defecto se le habilitan los slots de 1 hora durante la jornada completa de las horas de servicio de la academia de gimnasia. Entonces, estos horarios van muy conectados porque si hay un día donde la academia por alguna razón no abre todo el día o mediodía o algunas horas, entonces ningún profesor tendrá disponibilidad en esas horas. Entonces, el horario completo del entrenador por defecto es toda la jornada laboral del horario de la academia, para que no me hagas volver a configurar estas horas.
+
+- Todos los entrenadores tienen el horario completo de la academia desde que se crean. Se lee cada vez, no se copia, así que cerrar un día o unas horas las cierra para todos. Reemplaza la parte de L74 en la que el admin definía las horas de cada entrenador.
+- Los entrenadores que ya existían sin horas también siguen a la academia. Los que tenían horas propias las conservan.
+- Queda en el ADR-0038.
+- **Fuera de las palabras del dueño, decidido por el equipo:** el admin todavía le puede dar horas propias a un entrenador, porque en L74 algunos trabajan solo ciertos días y horas; y puede decir que uno no da personalizadas, porque no tener horas ya no significa eso.
+- No había artboard: la pantalla de horas del entrenador reutiliza sus mismas piezas, con una lista arriba para elegir.

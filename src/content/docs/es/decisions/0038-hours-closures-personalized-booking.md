@@ -1,12 +1,12 @@
 ---
 title: 'ADR-0038: Horario de la academia, cierres y reserva de personalizadas'
-description: El admin define el horario de la academia, sus cierres y las horas de cada entrenador; la deportista agenda sus clases personalizadas dentro de ellos cuando su pago está confirmado.
+description: El admin define el horario de la academia y sus cierres, que siguen todos los entrenadores; la deportista agenda sus clases personalizadas dentro de ellos cuando su pago está confirmado.
 ---
 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76, L79
+- **Log**: L74, L75, L76, L79, L81
 
 ## Contexto
 
@@ -25,8 +25,11 @@ y cuándo trabaja cada entrenador.
 
 ### Horario de cada entrenador
 
-- El admin define la semana habitual de cada entrenador y sus fechas especiales. El entrenador no aprueba nada, y las deportistas no leen el motivo de una fecha especial.
-- Esas horas son solo para las personalizadas. Un entrenador sin horas no se ofrece, y la lista de entrenadores lo dice.
+- **Por defecto un entrenador tiene todo el horario de la academia (log L81)**, desde que se crea y sin que nadie se lo cargue. No es una copia: un cierre, unas horas extra o un cambio de la semana habitual de la academia también son suyos.
+- El admin le puede dar **horas propias** cuando solo trabaja algunas. Empiezan con las de la academia y luego se quedan como el admin las deje, aunque solo cuentan las horas en que la academia abre. Puede volver a seguir a la academia cuando quiera.
+- El admin también puede decir que un entrenador **no da personalizadas**: no se ofrece, y la lista de entrenadores lo dice.
+- En los dos primeros casos el admin puede quitar fechas en que no viene. El entrenador no aprueba nada, y las deportistas no leen el motivo de una fecha especial.
+- Esas horas son solo para las personalizadas: las clases de sus grupos se descuentan solas.
 - Cada entrenador lee su semana habitual y sus fechas en "Agenda › Mis horas", junto con los cierres y las horas extra de la academia (log L76).
 
 ### Agendar
@@ -48,7 +51,7 @@ y cuándo trabaja cada entrenador.
 
 ### Cambios que afectan clases agendadas
 
-Cerrar, cambiar el horario habitual, reducir las horas de un entrenador, mover un grupo o poner una reposición sobre una hora agendada primero
+Cerrar, cambiar el horario habitual, reducir las horas de un entrenador (o sacarlo de las personalizadas), mover un grupo o poner una reposición sobre una hora agendada primero
 **muestra las clases afectadas** y no cambia nada hasta que el admin confirme. Entonces esas personalizadas se cancelan y se devuelven. Si
 mientras tanto se agendó algo nuevo, la app pregunta otra vez. Desactivar o retirar a un entrenador o a una deportista cancela sus próximas personalizadas.
 Las de un entrenador se muestran antes, junto con las que pierden quienes reciben sus grupos (log L80).
