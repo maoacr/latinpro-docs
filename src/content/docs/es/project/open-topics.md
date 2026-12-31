@@ -44,7 +44,7 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Ficha del entrenador para el admin: todavía no tiene diseño (ADR-0030, L63).
 - [ ] Meses entre el ingreso y la elección del plan: la app no los cobra, ni el mes en curso si ella elige después de los días de pago; hoy el admin solo puede cobrar a mano el mes en curso (ADR-0037, L64).
 - [ ] Los cierres y el cobro del primer mes: los días cerrados no se restan de sus clases, así que el admin lo ajusta (ADR-0037, ADR-0038, L64).
-- [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa un cambio de horario, y cuánto tiempo se guardan (ADR-0039).
+- [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa que un grupo cambia de entrenador, y cuánto tiempo se guardan (ADR-0039).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
 - [ ] Corregir el documento de un admin: nadie puede hacerlo en la app, y también es su contraseña. Va con la gestión de cuentas de admin (ADR-0006, ADR-0036, L86).
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).

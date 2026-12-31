@@ -6,7 +6,7 @@ description: El admin decide qué documentos pide la academia a las deportistas 
 - **Estado**: Aceptado, construido
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/file-storage
-- **Log**: L39, L45, L46, L69, L87, L88
+- **Log**: L39, L45, L46, L69, L87, L88, L90
 
 ## Decisión
 
@@ -33,6 +33,7 @@ description: El admin decide qué documentos pide la academia a las deportistas 
 - **"Dejar de pedir"** saca un documento de los pendientes. Los archivos ya entregados se conservan, visibles para su dueña y el admin con la marca "Ya no se pide", y se pueden eliminar pero no reemplazar. "Volver a pedir" lo trae de vuelta con sus archivos. Un documento solicitado nunca se borra.
 - **Hay dos estados,** "Pendiente" y "Entregado". Nadie aprueba un documento: si un admin no acepta un archivo, lo elimina y vuelve a quedar pendiente.
 - **El admin ve "Entregado por 12 de 40 deportistas"** en cada documento de la lista, y lo que le falta a una persona en su ficha. Solo cuentan las personas activas.
+- **A quien le falta entregar un documento se le avisa** cuando se pide, en el celular y en "Notificaciones" (ADR-0039, L90).
 - **PDF o foto,** de hasta 10 MB antes de que el servidor lo aligere (ADR-0014). Un documento de dos caras va en un solo PDF, o como dos documentos de la lista.
 - **"Subido por la academia"** marca lo que subió un admin. Su dueña también puede eliminarlo, como cualquier documento suyo.
 - **Borrar muchos es todo o nada,** y dice cuántos antes de la palabra "ELIMINAR". Si la cantidad cambió mientras tanto, no se borra nada. Por eso no se usa el artboard con una parte por reintentar.

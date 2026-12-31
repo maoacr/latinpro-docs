@@ -796,3 +796,17 @@ And then:
 - Recorded in ADR-0033, ADR-0014 and ADR-0036. It replaces the free names of L87, which never reached production.
 - **Told to the owner as assumptions:** the list is for all the athletes; the admin adds, corrects and stops asking for a document; uploading again replaces; a document is pending or delivered and nobody approves it; the coaches have a list of their own, and what a coach delivers is only for her and the admins.
 - **Not in the owner's words, decided by the team:** what was delivered stays when a document is no longer asked; "Dar de baja" keeps the documents of a coach and deleting the account deletes them; the name of a requested document can be corrected and never deleted; the athlete and the coach enter from "Mis documentos" in the user menu.
+
+## L90 — 2026-12-31 — Notices of requested documents and of a new timetable
+
+The owner asked:
+
+> Cuales son los motivos por los que cada rol recibe notificacion push?
+
+The team listed them, said that neither the documents nor a new timetable of a group were told, and asked "¿Los agrego?" about one notice for
+each. The owner answered:
+
+> Sí, los dos
+
+- Recorded in ADR-0039 and ADR-0033. It closes the open topic of the timetable.
+- **Not in the owner's words, decided by the team:** both wait 5 minutes and join what changes meanwhile; the phone says how many documents are asked for and not their names, because they are written by hand; asking again tells only who has not delivered it; only days and hours count as a change of timetable, with the ones before in the notice; another coach alone is not told.

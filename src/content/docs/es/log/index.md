@@ -796,3 +796,17 @@ Y después:
 - Queda en los ADR-0033, ADR-0014 y ADR-0036. Reemplaza los nombres libres de L87, que nunca llegaron a producción.
 - **Se le dijo al dueño como supuestos:** la lista es para todas las deportistas; el admin agrega, corrige y deja de pedir un documento; volver a subir reemplaza; un documento está pendiente o entregado y nadie lo aprueba; los entrenadores tienen su propia lista, y lo que entrega un entrenador es solo para él y los admins.
 - **No está en palabras del dueño, lo decidió el equipo:** lo entregado se conserva cuando un documento se deja de pedir; "Dar de baja" conserva los documentos de un entrenador y eliminar la cuenta los borra; el nombre de un documento solicitado se puede corregir y nunca se borra; la deportista y el entrenador entran desde "Mis documentos" en el menú de usuario.
+
+## L90 — 2026-12-31 — Avisos de documentos solicitados y de un horario nuevo
+
+El dueño preguntó:
+
+> Cuales son los motivos por los que cada rol recibe notificacion push?
+
+El equipo los listó, dijo que no se avisaban ni los documentos ni un horario nuevo de un grupo, y preguntó "¿Los agrego?" sobre un aviso para
+cada uno. El dueño respondió:
+
+> Sí, los dos
+
+- Queda en los ADR-0039 y ADR-0033. Cierra el tema abierto del horario.
+- **No está en palabras del dueño, lo decidió el equipo:** los dos esperan 5 minutos y juntan lo que cambie mientras tanto; el celular dice cuántos documentos se piden y no sus nombres, porque se escriben a mano; volver a pedir solo le avisa a quien no lo ha entregado; solo los días y las horas cuentan como cambio de horario, con los de antes en el aviso; cambiar solo el entrenador no se avisa.
