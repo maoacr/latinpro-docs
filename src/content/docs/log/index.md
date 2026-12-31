@@ -644,3 +644,19 @@ The app already wrote everything but the reason, so the team read it as the reas
 
 - Recorded in ADR-0038 and ADR-0039. It replaces the part of L78 that asked for no names or health data in the reason: with a list there is nothing to write.
 - **Not in the owner's words, decided by the team:** the names of the list, that "Otro motivo" allows a detail, and that a detail or a reason from before never goes to the phone.
+
+## L80 — 2026-12-30 — Taking a coach out
+
+> Ya hice el flujo que me pediste y efectivamente las notificaciones o la notificación llegó al teléfono. […]
+> Otra cosa que me preocupa es el CRUD de los entrenadores, que no se pueda eliminar después de haber sido creado. Eso es bastante básico e importante.
+
+- **"Dar de baja"**: asks for a reason of the same list (L56). The coach loses the access and leaves the list, the history stays, and the admin can bring her back.
+- **"Eliminar"**: deletes the account for good, only when it has no history: no personalized class, also a cancelled one, and no attendance she marked. It is for a coach created by mistake or as a test.
+- Her coming personalized classes are shown before confirming, are cancelled by the academy and return to the athletes (ADR-0038, L75).
+- Recorded in ADR-0036, ADR-0010 and ADR-0038.
+- **Not in the owner's words, decided by the team:** her groups change hands in the same step, because a group always has a coach. A coach who comes back keeps her hours and has no groups.
+- The artboard "entrenador dar de baja" leaves the groups without a coach and asks for no reason. There was none for bringing a coach back or for deleting one; they reuse the parts of the other screens.
+
+The owner was told how it works, with the new coach of each group chosen in the same step. Asked "¿Llevo la baja y eliminación de entrenadores a producción?", the owner answered:
+
+> si

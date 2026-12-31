@@ -50,7 +50,8 @@ and when each coach works.
 
 Closing, changing the usual hours, reducing the hours of a coach, moving a group or setting a make-up over a booked hour first **show the
 classes affected** and change nothing until the admin confirms. Then those personalized classes are cancelled and returned. If something
-new was booked meanwhile, the app asks again. Deactivating a coach or an athlete, or retiring an athlete, cancels their coming personalized classes.
+new was booked meanwhile, the app asks again. Deactivating or retiring a coach or an athlete cancels their coming personalized classes.
+For a coach the app shows them first, with the ones the new coaches of the groups lose (log L80).
 
 ## Edge cases
 

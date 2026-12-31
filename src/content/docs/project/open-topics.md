@@ -26,7 +26,6 @@ Each topic moves out of this list once it has an accepted ADR.
 
 - [x] `pwa` repository remote: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Pricing of a personalized quantity that matches no bundle (ADR-0013).
-- [ ] Deactivating a coach who still has groups: block it until they are reassigned, or let the admin reassign them in the same step (L63).
 - [ ] Whether Recreational stays a single group without levels, or is also split into levels 2 to 5 (ADR-0009, L65).
 - [ ] Whether level 1 novice and advanced share packages and prices; today they do (ADR-0009, L65).
 - [ ] Whether cheerleading launches in phase 1 with its own packages; the app already allows it (ADR-0008, ADR-0023, L65).

@@ -50,7 +50,8 @@ y cuándo trabaja cada entrenador.
 
 Cerrar, cambiar el horario habitual, reducir las horas de un entrenador, mover un grupo o poner una reposición sobre una hora agendada primero
 **muestra las clases afectadas** y no cambia nada hasta que el admin confirme. Entonces esas personalizadas se cancelan y se devuelven. Si
-mientras tanto se agendó algo nuevo, la app pregunta otra vez. Desactivar a un entrenador o a una deportista, o retirarla, cancela sus próximas personalizadas.
+mientras tanto se agendó algo nuevo, la app pregunta otra vez. Desactivar o retirar a un entrenador o a una deportista cancela sus próximas personalizadas.
+Las de un entrenador se muestran antes, junto con las que pierden quienes reciben sus grupos (log L80).
 
 ## Casos extremos
 
