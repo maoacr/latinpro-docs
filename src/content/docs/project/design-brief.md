@@ -152,12 +152,12 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 4.6 Documents (ADR-0033)
 
-- **"Documentos"** section of the profile: list of documents (name, type, upload date, size) with "Ver" (View).
-- **Upload document:** pick a PDF or photo → preview → compression → progress → success "Documento subido" (Document uploaded).
+- **"Mis documentos"**: what the academy asks, "Pendiente" (Pending) or "Entregado" (Delivered), with how many are missing. A pending one has "Subir" (Upload); a delivered one, its file (PDF or photo, size, date) with "Ver" (View), "Reemplazar" (Replace) and "Eliminar" (Delete). One no longer asked keeps its file, with "Ya no se pide" (L88).
+- **Upload document:** pick a PDF or photo for that document → compression → progress → success "Documento subido" (Document uploaded).
   - Errors: unsupported format, file too large, upload failed ("Reintentar"), offline.
-  - "¿Reemplazar documento?" (Replace document?) modal when one of the same type already exists.
+  - "¿Reemplazar documento?" (Replace document?) modal when that document already has a file.
 - **Delete own document** (ADR-0036): confirmation modal ("¿Eliminar documento?" — Delete document?) → success toast "Documento eliminado" (Document deleted); error with "Reintentar".
-- Empty: "Aún no subiste documentos" with "Subir documento".
+- Empty: "Nada por entregar" (Nothing to deliver).
 
 ## 5. Coach
 
@@ -182,7 +182,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 5.5 My account
 
-Same module as 4.5 (no guardian or health sections).
+Same module as 4.5 (no guardian or health sections). "Mis documentos" is the one of 4.6, with the list of the coaches (L88).
 
 ### 5.4 Schedule
 
@@ -244,8 +244,9 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 6.8 All athletes' documents
 
-- Global documents view with filters (athlete, type, date).
-- **Delete all documents of all athletes:** destructive modal showing the count ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") and asking to type "ELIMINAR"; progress and result (success, partial error with details).
+- Two lists, "Deportistas" and "Entrenadores", with **what the academy asks**: add, correct the name, "Dejar de pedir" (Stop asking) and "Volver a pedir" (Ask again), and how many delivered each one (L88).
+- Below, every delivered file with a search (person or document) and the date.
+- **Delete all documents of all athletes:** destructive modal showing the count ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") and asking to type "ELIMINAR"; result (all or nothing, ADR-0033).
 
 ### 6.9 Attendance
 
@@ -303,4 +304,4 @@ Admin-configurable parameters (ADR-0036; business values are settings, not code)
 
 ## To define before designing
 
-- **Uploaded document types**: proposal, free-named documents with no predefined list (ADR-0036). Who uploads them is defined (ADR-0033); the athlete can delete her own (ADR-0036).
+- **Uploaded document types**: closed, the admin decides them (ADR-0033, L88). Who uploads them is defined (ADR-0033); the athlete can delete her own (ADR-0036).

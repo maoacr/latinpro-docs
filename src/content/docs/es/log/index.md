@@ -767,3 +767,32 @@ El dueño respondió:
 
 - Queda en los ADR-0006, ADR-0007, ADR-0015 y ADR-0036. Cierra el tema abierto de L66 y L83, salvo el documento de un admin.
 - **No está en palabras del dueño, lo decidió el equipo:** el usuario nunca cambia; con un número nuevo se cierran sus sesiones abiertas y se abre una cuenta bloqueada; si solo cambia el tipo (de RC a TI), para ella nada cambia; también se corrige el documento de una deportista o un entrenador dados de baja; la auditoría no guarda ningún número.
+
+## L87 — 2026-12-31 — Documentos de las deportistas, y el peso de todo lo que se sube
+
+El equipo propuso el siguiente módulo, "Documentos", con nombre libre y sin lista de tipos, y preguntó "¿Empiezo ahora con Documentos, revisando
+primero si "Nueva deportista" se abre con la credencial anterior?". El dueño respondió:
+
+> Sí, empieza
+
+Y agregó:
+
+> Recuerda que hay que optimizar el peso de todos los documentos que se suben
+
+- Queda en los ADR-0033, ADR-0014, ADR-0028 y ADR-0036. Cierra el tema abierto de los tipos.
+- **La tarjeta de credenciales sí se quedaba:** abrir "Nueva deportista" o "Nuevo entrenador" por segunda vez mostraba la tarjeta de la persona registrada antes. Ahora los dos abren vacíos. La página solo la guardaba en el dispositivo del mismo admin.
+- **No está en palabras del dueño, lo decidió el equipo:** un nombre ya usado pregunta antes de reemplazar; se aceptan fotos además de PDF; la entrenadora los ve en "Resumen"; la deportista entra desde "Mi cuenta" y puede eliminar también lo que la academia subió por ella; borrar muchos es todo o nada; los comprobantes en PDF se aligeran con el mismo paso; y los límites de L57 siguen, contados antes de la optimización.
+
+## L88 — 2026-12-31 — El admin decide qué documentos se piden, a deportistas y entrenadores
+
+El dueño vio las muestras de L87, antes de publicar nada, y respondió:
+
+> Me gusta, pero e vez de que la gente pueda subir cualquier documento y ponerle nombre escribiendolo como quiera, es mejor que el Admin sea el que configure cuales son los documentos que necesita o que solicite y par los que le abra el espacio en el sistema para estandarizar la data y de esta maera las deportistas puedan ver cuales son los documentos solicitados y pendientes por subir para que hagan la respectiva entrega, claramente no debe haber cargado dos documentos del mismo a la vez por eso es mejor controlarlo asi
+
+Y después:
+
+> exacto, y de la misma manera para con los entrenadores
+
+- Queda en los ADR-0033, ADR-0014 y ADR-0036. Reemplaza los nombres libres de L87, que nunca llegaron a producción.
+- **Se le dijo al dueño como supuestos:** la lista es para todas las deportistas; el admin agrega, corrige y deja de pedir un documento; volver a subir reemplaza; un documento está pendiente o entregado y nadie lo aprueba; los entrenadores tienen su propia lista, y lo que entrega un entrenador es solo para él y los admins.
+- **No está en palabras del dueño, lo decidió el equipo:** lo entregado se conserva cuando un documento se deja de pedir; "Dar de baja" conserva los documentos de un entrenador y eliminar la cuenta los borra; el nombre de un documento solicitado se puede corregir y nunca se borra; la deportista y el entrenador entran desde "Mis documentos" en el menú de usuario.

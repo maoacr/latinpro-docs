@@ -63,13 +63,13 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **Attendance**: a coach reads only the classes of the groups she leads, and never how many classes the athlete pays. She corrects them in "Asistencia", within her days (ADR-0013).
 - **Another coach's athlete** gives the same "Página no encontrada" as one that does not exist. The artboard "salud restringida", with "Solicitar acceso", is not used: a coach without permission is not her coach.
 - **Health data stays out** of the copy that opens without signal (ADR-0027), of the browser cache, of the addresses and of the logs. Without signal, the emergency contact cannot be read.
-- Not shown, still open: her photo and her document number. Her documents come with their module.
+- Not shown, still open: her photo and her document number. Her documents are read in "Resumen" (ADR-0033, log L87).
 
 ## Resolved (log L80)
 
-- **A coach who leaves** ("Dar de baja") loses the access, her devices stop receiving notices and she leaves the list and every picker. Her history stays. The admin can bring her back: she keeps her username and her hours, and returns without groups.
+- **A coach who leaves** ("Dar de baja") loses the access, her devices stop receiving notices and she leaves the list and every picker. Her history stays, with the documents she delivered (log L88). The admin can bring her back: she keeps her username and her hours, and returns without groups.
 - **Her groups** go to another active coach in the same step (ADR-0010).
-- **Deleting a coach** ("Eliminar") is only for an account without history: no personalized class, also a cancelled one, no attendance she marked, and no groups. It deletes her sign-in, personal data, photo, hours and notices; the audit log keeps her name and username.
+- **Deleting a coach** ("Eliminar") is only for an account without history: no personalized class, also a cancelled one, no attendance she marked, and no groups. It deletes her sign-in, personal data, photo, documents, hours and notices; the audit log keeps her name and username.
 - Every one of these changes is audited with the admin who made it.
 
 ## Resolved (log L54)
@@ -98,4 +98,4 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 ## Open
 
-- Types of the documents an athlete uploads (ADR-0033): proposal is free-named documents (no predefined list) unless the owner defines types.
+- Types of the documents an athlete uploads: closed by log L88, the admin decides them (ADR-0033).

@@ -767,3 +767,32 @@ The owner answered:
 
 - Recorded in ADR-0006, ADR-0007, ADR-0015 and ADR-0036. It closes the open topic of L66 and L83, except for the document of an admin.
 - **Not in the owner's words, decided by the team:** the username never changes; with a new number her open sessions end and a locked account opens; with only a new type (RC to TI) nothing changes for her; the document of a retired athlete or coach can be corrected too; the audit keeps no number.
+
+## L87 — 2026-12-31 — Documents of the athletes, and the weight of every upload
+
+The team proposed the next module, "Documentos", with free names and without a list of types, and asked "¿Empiezo ahora con Documentos, revisando
+primero si "Nueva deportista" se abre con la credencial anterior?". The owner answered:
+
+> Sí, empieza
+
+And added:
+
+> Recuerda que hay que optimizar el peso de todos los documentos que se suben
+
+- Recorded in ADR-0033, ADR-0014, ADR-0028 and ADR-0036. It closes the open topic of the types.
+- **The credentials card did stay:** opening "Nueva deportista" or "Nuevo entrenador" for the second time showed the card of the person registered before. Now both open empty. The page only kept it on the device of the same admin.
+- **Not in the owner's words, decided by the team:** a name in use asks before replacing; photos are accepted besides PDF; the coach sees them in "Resumen"; the athlete enters from "Mi cuenta" and can delete also what the academy uploaded for her; deleting many is all or nothing; the PDF receipts get lighter with the same step; and the limits of L57 stay, counted before the optimization.
+
+## L88 — 2026-12-31 — The admin decides which documents are asked, of athletes and coaches
+
+The owner saw the samples of L87, before anything was published, and answered:
+
+> Me gusta, pero e vez de que la gente pueda subir cualquier documento y ponerle nombre escribiendolo como quiera, es mejor que el Admin sea el que configure cuales son los documentos que necesita o que solicite y par los que le abra el espacio en el sistema para estandarizar la data y de esta maera las deportistas puedan ver cuales son los documentos solicitados y pendientes por subir para que hagan la respectiva entrega, claramente no debe haber cargado dos documentos del mismo a la vez por eso es mejor controlarlo asi
+
+And then:
+
+> exacto, y de la misma manera para con los entrenadores
+
+- Recorded in ADR-0033, ADR-0014 and ADR-0036. It replaces the free names of L87, which never reached production.
+- **Told to the owner as assumptions:** the list is for all the athletes; the admin adds, corrects and stops asking for a document; uploading again replaces; a document is pending or delivered and nobody approves it; the coaches have a list of their own, and what a coach delivers is only for her and the admins.
+- **Not in the owner's words, decided by the team:** what was delivered stays when a document is no longer asked; "Dar de baja" keeps the documents of a coach and deleting the account deletes them; the name of a requested document can be corrected and never deleted; the athlete and the coach enter from "Mis documentos" in the user menu.

@@ -6,7 +6,7 @@ description: Supabase pg_cron runs hourly jobs that call protected Next.js route
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/stack
-- **Log**: L51, L56, L77
+- **Log**: L51, L56, L77, L87
 
 ## Context
 
@@ -29,5 +29,6 @@ description: Supabase pg_cron runs hourly jobs that call protected Next.js route
 - pg_cron is enabled by migration (`20261228220000_level_history_followups.sql`). First job: `apply-scheduled-level-changes`, schedule `1 5 * * *` UTC (00:01 America/Bogota), executable only by `service_role`. Verified on latin-dev.
 - `create-monthly-charges`, schedule `5 5 1 * *` UTC (00:05 of day 1 in Bogotá), creates the charges of the month (ADR-0037, L51).
 - The notices use a job of every minute, `run-notices`, instead of an hourly one, because a class reminder has an exact time (ADR-0039). The log of its runs is kept for 7 days, and `trim-run-notices-log` deletes the older ones each day.
-- Only the notices call the app (`/api/avisos`, with the shared secret). The other jobs run inside the database.
+- `document-cleanup`, at minute 23 of every hour, deletes the files that no document uses (ADR-0014, L87). It does nothing in an environment where the shared secret was never saved, which happens when someone turns on the notices of the phone.
+- Only the notices (`/api/avisos`) and the cleanup (`/api/documentos/limpieza`) call the app, with the same shared secret. The other jobs run inside the database.
 - The job that deletes expired receipts (ADR-0014) is not built yet.

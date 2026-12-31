@@ -151,12 +151,12 @@ Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 
 ### 4.6 Documentos (ADR-0033)
 
-- Sección **"Documentos"** del perfil: lista de documentos (nombre, tipo, fecha de subida, tamaño) con "Ver".
-- **Subir documento:** elegir PDF o foto → vista previa → compresión → progreso → éxito "Documento subido".
+- **"Mis documentos"**: lo que pide la academia, "Pendiente" o "Entregado", con cuántos faltan. Uno pendiente tiene "Subir"; uno entregado, su archivo (PDF o foto, tamaño, fecha) con "Ver", "Reemplazar" y "Eliminar". Uno que ya no se pide conserva su archivo, con "Ya no se pide" (L88).
+- **Subir documento:** elegir PDF o foto para ese documento → compresión → progreso → éxito "Documento subido".
   - Errores: formato no soportado, archivo muy pesado, falló la subida ("Reintentar"), sin conexión.
-  - Modal "¿Reemplazar documento?" si ya existe uno del mismo tipo.
+  - Modal "¿Reemplazar documento?" si ese documento ya tiene un archivo.
 - **Eliminar un documento propio** (ADR-0036): modal de confirmación ("¿Eliminar documento?") → toast de éxito "Documento eliminado"; error con "Reintentar".
-- Vacío: "Aún no subiste documentos" con "Subir documento".
+- Vacío: "Nada por entregar".
 
 ## 5. Entrenador
 
@@ -181,7 +181,7 @@ Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 
 ### 5.5 Mi cuenta
 
-Mismo módulo que 4.5 (sin acudiente ni salud).
+Mismo módulo que 4.5 (sin acudiente ni salud). "Mis documentos" es el de 4.6, con la lista de los entrenadores (L88).
 
 ### 5.4 Agenda
 
@@ -243,8 +243,9 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 6.8 Documentos de todas las deportistas
 
-- Vista global de documentos con filtros (deportista, tipo, fecha).
-- **Eliminar todos los documentos de todas las deportistas:** modal destructivo que muestra la cantidad ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") y pide escribir "ELIMINAR"; progreso y resultado (éxito, error parcial con detalle).
+- Dos listas, "Deportistas" y "Entrenadores", con **lo que pide la academia**: agregar, corregir el nombre, "Dejar de pedir" y "Volver a pedir", y cuántos entregaron cada uno (L88).
+- Debajo, todos los archivos entregados con búsqueda (persona o documento) y fecha.
+- **Eliminar todos los documentos de todas las deportistas:** modal destructivo que muestra la cantidad ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") y pide escribir "ELIMINAR"; resultado (todo o nada, ADR-0033).
 
 ### 6.9 Asistencia
 
@@ -302,4 +303,4 @@ Parámetros configurables por el admin (ADR-0036; los valores de negocio son con
 
 ## Pendiente de definir antes de diseñar
 
-- **Tipos de los documentos que se suben**: propuesta, documentos con nombre libre sin lista predefinida (ADR-0036). Quién los sube ya está definido (ADR-0033); la deportista puede eliminar los suyos (ADR-0036).
+- **Tipos de los documentos que se suben**: cerrado, los decide el admin (ADR-0033, L88). Quién los sube ya está definido (ADR-0033); la deportista puede eliminar los suyos (ADR-0036).

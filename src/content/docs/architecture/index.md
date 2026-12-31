@@ -11,10 +11,10 @@ One Next.js application and one Supabase project per environment. This page is t
 
 | Piece | What it does | ADR |
 | --- | --- | --- |
-| **Next.js (App Router) on Vercel** | Landing, login, the private areas of the three roles, server actions and two route handlers | 0017, 0018 |
+| **Next.js (App Router) on Vercel** | Landing, login, the private areas of the three roles, server actions and a few route handlers | 0017, 0018 |
 | **Supabase Postgres** | All the data, the access rules (RLS), the business functions and the scheduled jobs | 0016, 0028 |
 | **Supabase Auth** | Accounts. The username maps to an internal email that nobody sees; public sign-up is off | 0006, 0007, 0015 |
-| **Supabase Storage** | Private buckets `receipts` and `profile-photos`, opened with short-lived signed links | 0014 |
+| **Supabase Storage** | Private buckets `receipts`, `profile-photos`, `documents` and `document-inbox`, opened with short-lived signed links | 0014 |
 | **Service worker** | Opens "Asistencia" without signal and shows the notices of the phone | 0027, 0039 |
 | **Push services** | Google, Apple, Mozilla and Microsoft take each encrypted notice to its phone | 0039 |
 
@@ -23,7 +23,7 @@ One Next.js application and one Supabase project per environment. This page is t
 1. The proxy of Next.js refreshes the session and sends each person to where she belongs: login, first login (terms, personal data, plan) or the area of her role (ADR-0022, ADR-0036).
 2. The pages are rendered on the server and read with the session of the signed-in person, so **RLS decides what she sees**, not the screen.
 3. A change that touches several tables, money or the agenda goes through a function of the database, which checks the role and the rule again and saves everything or nothing.
-4. The service role key lives only on the server. It creates accounts, checks the lockout of the login, uploads profile photos and sends notices.
+4. The service role key lives only on the server. It creates accounts, checks the lockout of the login, keeps profile photos, documents and lighter receipts, and sends notices.
 
 ## Where each rule lives
 
@@ -43,6 +43,7 @@ They run in the database with pg_cron (ADR-0028). The hours are Bogotá time.
 | `apply-scheduled-level-changes` | Every day at 00:01 | Applies the level changes of that day |
 | `create-monthly-charges` | Day 1 at 00:05 | Creates the charges of the month |
 | `run-notices` | Every minute | Writes the reminders that are due and, if something waits, calls `/api/avisos` |
+| `document-cleanup` | Every hour at minute 23 | Calls `/api/documentos/limpieza`, which deletes the files that no document uses |
 | `trim-run-notices-log` | Every day at 00:20 | Deletes the log of the previous job older than 7 days |
 
 ## Environments

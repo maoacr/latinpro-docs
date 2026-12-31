@@ -6,7 +6,7 @@ description: Los archivos viven en un bucket privado de Supabase Storage, se com
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66
+- **Log**: L15, L16, L45, L46, L57, L66, L87, L88
 
 ## Contexto
 
@@ -23,8 +23,20 @@ con URLs firmadas de corta duración.
 
 - Las imágenes se comprimen en el navegador antes de subirlas: se convierten a WebP, se redimensionan a un tamaño máximo
   y se les quitan los metadatos EXIF (incluida la ubicación GPS).
-- Los PDF tienen un tamaño máximo y una optimización liviana del lado del servidor.
+- Los PDF tienen un tamaño máximo y una optimización liviana del lado del servidor (abajo).
 - El servidor valida el tipo real y el tamaño del archivo en cada subida.
+
+**PDF más livianos (log L87).** Lo que pesa en un PDF son casi siempre las fotos de un escaneo. El servidor reescribe solo esas imágenes: máximo
+2200 píxeles en el lado largo (unos 190 puntos por pulgada en una hoja carta) y JPEG de calidad 70. El texto, las fuentes y los dibujos quedan igual.
+
+- Medido con archivos inventados: un escaneo de 3 páginas desde el celular pasa de 11,4 MB a 0,8 MB, uno de escáner de oficina de 1,8 MB a 0,2 MB, y uno de texto digital sigue en unos pocos KB. El texto de 7 puntos se lee igual.
+- Se conserva el original cuando no baja al menos 5 %, y cuando tocarlo podría dañarlo: con contraseña, con firma digital, dañado, o con colores para imprenta.
+- El mismo paso recibe los **comprobantes en PDF**. Si falla, el comprobante se envía como llegó: el peso nunca impide un pago.
+- Las imágenes no se vuelven a convertir en el servidor: llegan en WebP, o en JPEG desde un iPhone.
+
+**Camino de un documento (log L87).** Una función de Vercel recibe menos de lo que puede pesar un documento, así que el navegador deja el archivo en el bucket
+privado `document-inbox`, donde nadie lee. El servidor lo toma de ahí, revisa su contenido real, lo aligera y lo guarda en el bucket privado
+`documents`, donde ningún navegador escribe. Un archivo se abre solo mientras exista su fila y solo para quien puede leer esa fila, con enlaces de 60 segundos.
 
 **Retención.**
 
@@ -32,6 +44,7 @@ con URLs firmadas de corta duración.
 | --- | --- |
 | Imagen de comprobante de pago | Se borra automáticamente tras un periodo configurable por el admin (por defecto 12 meses). |
 | Documentos PDF de la deportista | No vencen (log L45). Se conservan mientras esté activa o "Inactiva"; se borran de inmediato cuando pasa a "Retirada" (ADR-0036, log L46). |
+| Documentos de un entrenador | No vencen. Se conservan después de "Dar de baja", solo para los admins; se borran con la cuenta (ADR-0033, log L88). |
 | Foto de perfil (log L66) | Se borra de inmediato al reemplazarla o quitarla. |
 
 **Fotos de perfil (log L66).** Tienen su propio bucket y nadie escribe en él desde el navegador: el servidor revisa el contenido real,
@@ -42,5 +55,6 @@ Borrar el archivo de un comprobante nunca borra el registro del pago (monto, per
 ## Consecuencias
 
 - Una tarea programada borra los archivos vencidos y registra cada borrado. **Todavía no está construida**: la app ya guarda cuándo vence cada comprobante, y los primeros vencen 12 meses después de subirlos.
-- Una deportista retirada que vuelve tiene que subir sus documentos de nuevo. El módulo de documentos todavía no está construido (ADR-0033).
-- Límites de tamaño: comprobantes 5 MB y documentos 10 MB (configuraciones, log L57).
+- Una deportista retirada que vuelve tiene que subir sus documentos de nuevo (ADR-0033).
+- La tarea de cada hora `document-cleanup` borra los archivos que ningún documento usa: una subida que quedó a medias, o un borrado que no alcanzó el archivo (ADR-0028).
+- Límites de tamaño: comprobantes 5 MB y documentos 10 MB (configuraciones, log L57). Cuentan antes de la optimización, porque el archivo tiene que viajar.
