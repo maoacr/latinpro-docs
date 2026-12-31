@@ -6,7 +6,7 @@ description: El admin decide qué documentos pide la academia a las deportistas 
 - **Estado**: Aceptado, construido
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/file-storage
-- **Log**: L39, L45, L46, L69, L87, L88
+- **Log**: L39, L45, L46, L69, L87, L88, L90
 
 ## Decisión
 
@@ -26,7 +26,7 @@ description: El admin decide qué documentos pide la academia a las deportistas 
 
 ## Cómo quedó construido (logs L87 y L88)
 
-- **Dónde:** la deportista y el entrenador entran desde "Mis documentos" en el menú de usuario, y la deportista también desde "Mi cuenta"; el admin, desde la ficha de la persona, o desde "Documentos" en el menú, que tiene las dos listas y todos los archivos entregados, con búsqueda por persona, documento y fecha; la entrenadora lee los de su deportista en "Resumen".
+- **Dónde:** la deportista y el entrenador entran desde "Documentos" en el menú principal en todos los tamaños, y desde "Mis documentos" en el menú de usuario y en "Mi cuenta", que dice cuántos faltan (log L90); el admin, desde la ficha de la persona, o desde "Documentos" en el menú, que tiene las dos listas y todos los archivos entregados, con búsqueda por persona, documento y fecha; la entrenadora lee los de su deportista en "Resumen".
 - **Un archivo por documento es una regla de la base de datos** (`documents_one_per_request`), así que dos subidas a la vez no pueden dejar dos. La segunda pregunta si reemplaza.
 - **Reemplazar nunca pierde el archivo anterior:** se borra solo después de guardar el nuevo.
 - **Un nombre no se repite** en una lista, sin mirar mayúsculas. Corregirlo lo cambia para todos.

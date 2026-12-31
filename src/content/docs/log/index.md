@@ -796,3 +796,35 @@ And then:
 - Recorded in ADR-0033, ADR-0014 and ADR-0036. It replaces the free names of L87, which never reached production.
 - **Told to the owner as assumptions:** the list is for all the athletes; the admin adds, corrects and stops asking for a document; uploading again replaces; a document is pending or delivered and nobody approves it; the coaches have a list of their own, and what a coach delivers is only for her and the admins.
 - **Not in the owner's words, decided by the team:** what was delivered stays when a document is no longer asked; "Dar de baja" keeps the documents of a coach and deleting the account deletes them; the name of a requested document can be corrected and never deleted; the athlete and the coach enter from "Mis documentos" in the user menu.
+
+## L89 — 2026-12-31 — "Mi cuenta" for the three roles
+
+After publishing "Documentos", the team asked "¿Empiezo ahora con Mi cuenta?". The owner answered:
+
+> Sí, empieza
+
+- Recorded in ADR-0035, with ADR-0021 and ADR-0022. It builds what L43 asked and was missing: the athlete edits her data, and coaches and admins have their own "Mi cuenta".
+- **Not in the owner's words, decided by the team:** the names registered by the academy are read-only for athletes and coaches, who only add a missing second name or surname, and the admin corrects her own; the main guardian, who accepted the terms, only changes the mobile phone; health can be changed and emptied without accepting the terms again; coaches and admins have a mobile phone, optional, and no address, date of birth or emergency contact; each person changes her own photo and the admin still sets the one of a coach; the audit keeps which fields changed and never their values.
+- **Open:** how another person becomes the main guardian, and where the admin reads the mobile phone of a coach.
+
+## L90 — 2026-12-31 — The coach has the same as the athlete
+
+The owner saw the samples of L89, before anything was published, and answered:
+
+> En la vista del entrenador no veo el mismo módulo de mis documentos en caso de que el administrador haya solicitado algunos documentos a los entrenadores, y en la vista del entrenador no veo que pueda cambiar su foto de perfil. No entiendo por qué las inconsistencias.
+
+- Recorded in ADR-0035, ADR-0033 and ADR-0038. The samples and production were two different things: the photo of the coach was already in the new version, and production has no "Mi cuenta" for coaches yet.
+- **Made equal:** "Mis documentos" in "Mi cuenta" of the coach, with how many are missing; her disciplines under her name, like the artboard; and in "Inicio" and "Agenda", the personalized classes that were cancelled, as ADR-0038 already said and only the athlete had.
+- **Differences that stay, each with its reason:** address, date of birth, emergency, guardian and health, which nobody uses of a coach (ADR-0035); payments and plan, which a coach does not have; the documents of an athlete are read also by her coaches, and the ones of a coach only by the admins (L88); the reminder before a class, only for athletes (ADR-0010, open topic); the admin sets the photo of a coach and not the one of an athlete (open topic).
+
+Then, about the menu:
+
+> El entrenado le faltaria el modulo de documentos en el Menu tanto mobile como Tablet y desktop
+
+The team asked whether the athlete gets it too, in the place of "Torneos" on the phone until it exists: "¿Le pongo Documentos en los tres, en lugar de Torneos en el celular hasta que exista?". The owner answered:
+
+> Si
+
+> y pasa lo mismo con Torneos tanto en tablet como desktop supongo
+
+- **Menu:** "Documentos" for coaches and athletes on phone, tablet and desktop. "Torneos" leaves the three sizes and comes back when it exists. It departs from the artboards on the owner's word (ADR-0031, ADR-0033).

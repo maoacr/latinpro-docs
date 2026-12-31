@@ -6,7 +6,7 @@ description: The admin sets the hours of the academy, and its closures, which ev
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76, L79, L81
+- **Log**: L74, L75, L76, L79, L81, L90
 
 ## Context
 
@@ -69,6 +69,6 @@ For a coach the app shows them first, with the ones the new coaches of the group
 ## Consequences
 
 - Marking a personalized class (Asistió / No asistió) needs signal: it is not part of the offline attendance (ADR-0027). The coach has the same 7 days as in ADR-0013.
-- Athletes and coaches get a notice of each change (ADR-0039) and read it, with its reason, first in "Inicio", "Mis clases" and "Agenda".
+- Athletes and coaches get a notice of each change (ADR-0039) and read it, with its reason, first in "Inicio", "Mis clases" and "Agenda". The coach also reads the personalized class that the athlete cancelled (log L90).
 - The artboard "Planes personalizados" listed plans with a fixed price; plans live in "Mi plan" (ADR-0013), so the admin screen shows classes.
 - The two settings above have no field in "Configuración" yet.

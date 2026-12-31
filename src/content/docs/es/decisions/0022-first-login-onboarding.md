@@ -6,7 +6,7 @@ description: En el primer login la deportista acepta los términos y luego debe 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89
 
 ## Decisión
 
@@ -39,6 +39,7 @@ El primer login de una deportista sigue este orden obligatorio:
 
 ## Consecuencias
 
+- Ella cambia estos campos después en "Mi cuenta" (ADR-0035, log L89), con las mismas reglas sobre lo obligatorio.
 - La edad siempre se calcula a partir de la fecha de nacimiento, nunca se guarda como número.
 - Si la fecha de nacimiento indica que es adulta y la cuenta se registró como menor (o al revés), se avisa al admin para que lo revise.
 - Los campos de salud son datos sensibles según la Ley 1581 (art. 5-6): responderlos es opcional, la autorización (ADR-0021) debe decirlo

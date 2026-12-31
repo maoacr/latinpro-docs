@@ -796,3 +796,35 @@ Y después:
 - Queda en los ADR-0033, ADR-0014 y ADR-0036. Reemplaza los nombres libres de L87, que nunca llegaron a producción.
 - **Se le dijo al dueño como supuestos:** la lista es para todas las deportistas; el admin agrega, corrige y deja de pedir un documento; volver a subir reemplaza; un documento está pendiente o entregado y nadie lo aprueba; los entrenadores tienen su propia lista, y lo que entrega un entrenador es solo para él y los admins.
 - **No está en palabras del dueño, lo decidió el equipo:** lo entregado se conserva cuando un documento se deja de pedir; "Dar de baja" conserva los documentos de un entrenador y eliminar la cuenta los borra; el nombre de un documento solicitado se puede corregir y nunca se borra; la deportista y el entrenador entran desde "Mis documentos" en el menú de usuario.
+
+## L89 — 2026-12-31 — "Mi cuenta" para los tres roles
+
+Después de publicar "Documentos", el equipo preguntó "¿Empiezo ahora con Mi cuenta?". El dueño respondió:
+
+> Sí, empieza
+
+- Queda en el ADR-0035, con ADR-0021 y ADR-0022. Construye lo que pidió L43 y faltaba: la deportista edita sus datos, y los entrenadores y admins tienen su propia "Mi cuenta".
+- **No está en palabras del dueño, lo decidió el equipo:** los nombres que registró la academia son de solo lectura para deportistas y entrenadores, que solo agregan un segundo nombre o apellido que falte, y el admin corrige los suyos; del acudiente principal, quien aceptó los términos, solo cambia el celular; la salud se cambia y se vacía sin volver a aceptar los términos; entrenadores y admins tienen celular, opcional, y no dirección, fecha de nacimiento ni contacto de emergencia; cada persona cambia su propia foto y el admin sigue poniendo la de un entrenador; la auditoría guarda qué campos cambiaron y nunca sus valores.
+- **Abierto:** cómo pasa otra persona a ser el acudiente principal, y dónde lee el admin el celular de un entrenador.
+
+## L90 — 2026-12-31 — El entrenador tiene lo mismo que la deportista
+
+El dueño vio las muestras de L89, antes de publicar nada, y respondió:
+
+> En la vista del entrenador no veo el mismo módulo de mis documentos en caso de que el administrador haya solicitado algunos documentos a los entrenadores, y en la vista del entrenador no veo que pueda cambiar su foto de perfil. No entiendo por qué las inconsistencias.
+
+- Queda en los ADR-0035, ADR-0033 y ADR-0038. Las muestras y producción eran dos cosas distintas: la foto del entrenador ya estaba en la versión nueva, y producción todavía no tiene "Mi cuenta" para entrenadores.
+- **Se igualó:** "Mis documentos" en "Mi cuenta" del entrenador, con cuántos le faltan; sus disciplinas debajo de su nombre, como el artboard; y en "Inicio" y "Agenda", las clases personalizadas canceladas, como ya decía el ADR-0038 y solo tenía la deportista.
+- **Diferencias que quedan, cada una con su razón:** dirección, fecha de nacimiento, emergencia, acudiente y salud, que nadie usa de un entrenador (ADR-0035); pagos y plan, que un entrenador no tiene; los documentos de una deportista los leen también sus entrenadores, y los de un entrenador solo los admins (L88); el recordatorio antes de clase, solo para deportistas (ADR-0010, tema abierto); el admin pone la foto de un entrenador y no la de una deportista (tema abierto).
+
+Después, sobre el menú:
+
+> El entrenado le faltaria el modulo de documentos en el Menu tanto mobile como Tablet y desktop
+
+El equipo preguntó si la deportista también lo tiene, en lugar de "Torneos" en el celular hasta que exista: "¿Le pongo Documentos en los tres, en lugar de Torneos en el celular hasta que exista?". El dueño respondió:
+
+> Si
+
+> y pasa lo mismo con Torneos tanto en tablet como desktop supongo
+
+- **Menú:** "Documentos" para entrenadores y deportistas en celular, tablet y escritorio. "Torneos" sale de los tres tamaños y vuelve cuando exista. Se aparta de los artboards por palabra del dueño (ADR-0031, ADR-0033).
