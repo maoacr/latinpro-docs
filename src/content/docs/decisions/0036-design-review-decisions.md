@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L93
 
 ## Context
 
@@ -27,7 +27,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **The coach sees, for her athletes:** contact and emergency data, health, documents and attendance. Not payments. Her athletes are the ones who are in one of her groups that day, with an active account; sharing the level is not enough (log L69).
 - **Class reminder 1 hour before** (ADR-0010).
 - **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view. Not built yet: the audit log viewer, the management of admin accounts and unlocking an account.
-- **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database; "Configuración" has a field today only for the reminders and the Bre-B keys. At least:
+- **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database; "Configuración" has a field today only for the reminders and the Bre-B keys, and "Paquetes" for the price of a personalized class (log L93). At least:
   - payment due window (days 1–5);
   - reminder frequency and hour after the due window;
   - class reminder lead time (default 1 hour);

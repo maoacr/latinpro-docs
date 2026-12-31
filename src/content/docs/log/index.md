@@ -828,3 +828,14 @@ The team asked whether the athlete gets it too, in the place of "Torneos" on the
 > y pasa lo mismo con Torneos tanto en tablet como desktop supongo
 
 - **Menu:** "Documentos" for coaches and athletes on phone, tablet and desktop. "Torneos" leaves the three sizes and comes back when it exists. It departs from the artboards on the owner's word (ADR-0031, ADR-0033).
+
+## L93 — 2026-12-31 — The admin changes the price of a personalized class and its bundles
+
+The team listed what was left for the launch, with "Precios de personalizadas: los cambias desde la app, con sus paquetes" in second place, and asked whether to go on in that order. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0009, ADR-0013, ADR-0036 and ADR-0037.
+- **Not in the owner's words, decided by the team:** the prices are in "Paquetes", as the design brief says, with the look of the monthly packages because no artboard draws them; an active bundle always costs less than its classes one by one, from the owner's words in L14 ("para que a la deportista le haga ir más económico"); bundles are deactivated, never deleted; the admin confirms after seeing who pays another price; the athlete sees the bundles and their saving when she chooses, and her next total in "Mi plan".
+- **The database refuses a plan of more than 99 personalized classes.** The app never offered more, but a request made by hand could ask for any number, and the total of one athlete could stop the monthly charge of all.
+- **Left open:** whether the athletes get a notice when a price changes what they pay.

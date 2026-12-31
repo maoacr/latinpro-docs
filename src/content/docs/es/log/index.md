@@ -828,3 +828,14 @@ El equipo preguntó si la deportista también lo tiene, en lugar de "Torneos" en
 > y pasa lo mismo con Torneos tanto en tablet como desktop supongo
 
 - **Menú:** "Documentos" para entrenadores y deportistas en celular, tablet y escritorio. "Torneos" sale de los tres tamaños y vuelve cuando exista. Se aparta de los artboards por palabra del dueño (ADR-0031, ADR-0033).
+
+## L93 — 2026-12-31 — El admin cambia el precio de la clase personalizada y sus paquetes
+
+El equipo listó lo que faltaba para el lanzamiento, con "Precios de personalizadas: los cambias desde la app, con sus paquetes" en segundo lugar, y preguntó si seguía en ese orden. El dueño respondió:
+
+> Sí, sigue en ese orden
+
+- Queda en los ADR-0009, ADR-0013, ADR-0036 y ADR-0037.
+- **No está en palabras del dueño, lo decidió el equipo:** los precios están en "Paquetes", como dice el brief de diseño, con el aspecto de los paquetes mensuales porque ningún artboard los dibuja; un paquete activo siempre cuesta menos que sus clases sueltas, por las palabras del dueño en L14 ("para que a la deportista le haga ir más económico"); los paquetes se desactivan, nunca se borran; el admin confirma después de ver quién paga otro precio; la deportista ve los paquetes y su ahorro al elegir, y su próximo total en "Mi plan".
+- **La base de datos rechaza un plan de más de 99 personalizadas.** La app nunca ofreció más, pero una petición hecha a mano podía pedir cualquier número, y el total de una sola deportista podía detener el cobro mensual de todas.
+- **Queda abierto:** si las deportistas reciben un aviso cuando un precio cambia lo que pagan.

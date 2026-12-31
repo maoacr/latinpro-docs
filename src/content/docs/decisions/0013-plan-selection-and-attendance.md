@@ -6,7 +6,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L14, L57, L67, L68, L70, L73, L74
+- **Log**: L13, L14, L57, L67, L68, L70, L73, L74, L93
 
 ## Decision
 
@@ -28,6 +28,8 @@ description: The athlete picks her monthly package and personalized classes; coa
   The admin sets a unit price per additional personalized class and price tiers for X quantities (bundles) that are cheaper per class.
 - (c) Personalized classes bought become credit for the month once the payment is confirmed; the athlete then books them (date, hour, coach), per ADR-0038. Until log L74 the admin scheduled them.
 - (d) A quantity that matches no active bundle costs the unit price × quantity; the bundle price applies only to exactly its quantity (log L57, ADR-0037).
+- (e) When she chooses, she sees the price of a class and the active bundles, each with what it saves, and picks one with a tap (log L93).
+- (f) Her plan keeps the quantity, not the bundle. If the bundle is deactivated or its price changes, her quantity stays and the next charge uses the prices of that day. "Mi plan" and her profile show the new total as soon as it differs from the month already charged (log L93).
 
 ## Attendance (log L67)
 
