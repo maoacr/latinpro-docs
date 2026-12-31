@@ -21,7 +21,7 @@ weekly slots with weekday (Monday to Sunday), start time and end time. A group a
 The slots of a group cannot overlap. There are no rooms (ADR-0036).
 When a coach leaves, the admin chooses who takes each of her groups in the same step (ADR-0036, log L80).
 
-**Several levels in one group (log L84, owner).** The admin marks every level that trains at those hours: Prelevel, 1 to 5 and Recreational,
+**Several levels in one group (log L84, owner).** The admin adds every level that trains at those hours, as tags with an X in one field: Prelevel, 1 to 5 and Recreational,
 in any mix of one discipline. The timetable is created once. Porras (Cheer) has no levels, so none are asked.
 
 - An athlete can be in a group that has her level. If her level changes to another one of the group, she stays: no gap in her attendance and no charge.

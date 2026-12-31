@@ -21,7 +21,7 @@ horarios semanales con día (de lunes a domingo), hora de inicio y hora de fin. 
 Los horarios de un mismo grupo no se pueden cruzar. No hay salas (ADR-0036).
 Cuando un entrenador se va, el admin elige en el mismo paso quién sigue con cada uno de sus grupos (ADR-0036, log L80).
 
-**Varios niveles en un grupo (log L84, dueño).** El admin marca todos los niveles que entrenan en ese horario: Prenivel, 1 a 5 y Recreativo,
+**Varios niveles en un grupo (log L84, dueño).** El admin agrega todos los niveles que entrenan en ese horario, como etiquetas con una X en un solo campo: Prenivel, 1 a 5 y Recreativo,
 en cualquier combinación de una misma disciplina. El horario se crea una sola vez. Porras no tiene niveles, así que no se preguntan.
 
 - Una deportista puede estar en un grupo que tenga su nivel. Si pasa a otro nivel del mismo grupo, sigue en él: sin saltos en su asistencia y sin cobros.

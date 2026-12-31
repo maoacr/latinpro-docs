@@ -706,4 +706,8 @@ Asked "¿Publico el registro civil en producción, con su migración, después d
 
 - Recorded in ADR-0009 and ADR-0010. Replaces the part of L63 where a group had one modality and one level.
 - **Not in the owner's words, decided by the team:** Recreational can be mixed with levels; the athlete keeps one level per modality; a level cannot be taken away while active athletes who need it are in the group; repeated groups are not merged automatically.
-- The "grupo nuevo" artboard asks for no levels: they are marked with the same parts as "Días".
+- The "grupo nuevo" artboard asks for no levels. The first version marked them with buttons like the ones of "Días". Asked whether to publish it, the owner answered:
+
+> La lógica la veo correcta, lo único es que la UI no me gusta mucho. Yo preferiría que fuera algún tipo de labels o etiquetas que se pudieran agregar desde un campo sencillo y que también tuvieran la X para quitarlas en caso de que sean agregadas por error. Algo mucho más sencillo, más pequeño también, porque en tablet y desktop siento que ocupan muchísimo espacio esos botones.
+
+- The levels are now small tags inside one field, as wide as the others: a menu adds them and each one has an X.

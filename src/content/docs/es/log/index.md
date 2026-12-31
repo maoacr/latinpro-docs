@@ -706,4 +706,8 @@ El dueño respondió a "¿Publico el registro civil en producción, con su migra
 
 - Queda en el ADR-0009 y el ADR-0010. Reemplaza la parte de L63 en la que un grupo tenía una modalidad y un nivel.
 - **Fuera de las palabras del dueño, decidido por el equipo:** Recreativo se puede mezclar con niveles; la deportista conserva un solo nivel por modalidad; un nivel no se puede quitar mientras haya deportistas activas que lo necesiten en el grupo; los grupos repetidos no se unen solos.
-- El artboard "grupo nuevo" no pide niveles: se marcan con las mismas piezas de "Días".
+- El artboard "grupo nuevo" no pide niveles. La primera versión los marcaba con botones como los de "Días". Ante la pregunta de publicarla, el dueño respondió:
+
+> La lógica la veo correcta, lo único es que la UI no me gusta mucho. Yo preferiría que fuera algún tipo de labels o etiquetas que se pudieran agregar desde un campo sencillo y que también tuvieran la X para quitarlas en caso de que sean agregadas por error. Algo mucho más sencillo, más pequeño también, porque en tablet y desktop siento que ocupan muchísimo espacio esos botones.
+
+- Los niveles ahora son etiquetas pequeñas dentro de un solo campo, del ancho de los demás: un menú las agrega y cada una tiene una X.
