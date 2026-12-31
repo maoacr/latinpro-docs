@@ -1,12 +1,12 @@
 ---
 title: 'ADR-0039: Notices and Web Push'
-description: The database writes a notice for each change and reminder; everyone reads hers in the notification center, and the phone gets a discreet version of it.
+description: The database writes a notice for each change and reminder; everyone reads hers in the notification center, and the phone shows almost all of it, without opening the app.
 ---
 
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/notices-web-push
-- **Log**: L77
+- **Log**: L77, L78
 
 ## Context
 
@@ -33,7 +33,9 @@ and anyone near a phone can read its locked screen.
 
 ### What each place says
 
-- **Phone:** that something changed and when. Never the name of a person or a group, a reason or an amount. Those are read inside the app.
+- **Phone:** enough to know what it is about without opening the app (L78). A group class has its group, day, hour, reason and whether it is made up; a closure of several days, its dates and groups; a personalized class, its day and hour and, for the athlete, the coach; a payment, its month.
+- **Never on the phone:** the name of an athlete, an amount, or the reason of a personalized class or of a rejected receipt. In their place it says that the reason is in the app. The fields where the admin writes the reason of a group class ask for no names or health data.
+- Days go with their date, because the notice can be read the day after. Only the reminder of a class of the same day says "hoy".
 - **Notification center:** everything, for her alone. The database gives each person only her own notices.
 - **History of the admin** ("Configuración › Recordatorios"): only the class and payment reminders, with how far each one got: "Enviado", "Solo en la app" (no phone turned on) or "No salió".
 
