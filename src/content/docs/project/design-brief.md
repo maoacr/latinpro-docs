@@ -223,7 +223,7 @@ Same module as 4.5 (no guardian or health sections).
 - Groups by discipline, modality, and level; days and times; coach.
 - **Weekly view** of all groups and private classes, with closures, cancelled classes and make-ups, week by week (L76).
 - Cases: several groups at the same time in a single card, with no clash warning (L65), group without a coach, deleting a group with athletes (modal), success.
-- **Academy hours (ADR-0038):** usual week with several ranges per day, closures and extra hours by date, upcoming holidays to close or not, and classes to be made up. Each coach has the same screen for her hours.
+- **Academy hours (ADR-0038):** usual week with several ranges per day, closures and extra hours by date, upcoming holidays to close or not, and classes to be made up. Each coach follows these hours by default (L81): her screen shows them, and lets the admin give her hours of her own or take her out of the personalized classes.
 - **Changes that affect classes:** dialog with the classes affected and "¿Se reponen?" (Are they made up?) before confirming.
 
 ### 6.6 Private classes
