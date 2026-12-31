@@ -712,6 +712,10 @@ Asked "¿Publico el registro civil en producción, con su migración, después d
 
 - The levels are now small tags inside one field, as wide as the others: a menu adds them and each one has an X.
 
+Asked again "¿Publico los grupos con varios niveles en producción, con su migración, si todas las pruebas pasan?", the owner answered:
+
+> Publicar
+
 ## L85 — 2026-12-30 — Everything up to date, and answers that were not written down
 
 The owner asked:

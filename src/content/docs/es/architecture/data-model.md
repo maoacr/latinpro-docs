@@ -24,7 +24,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 | Tabla | Qué guarda | Quién la lee | ADR |
 | --- | --- | --- | --- |
 | `disciplines` | Gimnasia artística y Porras; la segunda no tiene niveles | Quien haya ingresado | 0008 |
-| `enrollments`, `enrollment_level_history` | Disciplina, modalidad y nivel de una deportista, y cada cambio con la fecha desde la que aplica | Ella, los admins y los entrenadores | 0009, 0036 |
+| `enrollments`, `enrollment_level_history` | Disciplina, modalidad y nivel de una deportista, y cada cambio con la fecha desde la que aplica | Ella, los admins y los entrenadores de sus grupos | 0009, 0036 |
 | `groups`, `schedules` | Un grupo con sus niveles y su entrenador, y sus clases de la semana | Los admins, su entrenador y las deportistas de alguno de sus niveles | 0010 |
 | `athlete_group_memberships` | En qué grupo está cada deportista, desde cuándo y hasta cuándo | Ella, los admins y el entrenador del grupo | 0037 |
 

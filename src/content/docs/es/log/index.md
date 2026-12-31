@@ -712,6 +712,10 @@ El dueño respondió a "¿Publico el registro civil en producción, con su migra
 
 - Los niveles ahora son etiquetas pequeñas dentro de un solo campo, del ancho de los demás: un menú las agrega y cada una tiene una X.
 
+El dueño respondió de nuevo a "¿Publico los grupos con varios niveles en producción, con su migración, si todas las pruebas pasan?":
+
+> Publicar
+
 ## L85 — 2026-12-30 — Todo al día, y respuestas que no estaban escritas
 
 El dueño pidió:
