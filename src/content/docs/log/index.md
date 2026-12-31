@@ -828,3 +828,13 @@ The team asked whether the athlete gets it too, in the place of "Torneos" on the
 > y pasa lo mismo con Torneos tanto en tablet como desktop supongo
 
 - **Menu:** "Documentos" for coaches and athletes on phone, tablet and desktop. "Torneos" leaves the three sizes and comes back when it exists. It departs from the artboards on the owner's word (ADR-0031, ADR-0033).
+
+## L92 — 2026-12-31 — The whole record of an athlete for the admin
+
+The team told the owner the order of what is left to build, starting with the whole record of the athlete for the admin. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0036, ADR-0021, ADR-0022 and ADR-0035. It builds what was decided in ADR-0036 and missing: the admin sees the contact, guardians, address, emergency contact, health and accepted terms of each athlete, and registers with the account what the academy already has.
+- **Not in the owner's words, decided by the team:** health has its own tab and is never registered by the admin, because nobody has authorized it yet, although the design listed it; what the academy registers is reviewed by the athlete from the first step of her first login; whoever accepts the terms is the main guardian, even if the academy had registered another; after that the admin only reads; the mobile phone of a coach shows in "Editar entrenador", read-only.
+- **Open:** whether the admin may correct the contact and emergency data of an athlete, and whether health may be written at registration.

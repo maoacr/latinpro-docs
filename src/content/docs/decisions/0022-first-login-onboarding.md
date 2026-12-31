@@ -6,7 +6,7 @@ description: On first login the athlete accepts the terms and then must complete
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77, L89
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92
 
 ## Decision
 
@@ -36,6 +36,13 @@ First login of an athlete follows this mandatory order:
 - A person's name always goes in four fields: first name, second name, first surname and second surname. The first of each is required.
 - The address goes by parts: kind of road, number and letter; number and letter of the crossing, and plate; and the home (house, residential complex or building). An address without nomenclature is written whole. The app also keeps it on one line.
 - What was saved before in a single field stays as it was.
+
+## What the academy registered before (log L92)
+
+- When the admin registers an athlete, "Datos adicionales" takes her date of birth, her mobile phone, her address, one or two guardians and her emergency contact. All of it is optional; a group that is started must be complete.
+- **Health is never registered there:** it is sensitive data and nobody has authorized it yet. She, or her guardian, writes it after accepting the terms.
+- On her first login the form opens on its first step with that data written, so she reviews and corrects it. The form is complete only when she finishes it.
+- The admin registers it once, with the account, and never after she has accepted the terms or saved a step.
 
 ## Consequences
 
