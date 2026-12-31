@@ -625,6 +625,26 @@ With the schedules in production, the team asked: "¿empiezo con los avisos al c
 - **Not in the owner's words, decided by the team:** the notices of make-ups, classes brought back, personalized classes, confirmed or rejected payments and new receipts; no names, groups, reasons or amounts on the phone; signing out stops the notices of that device; reminders of classes only for athletes; the bell in the header, and "Enviado" in place of "Entregado", because no push service tells whether the notice was shown.
 - The icon of the installed app is the L and the P of the logo, because the existing icon cuts the P.
 
+## L78 — 2026-12-30 — The notice says what it is about
+
+The owner turned the notices on in production, a real one arrived, and the owner wrote:
+
+> Veo que la notificación en sí misma no trae ninguna información y si es posible sería chévere que no tuviera que abrir completamente para saber de qué se trata, sino que nativamente me mostrará un poco más de información. De lo contrario, déjala así sin problema.
+
+- Recorded in ADR-0039. It replaces the part of L77 that kept groups and reasons out of the phone.
+- **Not in the owner's words, decided by the team:** which facts go on the phone and which do not. The name of an athlete, the amounts and the reasons that are only hers stay inside the app, because many athletes are minors and anyone can read a locked screen. For the same reason, the fields of the reason of a group class ask for no names or health data.
+
+## L79 — 2026-12-30 — The reasons come from a list
+
+After approving the notices of L78, the owner asked:
+
+> Y estos mensajes no puedes crearlos tú o predefinirlos tú mejor?
+
+The app already wrote everything but the reason, so the team read it as the reason.
+
+- Recorded in ADR-0038 and ADR-0039. It replaces the part of L78 that asked for no names or health data in the reason: with a list there is nothing to write.
+- **Not in the owner's words, decided by the team:** the names of the list, that "Otro motivo" allows a detail, and that a detail or a reason from before never goes to the phone.
+
 ## L80 — 2026-12-30 — Taking a coach out
 
 > Ya hice el flujo que me pediste y efectivamente las notificaciones o la notificación llegó al teléfono. […]
@@ -634,5 +654,9 @@ With the schedules in production, the team asked: "¿empiezo con los avisos al c
 - **"Eliminar"**: deletes the account for good, only when it has no history: no personalized class, also a cancelled one, and no attendance she marked. It is for a coach created by mistake or as a test.
 - Her coming personalized classes are shown before confirming, are cancelled by the academy and return to the athletes (ADR-0038, L75).
 - Recorded in ADR-0036, ADR-0010 and ADR-0038.
-- **Not in the owner's words, decided by the team:** her groups change hands in the same step, because a group always has a coach. It was suggested to the owner and is waiting for the answer (see Open topics). A coach who comes back keeps her hours and has no groups.
+- **Not in the owner's words, decided by the team:** her groups change hands in the same step, because a group always has a coach. A coach who comes back keeps her hours and has no groups.
 - The artboard "entrenador dar de baja" leaves the groups without a coach and asks for no reason. There was none for bringing a coach back or for deleting one; they reuse the parts of the other screens.
+
+The owner was told how it works, with the new coach of each group chosen in the same step. Asked "¿Llevo la baja y eliminación de entrenadores a producción?", the owner answered:
+
+> si

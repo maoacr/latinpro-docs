@@ -625,6 +625,26 @@ Con los horarios en producción, el equipo preguntó: "¿empiezo con los avisos 
 - **Fuera de las palabras del dueño, decidido por el equipo:** los avisos de reposiciones, clases retomadas, personalizadas, pagos confirmados o rechazados y comprobantes nuevos; en el celular no van nombres, grupos, motivos ni valores; cerrar sesión detiene los avisos de ese dispositivo; los recordatorios de clase son solo para las deportistas; la campana en el encabezado, y "Enviado" en lugar de "Entregado", porque ningún servicio push informa si el aviso se mostró.
 - El icono de la app instalada es la L y la P del logo, porque el icono que existía corta la P.
 
+## L78 — 2026-12-30 — El aviso dice de qué se trata
+
+El dueño activó los avisos en producción, le llegó uno real y escribió:
+
+> Veo que la notificación en sí misma no trae ninguna información y si es posible sería chévere que no tuviera que abrir completamente para saber de qué se trata, sino que nativamente me mostrará un poco más de información. De lo contrario, déjala así sin problema.
+
+- Queda en el ADR-0039. Reemplaza la parte de L77 que dejaba los grupos y los motivos fuera del celular.
+- **Fuera de las palabras del dueño, decidido por el equipo:** qué datos van en el celular y cuáles no. El nombre de una deportista, los valores y los motivos que son solo de ella se quedan dentro de la app, porque muchas deportistas son menores y cualquiera puede leer una pantalla bloqueada. Por lo mismo, los campos del motivo de una clase de grupo piden no poner nombres ni datos de salud.
+
+## L79 — 2026-12-30 — Los motivos salen de una lista
+
+Después de aprobar los avisos de L78, el dueño preguntó:
+
+> Y estos mensajes no puedes crearlos tú o predefinirlos tú mejor?
+
+La app ya escribía todo menos el motivo, así que el equipo lo entendió como el motivo.
+
+- Queda en el ADR-0038 y en el ADR-0039. Reemplaza la parte de L78 que pedía no poner nombres ni datos de salud en el motivo: con una lista no hay nada que escribir.
+- **Fuera de las palabras del dueño, decidido por el equipo:** los nombres de la lista, que "Otro motivo" permita un detalle, y que ni un detalle ni un motivo de antes lleguen al celular.
+
 ## L80 — 2026-12-30 — Sacar a un entrenador
 
 > Ya hice el flujo que me pediste y efectivamente las notificaciones o la notificación llegó al teléfono. […]
@@ -634,5 +654,9 @@ Con los horarios en producción, el equipo preguntó: "¿empiezo con los avisos 
 - **"Eliminar"**: borra la cuenta del todo, solo si no tiene historial: ninguna clase personalizada, tampoco cancelada, ni asistencia que haya marcado. Es para un entrenador creado por error o de prueba.
 - Sus próximas personalizadas se muestran antes de confirmar, las cancela la academia y las deportistas las recuperan (ADR-0038, L75).
 - Queda en el ADR-0036, el ADR-0010 y el ADR-0038.
-- **Fuera de las palabras del dueño, decidido por el equipo:** sus grupos pasan a otro entrenador en el mismo paso, porque un grupo siempre tiene uno. Se le sugirió al dueño y falta su respuesta (ver Temas abiertos). Un entrenador que vuelve conserva sus horas y no tiene grupos.
+- **Fuera de las palabras del dueño, decidido por el equipo:** sus grupos pasan a otro entrenador en el mismo paso, porque un grupo siempre tiene uno. Un entrenador que vuelve conserva sus horas y no tiene grupos.
 - El artboard "entrenador dar de baja" deja los grupos sin entrenador y no pide motivo. No había ninguno para reactivar ni para eliminar; reutilizan las piezas de las otras pantallas.
+
+Se le contó al dueño cómo funciona, con el nuevo entrenador de cada grupo elegido en el mismo paso. A "¿Llevo la baja y eliminación de entrenadores a producción?" el dueño respondió:
+
+> si

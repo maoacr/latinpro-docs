@@ -6,7 +6,7 @@ description: The admin sets the hours of the academy, its closures and the hours
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76
+- **Log**: L74, L75, L76, L79
 
 ## Context
 
@@ -37,6 +37,7 @@ and when each coach works.
 - **Two athletes, same hour:** the first one gets it. The other one is told and sees the hours that are still free.
 - **Notice:** the athlete books, moves and cancels up to **24 hours before** (setting `personalized_notice_hours`), and it applies at once, without approval. Later only the admin can.
 - The **admin** can book, move and cancel for any athlete without that notice, and never in the past.
+- **Reasons (L79):** whenever the academy cancels a class or closes, the admin picks one from a list: Festivo, Mantenimiento del gimnasio, Entrenador no disponible, Evento o competencia, Corte de luz o agua, Clima, Otro motivo. "Otro motivo" allows a written detail, which is read only inside the app (ADR-0039). The reason of a coach's exception is still written, because only the admins and the coach read it.
 - An athlete who cancels or moves her class keeps it for its own month. When the **academy** cancels, with a reason, she can use it that month or the next (ADR-0037).
 
 ### Group classes that do not happen
