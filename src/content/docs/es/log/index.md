@@ -675,9 +675,27 @@ A la pregunta de si se publicaba, dejando disponible toda la jornada a quien no 
 
 > Sí, hasta producción
 
+## L82 — 2026-12-30 — Las deportistas de un entrenador
+
+El equipo ofreció: "¿Empiezo con la sección Deportistas del entrenador, con contacto de emergencia y salud?" El dueño respondió:
+
+> ok, sigamos trabajando.
+
+- Queda en el ADR-0036.
+- **Fuera de las palabras del dueño, decidido por el equipo:** la llamada desde la lista, la marca de la alerta de salud y qué cuenta como una, el contacto de emergencia antes que todo en la ficha, la EPS y el tipo de sangre, y que la asistencia que ve un entrenador tenga solo las clases de sus grupos.
+- Los artboards "deportistas" y "deportista perfil" del entrenador no tienen llamada y dejan el contacto de emergencia al final. También dibujan "Pagos", que un entrenador nunca ve, y "Documentos", que todavía no existe.
+
+Se le contó al dueño cómo funciona. A "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?" el dueño respondió:
+
+> Sí, también
+
 ## L83 — 2026-12-30 — El registro civil como documento de identidad
 
 > Hay algo importantisimo que falta y es que en los tipos de documento para el registro hace falta el RC - Registro civil
 
 - Queda en el ADR-0036. Se suma a los dos tipos de L46.
 - **Fuera de las palabras del dueño, decidido por el equipo:** que solo lo puedan tener las deportistas, porque los entrenadores y los acudientes son adultos, y que su número siga las reglas de los otros tipos.
+
+El dueño respondió a "¿Publico el registro civil en producción, con su migración, después de Deportistas y si todas las pruebas pasan?":
+
+> si, Deploy Registro civil

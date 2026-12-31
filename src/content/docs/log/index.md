@@ -675,9 +675,27 @@ Asked whether to publish it, with every coach without hours of her own available
 
 > Sí, hasta producción
 
+## L82 — 2026-12-30 — The athletes of a coach
+
+The team offered: "¿Empiezo con la sección Deportistas del entrenador, con contacto de emergencia y salud?" The owner answered:
+
+> ok, sigamos trabajando.
+
+- Recorded in ADR-0036.
+- **Not in the owner's words, decided by the team:** the call from the list, the mark of the health alert and what counts as one, the emergency contact before everything else in the profile, the insurer and the blood type, and that the attendance of a coach has only the classes of her groups.
+- The artboards "deportistas" and "deportista perfil" of the coach have no call and put the emergency contact last. They also draw "Pagos", which a coach never sees, and "Documentos", which does not exist yet.
+
+The owner was told how it works. Asked "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?", the owner answered:
+
+> Sí, también
+
 ## L83 — 2026-12-30 — "Registro civil" as an ID document
 
 > Hay algo importantisimo que falta y es que en los tipos de documento para el registro hace falta el RC - Registro civil
 
 - Recorded in ADR-0036. It adds to the two types of L46.
 - **Not in the owner's words, decided by the team:** only athletes can have it, because coaches and guardians are adults, and its number follows the rules of the other types.
+
+Asked "¿Publico el registro civil en producción, con su migración, después de Deportistas y si todas las pruebas pasan?", the owner answered:
+
+> si, Deploy Registro civil
