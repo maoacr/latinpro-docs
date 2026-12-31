@@ -6,7 +6,7 @@ description: On first login the athlete accepts the terms and then must complete
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89
 
 ## Decision
 
@@ -39,6 +39,7 @@ First login of an athlete follows this mandatory order:
 
 ## Consequences
 
+- She changes these fields later in "Mi cuenta" (ADR-0035, log L89), with the same rules on what is required.
 - Age is always derived from the date of birth, never stored as a number.
 - If the date of birth shows an adult while the account was registered as a minor (or the opposite), the admin is alerted to review it.
 - Health fields are sensitive data under Law 1581 (art. 5-6): answering them is optional, the consent (ADR-0021) must state it explicitly,

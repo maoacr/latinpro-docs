@@ -796,3 +796,13 @@ And then:
 - Recorded in ADR-0033, ADR-0014 and ADR-0036. It replaces the free names of L87, which never reached production.
 - **Told to the owner as assumptions:** the list is for all the athletes; the admin adds, corrects and stops asking for a document; uploading again replaces; a document is pending or delivered and nobody approves it; the coaches have a list of their own, and what a coach delivers is only for her and the admins.
 - **Not in the owner's words, decided by the team:** what was delivered stays when a document is no longer asked; "Dar de baja" keeps the documents of a coach and deleting the account deletes them; the name of a requested document can be corrected and never deleted; the athlete and the coach enter from "Mis documentos" in the user menu.
+
+## L89 — 2026-12-31 — "Mi cuenta" for the three roles
+
+After publishing "Documentos", the team asked "¿Empiezo ahora con Mi cuenta?". The owner answered:
+
+> Sí, empieza
+
+- Recorded in ADR-0035, with ADR-0021 and ADR-0022. It builds what L43 asked and was missing: the athlete edits her data, and coaches and admins have their own "Mi cuenta".
+- **Not in the owner's words, decided by the team:** the names registered by the academy are read-only for athletes and coaches, who only add a missing second name or surname, and the admin corrects her own; the main guardian, who accepted the terms, only changes the mobile phone; health can be changed and emptied without accepting the terms again; coaches and admins have a mobile phone, optional, and no address, date of birth or emergency contact; each person changes her own photo and the admin still sets the one of a coach; the audit keeps which fields changed and never their values.
+- **Open:** how another person becomes the main guardian, and where the admin reads the mobile phone of a coach.

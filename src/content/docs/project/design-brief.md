@@ -144,7 +144,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 **"Mi cuenta"** (My account) module (ADR-0035), the same for athlete, coach and admin:
 
-- **View and edit** own personal data by section (identity, contact, guardian and emergency for athletes, optional health), each with "Editar" in a sheet or form, "Guardar" and "Cancelar".
+- **View and edit** own personal data by section (identity, contact, guardian and emergency for athletes, optional health), each with its own form, "Guardar" and "Cancelar". What the academy registered is read-only, with "Cargado por el club"; ADR-0035 has who changes what (L89).
 - **Profile photo:** change (camera or gallery, crop) and remove (confirmation modal).
 - **Username and password:** shown read-only with the note "Tu usuario y contraseña los gestiona la academia" (ADR-0006, ADR-0007).
 - **Notifications:** permission status and "Activar".
@@ -182,7 +182,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 5.5 My account
 
-Same module as 4.5 (no guardian or health sections). "Mis documentos" is the one of 4.6, with the list of the coaches (L88).
+Same module as 4.5, with names, document, mobile phone, photo and notices (L89). "Mis documentos" is the one of 4.6, with the list of the coaches (L88).
 
 ### 5.4 Schedule
 
@@ -254,7 +254,7 @@ Same module as 4.5 (no guardian or health sections). "Mis documentos" is the one
 
 ### 6.11 My account
 
-Same module as 4.5 (no guardian or health sections).
+Same module as 4.5, with names, document, mobile phone, photo and notices. The admin corrects her own names (L89).
 
 ### 6.10 Settings
 

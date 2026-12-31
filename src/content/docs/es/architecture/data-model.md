@@ -65,6 +65,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 
 - **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos y la baja de un entrenador.
 - **Por su dueña o un admin**, con RLS: datos personales y de salud, acudientes, aceptaciones, paquetes, inscripciones, llaves Bre-B y configuraciones.
+- **Con una guarda además de RLS:** unos triggers dejan a cada persona solo en los campos que puede editar según su rol: nombres, datos personales y acudiente principal (ADR-0035, log L89).
 - **Por la misma base:** los avisos y casi toda la auditoría los escriben triggers, en la misma transacción del cambio.
 - Los precios y los nombres se copian donde importa el historial: un cobro conserva su precio, y la asistencia, el nombre de un grupo borrado.
 

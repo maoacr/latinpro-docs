@@ -143,7 +143,7 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 
 Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 
-- **Ver y editar** sus datos personales por secciones (identidad, contacto, acudiente y emergencia para deportistas, salud opcional), cada una con "Editar" en un sheet o formulario, "Guardar" y "Cancelar".
+- **Ver y editar** sus datos personales por secciones (identidad, contacto, acudiente y emergencia para deportistas, salud opcional), cada una con su formulario, "Guardar" y "Cancelar". Lo que registró la academia es de solo lectura, con "Cargado por el club"; en ADR-0035 está quién cambia qué (L89).
 - **Foto de perfil:** cambiar (cámara o galería, recorte) y quitar (modal de confirmación).
 - **Usuario y contraseña:** visibles como solo lectura con la nota "Tu usuario y contraseña los gestiona la academia" (ADR-0006, ADR-0007).
 - **Notificaciones:** estado del permiso y "Activar".
@@ -181,7 +181,7 @@ Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 
 ### 5.5 Mi cuenta
 
-Mismo módulo que 4.5 (sin acudiente ni salud). "Mis documentos" es el de 4.6, con la lista de los entrenadores (L88).
+Mismo módulo que 4.5, con nombres, documento, celular, foto y avisos (L89). "Mis documentos" es el de 4.6, con la lista de los entrenadores (L88).
 
 ### 5.4 Agenda
 
@@ -253,7 +253,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud). "Mis documentos" es el de 4.6, c
 
 ### 6.11 Mi cuenta
 
-Mismo módulo que 4.5 (sin acudiente ni salud).
+Mismo módulo que 4.5, con nombres, documento, celular, foto y avisos. El admin corrige sus propios nombres (L89).
 
 ### 6.10 Configuración
 

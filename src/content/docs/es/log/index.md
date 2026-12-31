@@ -796,3 +796,13 @@ Y después:
 - Queda en los ADR-0033, ADR-0014 y ADR-0036. Reemplaza los nombres libres de L87, que nunca llegaron a producción.
 - **Se le dijo al dueño como supuestos:** la lista es para todas las deportistas; el admin agrega, corrige y deja de pedir un documento; volver a subir reemplaza; un documento está pendiente o entregado y nadie lo aprueba; los entrenadores tienen su propia lista, y lo que entrega un entrenador es solo para él y los admins.
 - **No está en palabras del dueño, lo decidió el equipo:** lo entregado se conserva cuando un documento se deja de pedir; "Dar de baja" conserva los documentos de un entrenador y eliminar la cuenta los borra; el nombre de un documento solicitado se puede corregir y nunca se borra; la deportista y el entrenador entran desde "Mis documentos" en el menú de usuario.
+
+## L89 — 2026-12-31 — "Mi cuenta" para los tres roles
+
+Después de publicar "Documentos", el equipo preguntó "¿Empiezo ahora con Mi cuenta?". El dueño respondió:
+
+> Sí, empieza
+
+- Queda en el ADR-0035, con ADR-0021 y ADR-0022. Construye lo que pidió L43 y faltaba: la deportista edita sus datos, y los entrenadores y admins tienen su propia "Mi cuenta".
+- **No está en palabras del dueño, lo decidió el equipo:** los nombres que registró la academia son de solo lectura para deportistas y entrenadores, que solo agregan un segundo nombre o apellido que falte, y el admin corrige los suyos; del acudiente principal, quien aceptó los términos, solo cambia el celular; la salud se cambia y se vacía sin volver a aceptar los términos; entrenadores y admins tienen celular, opcional, y no dirección, fecha de nacimiento ni contacto de emergencia; cada persona cambia su propia foto y el admin sigue poniendo la de un entrenador; la auditoría guarda qué campos cambiaron y nunca sus valores.
+- **Abierto:** cómo pasa otra persona a ser el acudiente principal, y dónde lee el admin el celular de un entrenador.
