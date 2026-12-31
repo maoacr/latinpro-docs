@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94
 
 ## Context
 
@@ -19,7 +19,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **Business rules in the ADRs override the design**; the design is the visual guide. Where the design shows email, "Pronto", "Pagado", a single Bre-B key, 5-year retention, a read-only "Mi cuenta" or plan-change requests, the ADRs apply: username (ADR-0006); "Próximamente" (ADR-0031); "Confirmado" (ADR-0012); multiple keys (ADR-0034); receipt retention in months (ADR-0014); editable "Mi cuenta" (ADR-0035); direct plan change (ADR-0013).
 - **No "Elige tu disciplina" in onboarding:** the admin assigns discipline, modality and level. Cheerleading (Porras) stayed in phase 2; since L65 the app allows it, and whether it launches in phase 1 is an [open topic](/project/open-topics/) (ADR-0008, ADR-0023).
 - **Athlete registration by the admin** requires only first name, first surname and ID document type and number. ADR-0006 is otherwise unchanged: second name and second surname are optional. If the admin already has other personal data, the admin may register it at creation; the athlete completes the rest in onboarding (ADR-0022). The form offers it in "Datos adicionales", all of it but health (log L92). This supersedes the "No preload" form answer, per the owner's comment.
-- **No early-payment discount.** Payment reminders start on day 6 (ADR-0012).
+- **No early-payment discount.** Payment reminders start the day after the last one to pay (ADR-0012).
 - **Athlete documents do not expire.** The athlete can delete her own documents, with confirmation (ADR-0033).
 - **No rooms in schedules.**
 - **Receipt upload** is the image or PDF, with two optional fields since L60: the date of the payment and the reference of the transfer (ADR-0034). It never asks for the amount.
@@ -28,7 +28,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **The admin sees, of every athlete:** contact, guardians, address, emergency contact and date of birth in "Datos"; health in "Salud"; and each accepted version in "Términos", with the date and who accepted. She only reads it: the athlete changes it in "Mi cuenta" (ADR-0035, log L92).
 - **Class reminder 1 hour before** (ADR-0010).
 - **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view. Not built yet: the audit log viewer, the management of admin accounts and unlocking an account.
-- **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database; "Configuración" has a field today only for the reminders and the Bre-B keys, and "Paquetes" for the price of a personalized class (log L93). At least:
+- **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database, and what the admin can change is in "Configuración", with the limits and the starting date of each one (log L94, below), and the price of a personalized class in "Paquetes" (log L93). At least:
   - payment due window (days 1–5);
   - reminder frequency and hour after the due window;
   - class reminder lead time (default 1 hour);
@@ -44,6 +44,27 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - "Aplica desde" cannot be earlier than the athlete's registration date.
 - The admin can cancel a "Programado" change from the level history (with confirmation; audited).
 - Deactivating coaches and admins also requires a reason from the same list.
+
+## Resolved (log L94)
+
+**"Reglas de la academia" in "Configuración".** No change alters a charge, a booked class or a receipt that already exists. Every change is audited, and the database has the same limits as the screen.
+
+| Rule | Values | From when it counts |
+| --- | --- | --- |
+| Last day to pay (default 5) | Day 3 to 15 | Day 1 of the next month. The month in course keeps its day, also for who joins in it (ADR-0037) |
+| Days of a coach to mark a class (default 7) | 1, 2, 3, 5, 7, 10 or 14, the day of the class included | At once, for the classes of those days. What is marked stays; later only an admin marks (ADR-0013) |
+| Notice of an athlete for a personalized class (default 24 hours) | 24, 36, 48 or 72 hours, never less than 24 (log L75) | At once for what is booked from then on. A booked class keeps its notice, or gets the new one if it is shorter (ADR-0038) |
+| Months a receipt is kept (default 12) | 6, 12, 18, 24, 36, 48 or 60 | The receipts uploaded from then on; the others keep their date (ADR-0014) |
+
+- **There is no artboard** with these fields: the card follows the one of the reminders, and each field says what it does and from when.
+- The admin saves only what she changed, all or nothing. If the month changes while the form is open, nothing is saved and the form asks to look again.
+- **Out of the screen, on purpose:**
+  - The **length of a personalized class** stays at 1 hour (log L74). Another length moves every hour that is offered, a class already booked would change its length when it is moved, and the price is for one hour.
+  - The **first day to pay**: the charge exists since day 1, and nothing uses another one.
+  - The **5 days** of a first-month charge (ADR-0037, log L64) are a fixed rule, not a setting.
+  - The **file sizes** are a technical limit (ADR-0014).
+  - The **login lockout** is account security (ADR-0007): the admin does not see it.
+  - The **price** of personalized classes goes with the packages.
 
 ## Resolved (log L83)
 

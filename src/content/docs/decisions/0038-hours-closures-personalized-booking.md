@@ -6,7 +6,7 @@ description: The admin sets the hours of the academy, and its closures, which ev
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76, L79, L81, L90
+- **Log**: L74, L75, L76, L79, L81, L90, L94
 
 ## Context
 
@@ -38,7 +38,7 @@ and when each coach works.
 - An hour is **free** when the academy is open, the coach works, she has no group class or personalized class then, and the athlete has none either. The database computes it and checks it again when it saves.
 - The athlete needs a class of the month of that date: they exist once the payment is **Confirmado** (ADR-0037). She sees this month and the next one.
 - **Two athletes, same hour:** the first one gets it. The other one is told and sees the hours that are still free.
-- **Notice:** the athlete books, moves and cancels up to **24 hours before** (setting `personalized_notice_hours`), and it applies at once, without approval. Later only the admin can.
+- **Notice:** the athlete books, moves and cancels up to **24 hours before** (setting `personalized_notice_hours`), and it applies at once, without approval. Later only the admin can. The admin can ask for more hours, never fewer than 24 (log L94): a class keeps the notice it was booked with, or a shorter one set later.
 - The **admin** can book, move and cancel for any athlete without that notice, and never in the past.
 - **Reasons (L79):** whenever the academy cancels a class or closes, the admin picks one from a list: Festivo, Mantenimiento del gimnasio, Entrenador no disponible, Evento o competencia, Corte de luz o agua, Clima, Otro motivo. "Otro motivo" allows a written detail, which is read only inside the app (ADR-0039). The reason of a coach's exception is still written, because only the admins and the coach read it.
 - An athlete who cancels or moves her class keeps it for its own month. When the **academy** cancels, with a reason, she can use it that month or the next (ADR-0037).
@@ -71,4 +71,4 @@ For a coach the app shows them first, with the ones the new coaches of the group
 - Marking a personalized class (Asistió / No asistió) needs signal: it is not part of the offline attendance (ADR-0027). The coach has the same 7 days as in ADR-0013.
 - Athletes and coaches get a notice of each change (ADR-0039) and read it, with its reason, first in "Inicio", "Mis clases" and "Agenda". The coach also reads the personalized class that the athlete cancelled (log L90).
 - The artboard "Planes personalizados" listed plans with a fixed price; plans live in "Mi plan" (ADR-0013), so the admin screen shows classes.
-- The two settings above have no field in "Configuración" yet.
+- The notice is changed in "Configuración"; the length has no field there, on purpose (ADR-0036, log L94).

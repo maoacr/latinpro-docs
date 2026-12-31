@@ -863,3 +863,13 @@ El equipo listó lo que faltaba para el lanzamiento, con "Precios de personaliza
 - **No está en palabras del dueño, lo decidió el equipo:** los precios están en "Paquetes", como dice el brief de diseño, con el aspecto de los paquetes mensuales porque ningún artboard los dibuja; un paquete activo siempre cuesta menos que sus clases sueltas, por las palabras del dueño en L14 ("para que a la deportista le haga ir más económico"); los paquetes se desactivan, nunca se borran; el admin confirma después de ver quién paga otro precio; la deportista ve los paquetes y su ahorro al elegir, y su próximo total en "Mi plan".
 - **La base de datos rechaza un plan de más de 99 personalizadas.** La app nunca ofreció más, pero una petición hecha a mano podía pedir cualquier número, y el total de una sola deportista podía detener el cobro mensual de todas.
 - **Queda abierto:** si las deportistas reciben un aviso cuando un precio cambia lo que pagan.
+
+## L94 — 2026-12-31 — Las reglas de la academia en "Configuración"
+
+El equipo propuso el orden de lo que falta, con las configuraciones que solo tenía la base de datos después de los precios de las personalizadas. El dueño respondió:
+
+> Sí, sigue en ese orden
+
+- Registrado en el ADR-0036, con ADR-0012, ADR-0013, ADR-0014, ADR-0037 y ADR-0038.
+- **No está en palabras del dueño, lo decidió el equipo:** cuáles cuatro reglas tienen campo, los límites de cada una, que el último día para pagar empieza el mes siguiente, que una clase agendada conserva su aviso y un comprobante su fecha, y que la duración de una personalizada, el peso de los archivos y el bloqueo del ingreso quedan fuera de la pantalla.
+- **Corregido de paso:** un nuevo último día para pagar cambiaba de una vez el vencimiento de los cobros ya creados, y el precio del primer mes de quien había entrado antes del cambio. Ahora cada mes tiene el suyo.

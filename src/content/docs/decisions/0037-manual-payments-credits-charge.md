@@ -6,7 +6,7 @@ description: Admin may confirm a payment without a receipt with a warning and au
 - **Status**: Accepted
 - **Date**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93
+- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93, L94
 
 ## Decision
 
@@ -34,7 +34,7 @@ visible warning that no receipt was received from the athlete, and the audit log
   - **First login in a later month (L64, owner):** the month she joined is still charged: the full package if she joined on the due days, otherwise the classes left. It is a separate charge and does not replace the rule of the current month (L58). Only that month is charged; the full months between joining and choosing a plan are not. If she already has any charge, nothing is added.
   - **Due date (L64, owner):** a first-month charge is due 5 days after it is created, counted in Bogotá, also when that falls in the next month. Then it shows as Vencido.
   - **No automatic charge (L64):** without a group or with no classes left. The admin can create the first-month charge by hand (L58) from her Pagos tab, for the current month.
-- **Joining on days 1–5 (L58):** she pays the full package of that month (the end day is the setting `payment_due_end_day`, default 5). Her first plan applies to the current month and its charge is created right away.
+- **Joining on days 1–5 (L58):** she pays the full package of that month (the end day is 5 by default and the admin changes it for the months to come, ADR-0036; each month is judged by its own, also when she logs in later). Her first plan applies to the current month and its charge is created right away.
 - **Charge written by the admin (L58):** classes left, group and amount, typed by hand. Since L59 it is only for the cases without an automatic charge. The athlete sees it as pending. From the next month everything is the normal flow.
 
 ## Resolved (log L57)

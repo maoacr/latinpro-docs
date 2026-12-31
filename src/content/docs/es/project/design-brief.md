@@ -259,12 +259,12 @@ Mismo módulo que 4.5, con nombres, documento, celular, foto y avisos. El admin 
 
 Parámetros configurables por el admin (ADR-0036; los valores de negocio son configuraciones, no código):
 
-- **Ventana de pago:** días del mes (por defecto 1–5).
+- **Último día para pagar:** día del mes (5 por defecto), desde el mes siguiente (L94).
 - **Recordatorios de pago:** frecuencia en días y hora, después de la ventana de pago.
 - **Recordatorio de clase:** anticipación (por defecto 1 hora).
 - **Retención de comprobantes:** meses (por defecto 12); **límites de tamaño:** comprobantes 5 MB, documentos 10 MB (L57).
 - **Asistencia:** días que tiene un entrenador para marcar una clase (por defecto 7, L67).
-- **Personalizadas:** duración (por defecto 60 minutos) y anticipación de los cambios de la deportista (por defecto 24 horas; ADR-0038).
+- **Personalizadas:** anticipación de los cambios de la deportista (de 24 a 72 horas, 24 por defecto; ADR-0038). La duración sigue en 60 minutos (L94).
 - **Precio de clase personalizada:** precio de la clase individual (por defecto $45.000; mismo valor que 6.4).
 - **Llaves Bre-B:** lista de llaves (etiqueta opcional + llave); **agregar** (formulario con validación de formato y llave duplicada) y **eliminar** una o varias (modal de confirmación); no se puede eliminar la última (mensaje explicativo); éxito y error. Inicial `@3232940600`.
 - **Términos y política:** versión vigente, publicar nueva versión (modal: "Todas las usuarias deberán aceptarla de nuevo").

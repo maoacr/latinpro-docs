@@ -260,12 +260,12 @@ Same module as 4.5, with names, document, mobile phone, photo and notices. The a
 
 Admin-configurable parameters (ADR-0036; business values are settings, not code):
 
-- **Payment due window:** days of the month (default 1–5).
+- **Last day to pay:** day of the month (default 5), from the next month on (L94).
 - **Payment reminders:** frequency in days and hour, after the due window.
 - **Class reminder:** lead time (default 1 hour).
 - **Receipt retention:** months (default 12); **size limits:** receipts 5 MB, documents 10 MB (L57).
 - **Attendance:** days a coach has to mark a class (default 7, L67).
-- **Private classes:** length (default 60 minutes) and notice for the changes of the athlete (default 24 hours; ADR-0038).
+- **Private classes:** notice for the changes of the athlete (24 to 72 hours, default 24; ADR-0038). The length stays at 60 minutes (L94).
 - **Private class price:** single class price (default $45.000; same value as 6.4).
 - **Bre-B keys:** list of keys (optional label + key); **add** (form validating format and duplicate key) and **delete** one or several (confirmation modal); the last key cannot be deleted (explanatory message); success and error. Initial `@3232940600`.
 - **Terms and policy:** current version, publish new version (modal: "Todas las usuarias deberán aceptarla de nuevo" — All users will have to accept it again).

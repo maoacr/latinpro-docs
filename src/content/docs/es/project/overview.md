@@ -34,7 +34,7 @@ Los torneos llegan en la fase 2 (ADR-0023).
 
 ## Estado de la fase 1
 
-Revisado el 2026-12-31, con el log en L93. Producción es <https://somoslatinpro.com>. Está cerrada al público hasta resolver los puntos de
+Revisado el 2026-12-31, con el log en L94. Producción es <https://somoslatinpro.com>. Está cerrada al público hasta resolver los puntos de
 [Temas abiertos](/es/project/open-topics/).
 
 | Área | En producción | Todavía sin construir |
@@ -49,4 +49,4 @@ Revisado el 2026-12-31, con el log en L93. Producción es <https://somoslatinpro
 | Avisos | Clases, horarios, pagos y documentos solicitados, en el celular y en el centro de notificaciones; recordatorios y su historial | — |
 | Cuentas | "Mi cuenta" de los tres roles: sus datos, su foto y los avisos del celular | Cambiar el acudiente principal; cuentas de admin; desbloquear una cuenta; visor de auditoría |
 | Documentos | Lo que el admin pide a deportistas y entrenadores, con un PDF o foto por cada uno: cada persona los suyos, el admin todos, la entrenadora lee los de sus deportistas | — |
-| Configuración | Recordatorios y llaves Bre-B | Los demás valores del ADR-0036, que hoy se cambian solo en la base de datos |
+| Configuración | Reglas de la academia (último día para pagar, plazo para marcar asistencia, aviso de una personalizada, meses que se conserva un comprobante), recordatorios y llaves Bre-B | — |

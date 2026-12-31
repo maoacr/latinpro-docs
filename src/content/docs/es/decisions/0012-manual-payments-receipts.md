@@ -6,7 +6,7 @@ description: La deportista paga por transferencia y adjunta el comprobante; el a
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L12, L13, L51, L60, L61
+- **Log**: L12, L13, L51, L60, L61, L94
 
 ## Decisión
 
@@ -15,7 +15,7 @@ description: La deportista paga por transferencia y adjunta el comprobante; el a
 - Flujo de estados del pago:
   - **Pendiente** → la deportista adjunta el comprobante → **Por confirmar** → el admin verifica → **Confirmado**.
   - El admin puede **Rechazar** un comprobante con un motivo obligatorio; el pago vuelve a **Pendiente**, la deportista ve el motivo y se reanudan los recordatorios.
-- Los pagos se hacen en los primeros 5 días de cada mes. Desde el día 6 se envían recordatorios de pago pendiente (Web Push, ADR-0010)
+- Los pagos se hacen en los primeros 5 días de cada mes; el admin puede cambiar el último día para los meses que vienen (ADR-0036). Desde el día siguiente se envían recordatorios de pago pendiente (Web Push, ADR-0010)
   con una frecuencia configurable por el admin en días y hora, hasta que se adjunte un comprobante (estado **Por confirmar**).
 - La mora no tiene otra consecuencia (no se bloquean clases, no hay recargo); el admin ve los pagos vencidos en el panel.
 - El sistema guarda la fecha en la que la deportista registró el pago y todos los datos relacionados:

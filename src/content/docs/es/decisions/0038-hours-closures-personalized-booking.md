@@ -6,7 +6,7 @@ description: El admin define el horario de la academia y sus cierres, que siguen
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76, L79, L81, L90
+- **Log**: L74, L75, L76, L79, L81, L90, L94
 
 ## Contexto
 
@@ -38,7 +38,7 @@ y cuándo trabaja cada entrenador.
 - Una hora está **libre** cuando la academia abre, el entrenador trabaja y no tiene clase de grupo ni personalizada, y la deportista tampoco. La base de datos la calcula y la revisa otra vez al guardar.
 - La deportista necesita una clase del mes de esa fecha: existen cuando el pago está **Confirmado** (ADR-0037). Ve este mes y el siguiente.
 - **Dos deportistas, la misma hora:** queda la primera. A la otra se le avisa y ve las horas que siguen libres.
-- **Anticipación:** la deportista agenda, mueve y cancela hasta **24 horas antes** (configuración `personalized_notice_hours`), y se aplica de una vez, sin aprobación. Después solo puede el admin.
+- **Anticipación:** la deportista agenda, mueve y cancela hasta **24 horas antes** (configuración `personalized_notice_hours`), y se aplica de una vez, sin aprobación. Después solo puede el admin. El admin puede pedir más horas, nunca menos de 24 (log L94): una clase conserva el aviso con el que se agendó, o uno más corto que se ponga después.
 - El **admin** puede agendar, mover y cancelar por cualquier deportista sin esa anticipación, y nunca en el pasado.
 - **Motivos (L79):** cuando la academia cancela una clase o cierra, el admin elige uno de una lista: Festivo, Mantenimiento del gimnasio, Entrenador no disponible, Evento o competencia, Corte de luz o agua, Clima, Otro motivo. "Otro motivo" permite escribir un detalle, que se lee solo dentro de la app (ADR-0039). El motivo de una fecha especial de un entrenador se sigue escribiendo, porque solo lo leen los admins y el entrenador.
 - Si la deportista cancela o mueve su clase, la conserva para su mismo mes. Cuando cancela la **academia**, con un motivo, la puede usar ese mes o el siguiente (ADR-0037).
@@ -71,4 +71,4 @@ Las de un entrenador se muestran antes, junto con las que pierden quienes recibe
 - Marcar una personalizada (Asistió / No asistió) necesita señal: no hace parte de la asistencia sin conexión (ADR-0027). El entrenador tiene los mismos 7 días del ADR-0013.
 - Las deportistas y los entrenadores reciben un aviso de cada cambio (ADR-0039) y lo leen, con su motivo, de primeras en "Inicio", "Mis clases" y "Agenda". El entrenador lee también la personalizada que canceló la deportista (log L90).
 - El artboard "Planes personalizados" listaba planes con precio fijo; los planes viven en "Mi plan" (ADR-0013), así que la pantalla del admin muestra clases.
-- Las dos configuraciones de arriba todavía no tienen campo en "Configuración".
+- El aviso se cambia en "Configuración"; la duración no tiene campo allí, a propósito (ADR-0036, log L94).

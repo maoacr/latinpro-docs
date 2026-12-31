@@ -6,7 +6,7 @@ description: Files live in a private Supabase Storage bucket, are compressed bef
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66, L87, L88
+- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94
 
 ## Context
 
@@ -42,7 +42,7 @@ bucket `document-inbox`, where nobody reads. The server takes it from there, che
 
 | File | Retention |
 | --- | --- |
-| Payment receipt image | Deleted automatically after a period configurable by the admin (default 12 months). |
+| Payment receipt image | Deleted automatically after a period configurable by the admin (6 to 60 months, default 12). A change counts for the receipts uploaded from then on (log L94). |
 | Athlete PDF documents | They do not expire (log L45). Kept while the athlete is active or "Inactiva"; deleted immediately when she becomes "Retirada" (ADR-0036, log L46). |
 | Documents of a coach | They do not expire. Kept after "Dar de baja", only for the admins; deleted with the account (ADR-0033, log L88). |
 | Profile photo (log L66) | Deleted at once when it is replaced or removed. |
