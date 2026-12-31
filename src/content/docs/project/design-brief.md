@@ -198,7 +198,7 @@ Same module as 4.5 (no guardian or health sections).
 ### 6.2 Athletes
 
 - **Table/list:** search, filters (modality, level, payment status, active/inactive), sorting, pagination; empty and "no results".
-- **Create athlete (form, ADR-0036):** required fields only **first name**, **first surname**, **document type** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad) and **document number**; middle name and second surname optional; error if that type + number already exists; **"Es adulta"** (Is an adult) flag (default no), discipline, modality(ies) and level assigned by the admin.
+- **Create athlete (form, ADR-0036):** required fields only **first name**, **first surname**, **document type** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) and **document number**; middle name and second surname optional; error if that type + number already exists; **"Es adulta"** (Is an adult) flag (default no), discipline, modality(ies) and level assigned by the admin.
   - Optional collapsible section **"Datos adicionales (opcional)"** (Additional data, optional) with any ADR-0022 field the admin already has (date of birth, contact, guardian, emergency, health); the athlete completes the rest in onboarding.
   - Errors: required fields, document already registered, document format.
   - **Success: credentials card** with generated username and password, copy button, notice "Entrégalas a la deportista. No se volverán a mostrar." (Give them to the athlete. They won't be shown again.)

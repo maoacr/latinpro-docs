@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L67, L69, L80
+- **Log**: L45, L46, L67, L69, L80, L83
 
 ## Context
 
@@ -44,6 +44,11 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - The admin can cancel a "Programado" change from the level history (with confirmation; audited).
 - Deactivating coaches and admins also requires a reason from the same list.
 
+## Resolved (log L83)
+
+- **"Registro civil" (RC)** is the third ID document type: a child has no "Tarjeta de identidad" before she is 7. It adds to the two types of L46 and follows the same rules: digits only, 6 to 15, unique by type + number.
+- Only an **athlete** can have it. Coaches, admins and guardians are adults, so they keep CC and TI. The database refuses it too.
+
 ## Resolved (log L80)
 
 - **A coach who leaves** ("Dar de baja") loses the access, her devices stop receiving notices and she leaves the list and every picker. Her history stays. The admin can bring her back: she keeps her username and her hours, and returns without groups.
@@ -72,7 +77,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 ## Resolved (log L46)
 
-- **ID document type** is required at registration, with two values: **CC** (Cédula de ciudadanía) and **TI** (Tarjeta de identidad). Uniqueness is by type + number.
+- **ID document type** is required at registration, with two values: **CC** (Cédula de ciudadanía) and **TI** (Tarjeta de identidad); L83 adds **RC** (Registro civil) for athletes. Uniqueness is by type + number.
 - **"Inactiva"** keeps the athlete's documents until the admin deletes them or the athlete is retired ("Retirada"), which deletes them immediately (ADR-0014).
 
 ## Open

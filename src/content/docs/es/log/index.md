@@ -660,3 +660,10 @@ La app ya escribía todo menos el motivo, así que el equipo lo entendió como e
 Se le contó al dueño cómo funciona, con el nuevo entrenador de cada grupo elegido en el mismo paso. A "¿Llevo la baja y eliminación de entrenadores a producción?" el dueño respondió:
 
 > si
+
+## L83 — 2026-12-30 — El registro civil como documento de identidad
+
+> Hay algo importantisimo que falta y es que en los tipos de documento para el registro hace falta el RC - Registro civil
+
+- Queda en el ADR-0036. Se suma a los dos tipos de L46.
+- **Fuera de las palabras del dueño, decidido por el equipo:** que solo lo puedan tener las deportistas, porque los entrenadores y los acudientes son adultos, y que su número siga las reglas de los otros tipos.

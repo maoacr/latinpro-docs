@@ -660,3 +660,10 @@ The app already wrote everything but the reason, so the team read it as the reas
 The owner was told how it works, with the new coach of each group chosen in the same step. Asked "¿Llevo la baja y eliminación de entrenadores a producción?", the owner answered:
 
 > si
+
+## L83 — 2026-12-30 — "Registro civil" as an ID document
+
+> Hay algo importantisimo que falta y es que en los tipos de documento para el registro hace falta el RC - Registro civil
+
+- Recorded in ADR-0036. It adds to the two types of L46.
+- **Not in the owner's words, decided by the team:** only athletes can have it, because coaches and guardians are adults, and its number follows the rules of the other types.
