@@ -689,6 +689,17 @@ Se le contó al dueño cómo funciona. A "¿Publico también Deportistas del ent
 
 > Sí, también
 
+## L83 — 2026-12-30 — El registro civil como documento de identidad
+
+> Hay algo importantisimo que falta y es que en los tipos de documento para el registro hace falta el RC - Registro civil
+
+- Queda en el ADR-0036. Se suma a los dos tipos de L46.
+- **Fuera de las palabras del dueño, decidido por el equipo:** que solo lo puedan tener las deportistas, porque los entrenadores y los acudientes son adultos, y que su número siga las reglas de los otros tipos.
+
+El dueño respondió a "¿Publico el registro civil en producción, con su migración, después de Deportistas y si todas las pruebas pasan?":
+
+> si, Deploy Registro civil
+
 ## L84 — 2026-12-30 — Un grupo con varios niveles
 
 > Hablemos de algo importante y son los grupos de entrenamiento. Resulta que en este momento, cada vez que yo creo un grupo de entrenamiento, tengo que asignarle un nivel al que corresponde ese grupo. Por ende, yo tengo que duplicar los mismos horarios por cada nivel. Y lo que quiero es más bien poder agregarle a un grupo múltiples niveles y no solamente un nivel, para que exactamente de la misma forma los estudiantes puedan ver los horarios y comprar los paquetes de esos niveles correspondientes, pero desde la configuración no tengo que crear los mismos grupos varias veces solamente para cambiarles el nivel. ¿Me entiendes?
