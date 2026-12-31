@@ -670,3 +670,7 @@ El equipo ofreció: "¿Empiezo con la sección Deportistas del entrenador, con c
 - Queda en el ADR-0036.
 - **Fuera de las palabras del dueño, decidido por el equipo:** la llamada desde la lista, la marca de la alerta de salud y qué cuenta como una, el contacto de emergencia antes que todo en la ficha, la EPS y el tipo de sangre, y que la asistencia que ve un entrenador tenga solo las clases de sus grupos.
 - Los artboards "deportistas" y "deportista perfil" del entrenador no tienen llamada y dejan el contacto de emergencia al final. También dibujan "Pagos", que un entrenador nunca ve, y "Documentos", que todavía no existe.
+
+Se le contó al dueño cómo funciona. A "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?" el dueño respondió:
+
+> Sí, también

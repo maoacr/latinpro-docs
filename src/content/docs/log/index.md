@@ -670,3 +670,7 @@ The team offered: "¿Empiezo con la sección Deportistas del entrenador, con con
 - Recorded in ADR-0036.
 - **Not in the owner's words, decided by the team:** the call from the list, the mark of the health alert and what counts as one, the emergency contact before everything else in the profile, the insurer and the blood type, and that the attendance of a coach has only the classes of her groups.
 - The artboards "deportistas" and "deportista perfil" of the coach have no call and put the emergency contact last. They also draw "Pagos", which a coach never sees, and "Documentos", which does not exist yet.
+
+The owner was told how it works. Asked "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?", the owner answered:
+
+> Sí, también
