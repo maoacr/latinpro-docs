@@ -26,7 +26,7 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 
 - [x] Remoto del repositorio `pwa`: `https://github.com/maoacr/latinpro-pwa.git`.
 - [ ] Precio de una cantidad de personalizados que no coincide con ningún paquete (ADR-0013).
-- [ ] Dar de baja a un entrenador que todavía tiene grupos: impedirlo hasta reasignarlos, o dejar que el admin los reasigne en el mismo paso (L63).
+- [ ] Dar de baja a un entrenador que todavía tiene grupos: la app pregunta en el mismo paso quién sigue con cada uno; el dueño todavía no lo confirma (ADR-0036, L63, L80).
 - [ ] Si Recreativo sigue como un solo grupo sin niveles, o también se divide en niveles 2 a 5 (ADR-0009, L65).
 - [ ] Si nivel 1 novato y avanzado comparten paquetes y precios; hoy sí (ADR-0009, L65).
 - [ ] Si porras sale en la fase 1 con sus propios paquetes; la app ya lo permite (ADR-0008, ADR-0023, L65).

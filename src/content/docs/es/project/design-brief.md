@@ -210,7 +210,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 6.3 Entrenadores
 
-- Lista, alta (mismos campos de nombre y documento; siempre adulto) con tarjeta de credenciales, ficha con grupos y personalizados asignados, dar de baja (modal destructivo).
+- Lista, alta (mismos campos de nombre y documento; siempre adulto) con tarjeta de credenciales, ficha con grupos y personalizados asignados, dar de baja (modal destructivo), reactivar, y eliminar cuando no hay historial (ADR-0036).
 
 ### 6.4 Paquetes
 

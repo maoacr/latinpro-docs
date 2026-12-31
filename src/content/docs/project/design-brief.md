@@ -210,7 +210,7 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 6.3 Coaches
 
-- List, creation (same name and document fields; always an adult) with credentials card, profile with assigned groups and private classes, deactivate (destructive modal).
+- List, creation (same name and document fields; always an adult) with credentials card, profile with assigned groups and private classes, deactivate (destructive modal), reactivate, and delete when there is no history (ADR-0036).
 
 ### 6.4 Packages
 

@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L67, L69
+- **Log**: L45, L46, L67, L69, L80
 
 ## Contexto
 
@@ -43,6 +43,13 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - "Aplica desde" no puede ser anterior a la fecha de alta de la deportista.
 - El admin puede cancelar un cambio "Programado" desde el historial de nivel (con confirmación; auditado).
 - Desactivar entrenadores y admins también pide un motivo de la misma lista.
+
+## Resuelto (log L80)
+
+- **Un entrenador que se va** ("Dar de baja") pierde el acceso, sus dispositivos dejan de recibir avisos y sale de la lista y de todos los selectores. Su historial se conserva. El admin lo puede reactivar: mantiene su usuario y sus horas, y vuelve sin grupos.
+- **Sus grupos** pasan a otro entrenador activo en el mismo paso (ADR-0010). Falta que el dueño lo confirme.
+- **Eliminar a un entrenador** es solo para una cuenta sin historial: ninguna clase personalizada, tampoco cancelada, ninguna asistencia que haya marcado y ningún grupo. Borra su ingreso, sus datos personales, su foto, sus horas y sus avisos; la auditoría conserva su nombre y su usuario.
+- Cada uno de estos cambios queda auditado con el admin que lo hizo.
 
 ## Resuelto (log L54)
 

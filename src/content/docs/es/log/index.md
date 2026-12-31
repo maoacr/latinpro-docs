@@ -624,3 +624,15 @@ Con los horarios en producción, el equipo preguntó: "¿empiezo con los avisos 
 - Queda en el ADR-0039. Completa el ADR-0010, el ADR-0012, el ADR-0028, el ADR-0036, el ADR-0037 y el ADR-0038.
 - **Fuera de las palabras del dueño, decidido por el equipo:** los avisos de reposiciones, clases retomadas, personalizadas, pagos confirmados o rechazados y comprobantes nuevos; en el celular no van nombres, grupos, motivos ni valores; cerrar sesión detiene los avisos de ese dispositivo; los recordatorios de clase son solo para las deportistas; la campana en el encabezado, y "Enviado" en lugar de "Entregado", porque ningún servicio push informa si el aviso se mostró.
 - El icono de la app instalada es la L y la P del logo, porque el icono que existía corta la P.
+
+## L80 — 2026-12-30 — Sacar a un entrenador
+
+> Ya hice el flujo que me pediste y efectivamente las notificaciones o la notificación llegó al teléfono. […]
+> Otra cosa que me preocupa es el CRUD de los entrenadores, que no se pueda eliminar después de haber sido creado. Eso es bastante básico e importante.
+
+- **"Dar de baja"**: pide un motivo de la misma lista (L56). El entrenador pierde el acceso y sale de la lista, su historial se conserva y el admin lo puede reactivar.
+- **"Eliminar"**: borra la cuenta del todo, solo si no tiene historial: ninguna clase personalizada, tampoco cancelada, ni asistencia que haya marcado. Es para un entrenador creado por error o de prueba.
+- Sus próximas personalizadas se muestran antes de confirmar, las cancela la academia y las deportistas las recuperan (ADR-0038, L75).
+- Queda en el ADR-0036, el ADR-0010 y el ADR-0038.
+- **Fuera de las palabras del dueño, decidido por el equipo:** sus grupos pasan a otro entrenador en el mismo paso, porque un grupo siempre tiene uno. Se le sugirió al dueño y falta su respuesta (ver Temas abiertos). Un entrenador que vuelve conserva sus horas y no tiene grupos.
+- El artboard "entrenador dar de baja" deja los grupos sin entrenador y no pide motivo. No había ninguno para reactivar ni para eliminar; reutilizan las piezas de las otras pantallas.
