@@ -44,12 +44,13 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Ficha del entrenador para el admin: todavía no tiene diseño (ADR-0030, L63).
 - [ ] Meses entre el ingreso y la elección del plan: la app no los cobra, ni el mes en curso si ella elige después de los días de pago; hoy el admin solo puede cobrar a mano el mes en curso (ADR-0037, L64).
 - [ ] Los cierres y el cobro del primer mes: los días cerrados no se restan de sus clases, así que el admin lo ajusta (ADR-0037, ADR-0038, L64).
-- [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa un cambio de horario, y cuánto tiempo se guardan (ADR-0039).
+- [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa que un grupo cambia de entrenador, y cuánto tiempo se guardan (ADR-0039).
 - [ ] Si las deportistas reciben un aviso cuando un precio cambia lo que pagan; hoy "Mi plan" lo muestra y el admin ve a quiénes les cambia (ADR-0037, ADR-0039, L93).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
 - [ ] Corregir el documento de un admin: nadie puede hacerlo en la app, y también es su contraseña. Va con la gestión de cuentas de admin (ADR-0006, ADR-0036, L86).
 - [ ] Cómo pasa otra persona a ser el acudiente principal de una menor. Hoy nadie puede cambiar el nombre ni el parentesco de quien aceptó los términos, solo el celular. El equipo recomienda que el nuevo acudiente acepte otra vez los términos (ADR-0021, ADR-0035, L89).
-- [ ] Dónde lee el admin el celular de un entrenador: el entrenador lo escribe en "Mi cuenta" y ninguna pantalla del admin lo muestra todavía (ADR-0035, L89).
+- [ ] Si el admin puede corregir el contacto, la dirección, el celular del acudiente o el contacto de emergencia de una deportista cuando ella ya llenó sus datos; hoy solo lo hace ella. El equipo recomienda que sí para contacto y emergencia, y que no para la salud ni para quien aceptó los términos (ADR-0035, ADR-0036, L92).
+- [ ] Si el admin puede escribir datos de salud en el alta, como lo dibujó el diseño; hoy nadie lo hace antes de aceptar los términos (ADR-0021, ADR-0022, L92).
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
 - [ ] Si las entrenadoras ven las fotos de sus deportistas; el diseño las dibuja en la lista de asistencia, y hoy no las ven (ADR-0036, L66).
 - [ ] La foto de una deportista retirada: borrarla de inmediato, como sus documentos, o conservarla; hoy se conserva (ADR-0014, L66).

@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L93
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93
 
 ## Context
 
@@ -18,13 +18,14 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 - **Business rules in the ADRs override the design**; the design is the visual guide. Where the design shows email, "Pronto", "Pagado", a single Bre-B key, 5-year retention, a read-only "Mi cuenta" or plan-change requests, the ADRs apply: username (ADR-0006); "Próximamente" (ADR-0031); "Confirmado" (ADR-0012); multiple keys (ADR-0034); receipt retention in months (ADR-0014); editable "Mi cuenta" (ADR-0035); direct plan change (ADR-0013).
 - **No "Elige tu disciplina" in onboarding:** the admin assigns discipline, modality and level. Cheerleading (Porras) stayed in phase 2; since L65 the app allows it, and whether it launches in phase 1 is an [open topic](/project/open-topics/) (ADR-0008, ADR-0023).
-- **Athlete registration by the admin** requires only first name, first surname and ID document type and number. ADR-0006 is otherwise unchanged: second name and second surname are optional. If the admin already has other personal data, the admin may register it at creation; the athlete completes the rest in onboarding (ADR-0022). The form does not offer that data yet. This supersedes the "No preload" form answer, per the owner's comment.
+- **Athlete registration by the admin** requires only first name, first surname and ID document type and number. ADR-0006 is otherwise unchanged: second name and second surname are optional. If the admin already has other personal data, the admin may register it at creation; the athlete completes the rest in onboarding (ADR-0022). The form offers it in "Datos adicionales", all of it but health (log L92). This supersedes the "No preload" form answer, per the owner's comment.
 - **No early-payment discount.** Payment reminders start on day 6 (ADR-0012).
 - **Athlete documents do not expire.** The athlete can delete her own documents, with confirmation (ADR-0033).
 - **No rooms in schedules.**
 - **Receipt upload** is the image or PDF, with two optional fields since L60: the date of the payment and the reference of the transfer (ADR-0034). It never asks for the amount.
 - **Two athlete states besides active:** "Retirada" and "Inactiva", each with a reason; the admin can reactivate. This refines ADR-0014: documents are deleted immediately only on "Retirada", and kept on "Inactiva" (L46, below).
 - **The coach sees, for her athletes:** contact and emergency data, health, documents and attendance. Not payments. Her athletes are the ones who are in one of her groups that day, with an active account; sharing the level is not enough (log L69).
+- **The admin sees, of every athlete:** contact, guardians, address, emergency contact and date of birth in "Datos"; health in "Salud"; and each accepted version in "Términos", with the date and who accepted. She only reads it: the athlete changes it in "Mi cuenta" (ADR-0035, log L92).
 - **Class reminder 1 hour before** (ADR-0010).
 - **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view. Not built yet: the audit log viewer, the management of admin accounts and unlocking an account.
 - **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database; "Configuración" has a field today only for the reminders and the Bre-B keys, and "Paquetes" for the price of a personalized class (log L93). At least:

@@ -829,6 +829,30 @@ El equipo preguntó si la deportista también lo tiene, en lugar de "Torneos" en
 
 - **Menú:** "Documentos" para entrenadores y deportistas en celular, tablet y escritorio. "Torneos" sale de los tres tamaños y vuelve cuando exista. Se aparta de los artboards por palabra del dueño (ADR-0031, ADR-0033).
 
+## L91 — 2026-12-31 — Avisos de documentos solicitados y de un horario nuevo
+
+El dueño preguntó:
+
+> Cuales son los motivos por los que cada rol recibe notificacion push?
+
+El equipo los listó, dijo que no se avisaban ni los documentos ni un horario nuevo de un grupo, y preguntó "¿Los agrego?" sobre un aviso para
+cada uno. El dueño respondió:
+
+> Sí, los dos
+
+- Queda en los ADR-0039 y ADR-0033. Cierra el tema abierto del horario.
+- **No está en palabras del dueño, lo decidió el equipo:** los dos esperan 5 minutos y juntan lo que cambie mientras tanto; el celular dice cuántos documentos se piden y no sus nombres, porque se escriben a mano; volver a pedir solo le avisa a quien no lo ha entregado; solo los días y las horas cuentan como cambio de horario, con los de antes en el aviso; cambiar solo el entrenador no se avisa.
+
+## L92 — 2026-12-31 — La ficha completa de una deportista para el admin
+
+El equipo le contó al dueño el orden de lo que falta por construir, que empieza por la ficha completa de la deportista para el admin. El dueño respondió:
+
+> Sí, sigue en ese orden
+
+- Queda en los ADR-0036, ADR-0021, ADR-0022 y ADR-0035. Construye lo que decidió el ADR-0036 y faltaba: el admin ve el contacto, los acudientes, la dirección, el contacto de emergencia, la salud y los términos aceptados de cada deportista, y registra con la cuenta lo que la academia ya tiene.
+- **No está en palabras del dueño, lo decidió el equipo:** la salud tiene su propia pestaña y el admin nunca la registra, porque todavía nadie la autorizó, aunque el diseño la incluía; la deportista revisa lo que registró la academia desde el primer paso de su primer ingreso; quien acepta los términos es el acudiente principal, aunque la academia hubiera registrado a otro; después el admin solo lee; el celular de un entrenador se ve en "Editar entrenador", solo de lectura.
+- **Abierto:** si el admin puede corregir el contacto y los datos de emergencia de una deportista, y si la salud se puede escribir en el alta.
+
 ## L93 — 2026-12-31 — El admin cambia el precio de la clase personalizada y sus paquetes
 
 El equipo listó lo que faltaba para el lanzamiento, con "Precios de personalizadas: los cambias desde la app, con sus paquetes" en segundo lugar, y preguntó si seguía en ese orden. El dueño respondió:

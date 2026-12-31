@@ -199,10 +199,10 @@ Mismo módulo que 4.5, con nombres, documento, celular, foto y avisos (L89), y l
 
 - **Tabla/lista:** búsqueda, filtros (modalidad, nivel, estado de pago, activa/inactiva), orden, paginación; vacío y "sin resultados".
 - **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido**, **tipo de documento** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) y **número de documento**; segundo nombre y segundo apellido opcionales; error si ya existe ese tipo + número; marca **"Es adulta"** (por defecto no), disciplina, modalidad, nivel y **grupo** asignados por el admin, todos opcionales (L50, L59); la segunda modalidad se agrega después en la ficha.
-  - Sección plegable opcional **"Datos adicionales (opcional)"** con cualquier campo de ADR-0022 que el admin ya tenga (fecha de nacimiento, contacto, acudiente, emergencia, salud); la deportista completa el resto en el onboarding.
+  - Sección plegable opcional **"Datos adicionales (opcional)"** con lo que la academia ya tiene: fecha de nacimiento, celular, dirección, uno o dos acudientes y contacto de emergencia. No la salud, que espera la autorización (L92). La deportista los revisa y completa el resto en el onboarding.
   - Errores: campos obligatorios, documento ya registrado, formato de documento.
   - **Éxito: tarjeta de credenciales** con usuario generado y contraseña, botón copiar, aviso "Entrégalas a la deportista. No se volverán a mostrar."
-- **Ficha de la deportista** con pestañas: Datos · Plan y nivel · Pagos · Asistencia · Personalizados · Términos aceptados (versión, fecha, acudiente).
+- **Ficha de la deportista** con pestañas: Datos · Salud · Plan y nivel · Pagos · Asistencia · Personalizados · Documentos · Términos (versión, fecha, quién aceptó). Datos, Salud y Términos son solo de lectura, y dicen cuándo ella todavía no los completa (L92).
   - **Cambiar nivel o modalidad:** modal con nivel actual → nuevo, confirmación y toast.
   - **Editar datos:** formulario con "¿Salir sin guardar?".
   - **Pestaña Documentos:** subir documento a la deportista, ver, **eliminar uno** (modal de confirmación) y **eliminar todos los de la deportista** (modal destructivo con confirmación escrita); éxito y error para cada acción.

@@ -40,13 +40,13 @@ Reviewed on 2026-12-31, with the log at L93. Production is <https://somoslatinpr
 | Area | In production | Not built yet |
 | --- | --- | --- |
 | Entry | Landing, login with lockout, terms, personal data, plan and notices on the first login | Final legal texts; publishing a new version from the app |
-| Athletes | Register, edit names, correct the document, level with history, group, status with reasons, photo | The admin seeing her contact, guardian, health and accepted terms; registering that data for her |
+| Athletes | Register, edit names, correct the document, level with history, group, status with reasons, photo, her whole record for the admin and what the academy already knows of her at registration | The admin correcting her contact |
 | Coaches | Register, edit, correct the document, photo, hours, taking out, bringing back and deleting; her "Deportistas" with emergency and health | Profile of the coach (no design) |
 | Plans and payments | Monthly packages, price and bundles of personalized classes, plan of the month and of the next one, monthly and first-month charges, Bre-B, receipts, confirming, rejecting, manual payment | Deleting expired receipts |
 | Schedules | Groups with one or more levels, hours of the academy, closures, make-ups, week of the three roles | — |
 | Personalized classes | Booking, moving, cancelling and attendance | — |
 | Attendance | Coach and admin, also without signal | Reading the other pages without signal |
-| Notices | Phone, notification center, reminders and their history | — |
+| Notices | Classes, timetables, payments and requested documents, on the phone and in the notification center; reminders and their history | — |
 | Accounts | "Mi cuenta" of the three roles: own data, photo and notices of the phone | Changing the main guardian; admin accounts; unlocking an account; audit log viewer |
 | Documents | What the admin asks of athletes and coaches, with one PDF or photo for each: each person hers, the admin all, the coach reads the ones of her athletes | — |
 | Settings | Reminders and Bre-B keys | The other values of ADR-0036, which today change only in the database |

@@ -829,6 +829,30 @@ The team asked whether the athlete gets it too, in the place of "Torneos" on the
 
 - **Menu:** "Documentos" for coaches and athletes on phone, tablet and desktop. "Torneos" leaves the three sizes and comes back when it exists. It departs from the artboards on the owner's word (ADR-0031, ADR-0033).
 
+## L91 — 2026-12-31 — Notices of requested documents and of a new timetable
+
+The owner asked:
+
+> Cuales son los motivos por los que cada rol recibe notificacion push?
+
+The team listed them, said that neither the documents nor a new timetable of a group were told, and asked "¿Los agrego?" about one notice for
+each. The owner answered:
+
+> Sí, los dos
+
+- Recorded in ADR-0039 and ADR-0033. It closes the open topic of the timetable.
+- **Not in the owner's words, decided by the team:** both wait 5 minutes and join what changes meanwhile; the phone says how many documents are asked for and not their names, because they are written by hand; asking again tells only who has not delivered it; only days and hours count as a change of timetable, with the ones before in the notice; another coach alone is not told.
+
+## L92 — 2026-12-31 — The whole record of an athlete for the admin
+
+The team told the owner the order of what is left to build, starting with the whole record of the athlete for the admin. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0036, ADR-0021, ADR-0022 and ADR-0035. It builds what was decided in ADR-0036 and missing: the admin sees the contact, guardians, address, emergency contact, health and accepted terms of each athlete, and registers with the account what the academy already has.
+- **Not in the owner's words, decided by the team:** health has its own tab and is never registered by the admin, because nobody has authorized it yet, although the design listed it; what the academy registers is reviewed by the athlete from the first step of her first login; whoever accepts the terms is the main guardian, even if the academy had registered another; after that the admin only reads; the mobile phone of a coach shows in "Editar entrenador", read-only.
+- **Open:** whether the admin may correct the contact and emergency data of an athlete, and whether health may be written at registration.
+
 ## L93 — 2026-12-31 — The admin changes the price of a personalized class and its bundles
 
 The team listed what was left for the launch, with "Precios de personalizadas: los cambias desde la app, con sus paquetes" in second place, and asked whether to go on in that order. The owner answered:

@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L93
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93
 
 ## Contexto
 
@@ -18,13 +18,14 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 
 - **Las reglas de negocio de los ADR prevalecen sobre el diseño**; el diseño es la guía visual. Donde el diseño muestra correo electrónico, "Pronto", "Pagado", una sola llave Bre-B, retención de 5 años, "Mi cuenta" de solo lectura o solicitudes de cambio de plan, aplican los ADR: usuario (ADR-0006); "Próximamente" (ADR-0031); "Confirmado" (ADR-0012); varias llaves (ADR-0034); retención de comprobantes en meses (ADR-0014); "Mi cuenta" editable (ADR-0035); cambio de plan directo (ADR-0013).
 - **No hay "Elige tu disciplina" en el onboarding:** el admin asigna disciplina, modalidad y nivel. Porras quedó en la fase 2; desde L65 la app ya la permite, y si sale en la fase 1 es un [tema abierto](/es/project/open-topics/) (ADR-0008, ADR-0023).
-- **El alta de una deportista por el admin** exige solo primer nombre, primer apellido, y tipo y número de documento de identidad. Por lo demás ADR-0006 no cambia: segundo nombre y segundo apellido son opcionales. Si el admin ya tiene otros datos personales, puede registrarlos al crearla; la deportista completa el resto en el onboarding (ADR-0022). El formulario todavía no ofrece esos datos. Esto reemplaza la respuesta "No precargar" del formulario, según el comentario del dueño.
+- **El alta de una deportista por el admin** exige solo primer nombre, primer apellido, y tipo y número de documento de identidad. Por lo demás ADR-0006 no cambia: segundo nombre y segundo apellido son opcionales. Si el admin ya tiene otros datos personales, puede registrarlos al crearla; la deportista completa el resto en el onboarding (ADR-0022). El formulario los ofrece en "Datos adicionales", todos menos los de salud (log L92). Esto reemplaza la respuesta "No precargar" del formulario, según el comentario del dueño.
 - **No hay descuento por pronto pago.** Los recordatorios de pago empiezan el día 6 (ADR-0012).
 - **Los documentos de la deportista no vencen.** La deportista puede eliminar sus propios documentos, con confirmación (ADR-0033).
 - **No hay salones en los horarios.**
 - **La subida del comprobante** es la imagen o el PDF, con dos campos opcionales desde L60: la fecha del pago y la referencia de la transferencia (ADR-0034). Nunca pide el monto.
 - **Dos estados de la deportista además de activa:** "Retirada" e "Inactiva", cada uno con un motivo; el admin puede reactivarla. Esto precisa ADR-0014: los documentos se eliminan de inmediato solo en "Retirada", y se conservan en "Inactiva" (L46, abajo).
 - **La entrenadora ve, de sus deportistas:** datos de contacto y de emergencia, salud, documentos y asistencia. No ve pagos. Sus deportistas son las que están ese día en uno de sus grupos, con la cuenta activa; compartir el nivel no basta (log L69).
+- **El admin ve, de cada deportista:** contacto, acudientes, dirección, contacto de emergencia y fecha de nacimiento en "Datos"; la salud en "Salud"; y cada versión aceptada en "Términos", con la fecha y quién aceptó. Solo los lee: la deportista los cambia en "Mi cuenta" (ADR-0035, log L92).
 - **Recordatorio de clase 1 hora antes** (ADR-0010).
 - **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista. Todavía sin construir: el visor de auditoría, la gestión de cuentas de admin y desbloquear una cuenta.
 - **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Todos son configuraciones en la base de datos; hoy "Configuración" tiene campo solo para los recordatorios y las llaves Bre-B, y "Paquetes" para el precio de la clase personalizada (log L93). Como mínimo:

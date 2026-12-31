@@ -40,13 +40,13 @@ Revisado el 2026-12-31, con el log en L93. Producción es <https://somoslatinpro
 | Área | En producción | Todavía sin construir |
 | --- | --- | --- |
 | Entrada | Landing, login con bloqueo, términos, datos personales, plan y avisos en el primer ingreso | Textos legales definitivos; publicar una versión nueva desde la app |
-| Deportistas | Alta, editar nombres, corregir el documento, nivel con historial, grupo, estado con motivos, foto | Que el admin vea su contacto, acudiente, salud y términos aceptados; registrar esos datos por ella |
+| Deportistas | Alta, editar nombres, corregir el documento, nivel con historial, grupo, estado con motivos, foto, su ficha completa para el admin y lo que la academia ya sabe de ella en el alta | Que el admin corrija su contacto |
 | Entrenadores | Alta, edición, corregir el documento, foto, horario, baja, reactivación y eliminación; sus "Deportistas" con emergencia y salud | Ficha del entrenador (sin diseño) |
 | Planes y pagos | Paquetes mensuales, precio y paquetes de personalizadas, plan del mes y del siguiente, cobro mensual y del primer mes, Bre-B, comprobantes, confirmar, rechazar, pago manual | Borrar los comprobantes vencidos |
 | Horarios | Grupos con uno o más niveles, horario de la academia, cierres, reposiciones, semana de los tres roles | — |
 | Personalizadas | Agendar, mover, cancelar y asistencia | — |
 | Asistencia | Entrenador y admin, también sin señal | Leer las demás páginas sin señal |
-| Avisos | Celular, centro de notificaciones, recordatorios y su historial | — |
+| Avisos | Clases, horarios, pagos y documentos solicitados, en el celular y en el centro de notificaciones; recordatorios y su historial | — |
 | Cuentas | "Mi cuenta" de los tres roles: sus datos, su foto y los avisos del celular | Cambiar el acudiente principal; cuentas de admin; desbloquear una cuenta; visor de auditoría |
 | Documentos | Lo que el admin pide a deportistas y entrenadores, con un PDF o foto por cada uno: cada persona los suyos, el admin todos, la entrenadora lee los de sus deportistas | — |
 | Configuración | Recordatorios y llaves Bre-B | Los demás valores del ADR-0036, que hoy se cambian solo en la base de datos |
