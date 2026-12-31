@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L67, L69, L80, L82
+- **Log**: L45, L46, L67, L69, L80, L82, L83
 
 ## Contexto
 
@@ -43,6 +43,11 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - "Aplica desde" no puede ser anterior a la fecha de alta de la deportista.
 - El admin puede cancelar un cambio "Programado" desde el historial de nivel (con confirmación; auditado).
 - Desactivar entrenadores y admins también pide un motivo de la misma lista.
+
+## Resuelto (log L83)
+
+- El **registro civil (RC)** es el tercer tipo de documento de identidad: una niña no tiene tarjeta de identidad antes de los 7 años. Se suma a los dos tipos de L46 y sigue las mismas reglas: solo dígitos, entre 6 y 15, único por tipo + número.
+- Solo lo puede tener una **deportista**. Los entrenadores, los admins y los acudientes son adultos, así que siguen con CC y TI. La base de datos tampoco lo acepta para ellos.
 
 ## Resuelto (log L82)
 
@@ -82,7 +87,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 
 ## Resuelto (log L46)
 
-- El **tipo de documento de identidad** es obligatorio en el alta, con dos valores: **CC** (Cédula de ciudadanía) y **TI** (Tarjeta de identidad). La unicidad es por tipo + número.
+- El **tipo de documento de identidad** es obligatorio en el alta, con dos valores: **CC** (Cédula de ciudadanía) y **TI** (Tarjeta de identidad); L83 agrega el **RC** (Registro civil) para las deportistas. La unicidad es por tipo + número.
 - **"Inactiva"** conserva los documentos de la deportista hasta que el admin los elimine o la deportista pase a "Retirada", que los borra de inmediato (ADR-0014).
 
 ## Pendientes

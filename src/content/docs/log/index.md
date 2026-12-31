@@ -688,3 +688,14 @@ The team offered: "¿Empiezo con la sección Deportistas del entrenador, con con
 The owner was told how it works. Asked "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?", the owner answered:
 
 > Sí, también
+
+## L83 — 2026-12-30 — "Registro civil" as an ID document
+
+> Hay algo importantisimo que falta y es que en los tipos de documento para el registro hace falta el RC - Registro civil
+
+- Recorded in ADR-0036. It adds to the two types of L46.
+- **Not in the owner's words, decided by the team:** only athletes can have it, because coaches and guardians are adults, and its number follows the rules of the other types.
+
+Asked "¿Publico el registro civil en producción, con su migración, después de Deportistas y si todas las pruebas pasan?", the owner answered:
+
+> si, Deploy Registro civil

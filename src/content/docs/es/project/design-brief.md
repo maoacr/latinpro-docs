@@ -198,7 +198,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 ### 6.2 Deportistas
 
 - **Tabla/lista:** búsqueda, filtros (modalidad, nivel, estado de pago, activa/inactiva), orden, paginación; vacío y "sin resultados".
-- **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido**, **tipo de documento** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad) y **número de documento**; segundo nombre y segundo apellido opcionales; error si ya existe ese tipo + número; marca **"Es adulta"** (por defecto no), disciplina, modalidad(es) y nivel asignados por el admin.
+- **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido**, **tipo de documento** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) y **número de documento**; segundo nombre y segundo apellido opcionales; error si ya existe ese tipo + número; marca **"Es adulta"** (por defecto no), disciplina, modalidad(es) y nivel asignados por el admin.
   - Sección plegable opcional **"Datos adicionales (opcional)"** con cualquier campo de ADR-0022 que el admin ya tenga (fecha de nacimiento, contacto, acudiente, emergencia, salud); la deportista completa el resto en el onboarding.
   - Errores: campos obligatorios, documento ya registrado, formato de documento.
   - **Éxito: tarjeta de credenciales** con usuario generado y contraseña, botón copiar, aviso "Entrégalas a la deportista. No se volverán a mostrar."
