@@ -829,6 +829,20 @@ El equipo preguntó si la deportista también lo tiene, en lugar de "Torneos" en
 
 - **Menú:** "Documentos" para entrenadores y deportistas en celular, tablet y escritorio. "Torneos" sale de los tres tamaños y vuelve cuando exista. Se aparta de los artboards por palabra del dueño (ADR-0031, ADR-0033).
 
+## L91 — 2026-12-31 — Avisos de documentos solicitados y de un horario nuevo
+
+El dueño preguntó:
+
+> Cuales son los motivos por los que cada rol recibe notificacion push?
+
+El equipo los listó, dijo que no se avisaban ni los documentos ni un horario nuevo de un grupo, y preguntó "¿Los agrego?" sobre un aviso para
+cada uno. El dueño respondió:
+
+> Sí, los dos
+
+- Queda en los ADR-0039 y ADR-0033. Cierra el tema abierto del horario.
+- **No está en palabras del dueño, lo decidió el equipo:** los dos esperan 5 minutos y juntan lo que cambie mientras tanto; el celular dice cuántos documentos se piden y no sus nombres, porque se escriben a mano; volver a pedir solo le avisa a quien no lo ha entregado; solo los días y las horas cuentan como cambio de horario, con los de antes en el aviso; cambiar solo el entrenador no se avisa.
+
 ## L92 — 2026-12-31 — La ficha completa de una deportista para el admin
 
 El equipo le contó al dueño el orden de lo que falta por construir, que empieza por la ficha completa de la deportista para el admin. El dueño respondió:

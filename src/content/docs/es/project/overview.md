@@ -46,7 +46,7 @@ Revisado el 2026-12-31, con el log en L92. Producción es <https://somoslatinpro
 | Horarios | Grupos con uno o más niveles, horario de la academia, cierres, reposiciones, semana de los tres roles | — |
 | Personalizadas | Agendar, mover, cancelar y asistencia | — |
 | Asistencia | Entrenador y admin, también sin señal | Leer las demás páginas sin señal |
-| Avisos | Celular, centro de notificaciones, recordatorios y su historial | — |
+| Avisos | Clases, horarios, pagos y documentos solicitados, en el celular y en el centro de notificaciones; recordatorios y su historial | — |
 | Cuentas | "Mi cuenta" de los tres roles: sus datos, su foto y los avisos del celular | Cambiar el acudiente principal; cuentas de admin; desbloquear una cuenta; visor de auditoría |
 | Documentos | Lo que el admin pide a deportistas y entrenadores, con un PDF o foto por cada uno: cada persona los suyos, el admin todos, la entrenadora lee los de sus deportistas | — |
 | Configuración | Recordatorios y llaves Bre-B | Los demás valores del ADR-0036, que hoy se cambian solo en la base de datos |
