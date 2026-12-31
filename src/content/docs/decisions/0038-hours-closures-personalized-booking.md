@@ -1,12 +1,12 @@
 ---
 title: 'ADR-0038: Academy hours, closures and personalized-class booking'
-description: The admin sets the hours of the academy, its closures and the hours of each coach; the athlete books her own personalized classes inside them once her payment is confirmed.
+description: The admin sets the hours of the academy, and its closures, which every coach follows; the athlete books her own personalized classes inside them once her payment is confirmed.
 ---
 
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76, L79
+- **Log**: L74, L75, L76, L79, L81
 
 ## Context
 
@@ -25,8 +25,11 @@ and when each coach works.
 
 ### Hours of each coach
 
-- The admin sets the usual week of each coach and her dated exceptions. The coach does not approve anything, and athletes do not read the reason of an exception.
-- These hours are only for personalized classes. A coach without hours is not offered, and the list of coaches says so.
+- **By default a coach has all the hours of the academy (log L81)**, from the moment she is created and without anybody loading them. They are not a copy: a closure, extra hours or a change of the usual week of the academy are hers too.
+- The admin can give a coach **hours of her own** instead, when she works only some of them. They start from the ones of the academy and then stay as the admin leaves them, though only the hours when the academy opens count. She can go back to following the academy at any time.
+- The admin can also say that a coach **takes no personalized classes**: she is not offered, and the list of coaches says so.
+- In the first two cases the admin can take out dates when she does not come. The coach does not approve anything, and athletes do not read the reason of an exception.
+- These hours are only for personalized classes: the classes of her groups are taken out on their own.
 - Each coach reads her usual week and her dates in "Agenda › Mis horas", next to the closures and extra hours of the academy (log L76).
 
 ### Booking
@@ -48,7 +51,7 @@ and when each coach works.
 
 ### Changes that affect booked classes
 
-Closing, changing the usual hours, reducing the hours of a coach, moving a group or setting a make-up over a booked hour first **show the
+Closing, changing the usual hours, reducing the hours of a coach (or taking her out of the personalized classes), moving a group or setting a make-up over a booked hour first **show the
 classes affected** and change nothing until the admin confirms. Then those personalized classes are cancelled and returned. If something
 new was booked meanwhile, the app asks again. Deactivating or retiring a coach or an athlete cancels their coming personalized classes.
 For a coach the app shows them first, with the ones the new coaches of the groups lose (log L80).
