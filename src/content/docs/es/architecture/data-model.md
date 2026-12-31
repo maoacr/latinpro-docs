@@ -17,7 +17,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `personal_data`, `health_data` | Fecha de nacimiento, contacto, dirección por partes, contacto de emergencia, foto; la salud aparte | Ella, los admins y los entrenadores de sus grupos | 0022, 0036 |
 | `guardians` | Los acudientes de una deportista | Ella y los admins | 0022 |
 | `legal_documents`, `consents` | Versiones de los términos y la política, y cada aceptación como evidencia | La versión publicada, quien haya ingresado; las aceptaciones, ella y los admins | 0021 |
-| `login_attempts` | Intentos de ingreso, para el bloqueo | Solo el servidor | 0007 |
+| `login_attempts` | Intentos de ingreso, para el bloqueo; los fallos de antes de corregir un documento quedan marcados y dejan de contar | Solo el servidor | 0007 |
 
 ## Entrenamiento
 
@@ -68,7 +68,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 
 ## Reglas que hacen cumplir las tablas
 
-- Una cuenta por tipo y número de documento, y una por usuario (ADR-0006). RC solo para deportistas (log L83).
+- Una cuenta por tipo y número de documento, y una por usuario (ADR-0006). RC solo para deportistas (log L83). El documento cambia solo junto con su contraseña (log L86).
 - Un paquete activo por disciplina, modalidad, nivel y cantidad de clases.
 - Una personalizada nunca se cruza con otra del mismo entrenador ni de la misma deportista, aunque dos personas agenden en el mismo segundo (ADR-0038).
 - Una marca por deportista y clase (ADR-0013), y un aviso por persona y suceso (ADR-0039).

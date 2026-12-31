@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86
 
 ## Contexto
 
@@ -48,6 +48,12 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 
 - El **registro civil (RC)** es el tercer tipo de documento de identidad: una niña no tiene tarjeta de identidad antes de los 7 años. Se suma a los dos tipos de L46 y sigue las mismas reglas: solo dígitos, entre 6 y 15, único por tipo + número.
 - Solo lo puede tener una **deportista**. Los entrenadores, los admins y los acudientes son adultos, así que siguen con CC y TI. La base de datos tampoco lo acepta para ellos.
+
+## Resuelto (log L86)
+
+- El admin **corrige el documento** de una deportista o un entrenador, su tipo o su número, desde su página. Una niña que cumple 7 años pasa de RC a TI en la misma cuenta.
+- No hay artboard: la pantalla tiene los dos campos del alta, una confirmación con el documento de antes y el de ahora y, si el número es nuevo, la tarjeta de credenciales del alta.
+- Un tipo + número repetido recibe el mismo mensaje que en el alta. Lo que pasa con la contraseña está en el ADR-0007.
 
 ## Resuelto (log L82)
 

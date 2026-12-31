@@ -754,3 +754,16 @@ El equipo comparó la app en producción con todas las páginas de este sitio. E
 
 **Páginas nuevas:** [Arquitectura](/es/architecture/), que decía que no había nada decidido, y [Modelo de datos](/es/architecture/data-model/). [Resumen](/es/project/overview/) ahora
 dice qué está en producción y qué falta construir.
+
+## L86 — 2026-12-30 — Corregir un documento de identidad
+
+El equipo propuso qué construir después, y preguntó "¿Empiezo con la corrección del documento?":
+
+> 1. **Corregir el documento:** el admin cambia el tipo o el número de una deportista o un entrenador, y el número nuevo queda como su contraseña.
+
+El dueño respondió:
+
+> Sí, empieza
+
+- Queda en los ADR-0006, ADR-0007, ADR-0015 y ADR-0036. Cierra el tema abierto de L66 y L83, salvo el documento de un admin.
+- **No está en palabras del dueño, lo decidió el equipo:** el usuario nunca cambia; con un número nuevo se cierran sus sesiones abiertas y se abre una cuenta bloqueada; si solo cambia el tipo (de RC a TI), para ella nada cambia; también se corrige el documento de una deportista o un entrenador dados de baja; la auditoría no guarda ningún número.

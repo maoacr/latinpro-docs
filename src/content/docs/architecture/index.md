@@ -28,6 +28,7 @@ One Next.js application and one Supabase project per environment. This page is t
 ## Where each rule lives
 
 - **Database:** who reads and writes what, prices and charges, credits, free hours, closures, who is told of what. The screen can be old or wrong; the database is not.
+- **ID document and password:** one function of the database changes both, because they are the same number (ADR-0007, log L86).
 - **Settings table:** the business values (ADR-0036).
 - **Application:** forms, texts and what is shown. When it repeats a rule to explain it before saving, like the amount of the first month, both run the same test cases.
 

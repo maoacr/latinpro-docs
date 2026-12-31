@@ -28,6 +28,7 @@ Una aplicación Next.js y un proyecto de Supabase por entorno. Esta página es e
 ## Dónde vive cada regla
 
 - **Base de datos:** quién lee y escribe qué, precios y cobros, créditos, horas libres, cierres, a quién se le avisa qué. La pantalla puede estar vieja o equivocada; la base no.
+- **Documento de identidad y contraseña:** los cambia una sola función de la base de datos, porque son el mismo número (ADR-0007, log L86).
 - **Tabla de configuraciones:** los valores de negocio (ADR-0036).
 - **Aplicación:** formularios, textos y lo que se muestra. Cuando repite una regla para explicarla antes de guardar, como el valor del primer mes, las dos corren los mismos casos de prueba.
 

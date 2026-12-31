@@ -45,7 +45,7 @@ Production works and stays closed until these are settled (L62).
 - [ ] Closures and the first-month charge: closed days are not subtracted from its classes, so the admin adjusts it (ADR-0037, ADR-0038, L64).
 - [ ] Notices: whether the coach also gets class reminders, whether a change of timetable is told, and how long notices are kept (ADR-0039).
 - [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
-- [ ] Correcting the document of a coach or an athlete after creating the account: it is also the password, so today nobody can change it in the app. It includes the athlete who goes from RC to TI when she is 7: registering her again with the TI would give her a second account (ADR-0006, ADR-0007, ADR-0036, L66, L83).
+- [ ] Correcting the document of an admin: nobody can in the app, and it is also the password. It belongs with the management of admin accounts (ADR-0006, ADR-0036, L86).
 - [ ] Whether the admin can add or remove the photo of an athlete; today only she does (ADR-0035, L66).
 - [ ] Whether coaches see the photos of their athletes; the design draws them in the attendance list, and today they do not (ADR-0036, L66).
 - [ ] The photo of a retired athlete: delete it at once, like her documents, or keep it; today it is kept (ADR-0014, L66).

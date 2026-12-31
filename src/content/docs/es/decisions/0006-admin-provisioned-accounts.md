@@ -6,7 +6,7 @@ description: Solo el admin crea cuentas de deportistas y entrenadores; los usuar
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L5, L6, L8, L50, L59, L66, L83
+- **Log**: L5, L6, L8, L50, L59, L66, L83, L86
 
 ## Contexto
 
@@ -39,7 +39,8 @@ Ejemplo: María José De la Cruz Peña → `mariadelacruzp`.
    (`mariagomezperez2`, `mariagomez2`).
 
 **Cambios.** Por ahora las deportistas no pueden cambiar su usuario ni su contraseña. El admin puede corregir los nombres de una
-deportista o un entrenador; el usuario, que ya se entregó, no cambia con el nombre nuevo (log L66). El documento todavía nadie lo puede corregir en la app, porque es la contraseña (ver [Temas abiertos](/es/project/open-topics/)).
+deportista o un entrenador; el usuario, que ya se entregó, no cambia con el nombre nuevo (log L66). El admin también corrige el tipo o el número
+de su documento, y ahí tampoco cambia el usuario (log L86). El número es la contraseña: el ADR-0007 dice qué cambia con él. El documento de un admin todavía no se puede corregir en la app.
 
 **Menores.** La deportista usa la cuenta. Los tutores no tienen cuenta.
 

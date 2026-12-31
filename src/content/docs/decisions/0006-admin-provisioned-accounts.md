@@ -6,7 +6,7 @@ description: Only the admin creates athlete and coach accounts; usernames follow
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L5, L6, L8, L50, L59, L66, L83
+- **Log**: L5, L6, L8, L50, L59, L66, L83, L86
 
 ## Context
 
@@ -39,7 +39,8 @@ Example: María José De la Cruz Peña → `mariadelacruzp`.
    (`mariagomezperez2`, `mariagomez2`).
 
 **Changes.** For now athletes cannot change their username or password. The admin can correct the names of an athlete or a
-coach; the username, already handed over, does not follow the new name (log L66). Nobody can correct the document in the app yet, because it is the password (see [Open topics](/project/open-topics/)).
+coach; the username, already handed over, does not follow the new name (log L66). The admin also corrects the type or the number of their document,
+and the username stays then too (log L86). The number is the password: ADR-0007 says what changes with it. The document of an admin cannot be corrected in the app yet.
 
 **Minors.** The athlete uses the account. Guardians have no account.
 

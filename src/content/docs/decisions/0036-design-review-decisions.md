@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86
 
 ## Context
 
@@ -48,6 +48,12 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 - **"Registro civil" (RC)** is the third ID document type: a child has no "Tarjeta de identidad" before she is 7. It adds to the two types of L46 and follows the same rules: digits only, 6 to 15, unique by type + number.
 - Only an **athlete** can have it. Coaches, admins and guardians are adults, so they keep CC and TI. The database refuses it too.
+
+## Resolved (log L86)
+
+- The admin **corrects the document** of an athlete or a coach, its type or its number, from her page. A girl who turns 7 goes from RC to TI in the same account.
+- There is no artboard: the screen has the two fields of the registration, a confirmation with the document before and after, and, with a new number, the credentials card of the registration.
+- A repeated type + number gets the same message as at registration. What happens with the password is in ADR-0007.
 
 ## Resolved (log L82)
 

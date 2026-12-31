@@ -754,3 +754,16 @@ The team compared the app in production with every page of this site. The number
 
 **New pages:** [Architecture](/architecture/), which said that nothing was decided, and [Data model](/architecture/data-model/). [Overview](/project/overview/) now says
 what is in production and what is not built yet.
+
+## L86 — 2026-12-30 — Correcting an ID document
+
+The team proposed what to build next, and asked "¿Empiezo con la corrección del documento?":
+
+> 1. **Corregir el documento:** el admin cambia el tipo o el número de una deportista o un entrenador, y el número nuevo queda como su contraseña.
+
+The owner answered:
+
+> Sí, empieza
+
+- Recorded in ADR-0006, ADR-0007, ADR-0015 and ADR-0036. It closes the open topic of L66 and L83, except for the document of an admin.
+- **Not in the owner's words, decided by the team:** the username never changes; with a new number her open sessions end and a locked account opens; with only a new type (RC to TI) nothing changes for her; the document of a retired athlete or coach can be corrected too; the audit keeps no number.
