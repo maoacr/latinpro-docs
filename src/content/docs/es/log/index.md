@@ -674,3 +674,17 @@ Se le contó al dueño cómo funciona, con el nuevo entrenador de cada grupo ele
 A la pregunta de si se publicaba, dejando disponible toda la jornada a quien no tenga horas propias, el dueño respondió:
 
 > Sí, hasta producción
+
+## L82 — 2026-12-30 — Las deportistas de un entrenador
+
+El equipo ofreció: "¿Empiezo con la sección Deportistas del entrenador, con contacto de emergencia y salud?" El dueño respondió:
+
+> ok, sigamos trabajando.
+
+- Queda en el ADR-0036.
+- **Fuera de las palabras del dueño, decidido por el equipo:** la llamada desde la lista, la marca de la alerta de salud y qué cuenta como una, el contacto de emergencia antes que todo en la ficha, la EPS y el tipo de sangre, y que la asistencia que ve un entrenador tenga solo las clases de sus grupos.
+- Los artboards "deportistas" y "deportista perfil" del entrenador no tienen llamada y dejan el contacto de emergencia al final. También dibujan "Pagos", que un entrenador nunca ve, y "Documentos", que todavía no existe.
+
+Se le contó al dueño cómo funciona. A "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?" el dueño respondió:
+
+> Sí, también
