@@ -6,7 +6,7 @@ description: Tokens taken from the Claude Design system, with WCAG 2.2 AA fixes 
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L33, L34
+- **Log**: L33, L34, L90
 
 ## Context
 
@@ -32,7 +32,7 @@ Brand blue and red stay unchanged on buttons and fills. Card and separator borde
 **Alignment with earlier ADRs**:
 
 - The "Recordatorios por WhatsApp" switch is removed; reminders are Web Push only (ADR-0010). WhatsApp stays as a contact link on the landing.
-- The PWA bottom bar shows "Torneos" as disabled "Próximamente" in phase 1 (ADR-0023).
+- The PWA does not show "Torneos" in the menu of the athlete in any size until it exists; "Documentos" has its place, unlike the artboards (log L90, replaces the disabled "Próximamente").
 - Example form fields follow ADR-0022 (no email field).
 
 ## Consequences

@@ -15,7 +15,7 @@ Brief para pegar en Claude Design. Fuente: ADRs de la fase 1 (ADR-0023). Ya dise
 - Español de Colombia, precios en COP (`$45.000`), fechas `lunes 12 de enero`, horas `4:00 p. m.`.
 - Login con **usuario**, nunca correo. Ningún formulario pide email.
 - Recordatorios solo por **push de la app**; no hay opción de WhatsApp para recordatorios.
-- "Torneos" siempre deshabilitado como **"Próximamente"**.
+- "Torneos" no está en el menú de la app hasta que exista (L90).
 
 ### Estados obligatorios en cada pantalla
 
@@ -50,8 +50,8 @@ Brief para pegar en Claude Design. Fuente: ADRs de la fase 1 (ADR-0023). Ya dise
 
 1. **App con sesión:** barra inferior en móvil; barra lateral + encabezado (nombre, rol, menú de usuario) en tablet y escritorio.
 2. **Barra inferior por rol:**
-   - Deportista: Inicio · Mis clases · Pagos · Mi plan · Torneos (Próximamente)
-   - Entrenador: Inicio · Asistencia · Deportistas · Agenda
+   - Deportista: Inicio · Mis clases · Pagos · Mi plan · Documentos. Torneos vuelve cuando exista (L90)
+   - Entrenador: Inicio · Asistencia · Deportistas · Agenda · Documentos (L90)
    - Admin: Inicio · Deportistas · Pagos · Horarios · Más
 3. **"Más" (admin, móvil):** Entrenadores, Paquetes, Personalizados, Asistencia, Configuración.
 4. **Menú de usuario:** nombre, rol, "Mi cuenta", "Cerrar sesión" → modal de confirmación.

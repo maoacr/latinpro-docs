@@ -16,7 +16,7 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). It describes
 - Colombian Spanish, prices in COP (`$45.000`), dates `lunes 12 de enero`, times `4:00 p. m.`.
 - Login with **username**, never email. No form asks for an email.
 - Reminders only via **app push**; there is no WhatsApp option for reminders.
-- "Torneos" (Tournaments) always disabled as **"Próximamente"** (Coming soon).
+- "Torneos" (Tournaments) is not in the menu of the app until it exists (L90).
 
 ### Required states on every screen
 
@@ -51,8 +51,8 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). It describes
 
 1. **Signed-in app:** bottom bar on mobile; sidebar + header (name, role, user menu) on tablet and desktop.
 2. **Bottom bar by role:**
-   - Athlete: Inicio · Mis clases · Pagos · Mi plan · Torneos (Próximamente) — Home · My classes · Payments · My plan · Tournaments (Coming soon)
-   - Coach: Inicio · Asistencia · Deportistas · Agenda — Home · Attendance · Athletes · Schedule
+   - Athlete: Inicio · Mis clases · Pagos · Mi plan · Documentos — Home · My classes · Payments · My plan · Documents. Tournaments comes back when it exists (L90)
+   - Coach: Inicio · Asistencia · Deportistas · Agenda · Documentos — Home · Attendance · Athletes · Schedule · Documents (L90)
    - Admin: Inicio · Deportistas · Pagos · Horarios · Más — Home · Athletes · Payments · Timetables · More
 3. **"Más" (More; admin, mobile):** Entrenadores, Paquetes, Personalizados, Asistencia, Configuración (Coaches, Packages, Private classes, Attendance, Settings).
 4. **User menu:** name, role, "Mi cuenta" (My profile), "Cerrar sesión" (Sign out) → confirmation modal.

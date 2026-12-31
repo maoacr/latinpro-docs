@@ -816,3 +816,15 @@ El dueño vio las muestras de L89, antes de publicar nada, y respondió:
 - Queda en los ADR-0035, ADR-0033 y ADR-0038. Las muestras y producción eran dos cosas distintas: la foto del entrenador ya estaba en la versión nueva, y producción todavía no tiene "Mi cuenta" para entrenadores.
 - **Se igualó:** "Mis documentos" en "Mi cuenta" del entrenador, con cuántos le faltan; sus disciplinas debajo de su nombre, como el artboard; y en "Inicio" y "Agenda", las clases personalizadas canceladas, como ya decía el ADR-0038 y solo tenía la deportista.
 - **Diferencias que quedan, cada una con su razón:** dirección, fecha de nacimiento, emergencia, acudiente y salud, que nadie usa de un entrenador (ADR-0035); pagos y plan, que un entrenador no tiene; los documentos de una deportista los leen también sus entrenadores, y los de un entrenador solo los admins (L88); el recordatorio antes de clase, solo para deportistas (ADR-0010, tema abierto); el admin pone la foto de un entrenador y no la de una deportista (tema abierto).
+
+Después, sobre el menú:
+
+> El entrenado le faltaria el modulo de documentos en el Menu tanto mobile como Tablet y desktop
+
+El equipo preguntó si la deportista también lo tiene, en lugar de "Torneos" en el celular hasta que exista: "¿Le pongo Documentos en los tres, en lugar de Torneos en el celular hasta que exista?". El dueño respondió:
+
+> Si
+
+> y pasa lo mismo con Torneos tanto en tablet como desktop supongo
+
+- **Menú:** "Documentos" para entrenadores y deportistas en celular, tablet y escritorio. "Torneos" sale de los tres tamaños y vuelve cuando exista. Se aparta de los artboards por palabra del dueño (ADR-0031, ADR-0033).

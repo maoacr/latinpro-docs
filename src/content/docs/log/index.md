@@ -816,3 +816,15 @@ The owner saw the samples of L89, before anything was published, and answered:
 - Recorded in ADR-0035, ADR-0033 and ADR-0038. The samples and production were two different things: the photo of the coach was already in the new version, and production has no "Mi cuenta" for coaches yet.
 - **Made equal:** "Mis documentos" in "Mi cuenta" of the coach, with how many are missing; her disciplines under her name, like the artboard; and in "Inicio" and "Agenda", the personalized classes that were cancelled, as ADR-0038 already said and only the athlete had.
 - **Differences that stay, each with its reason:** address, date of birth, emergency, guardian and health, which nobody uses of a coach (ADR-0035); payments and plan, which a coach does not have; the documents of an athlete are read also by her coaches, and the ones of a coach only by the admins (L88); the reminder before a class, only for athletes (ADR-0010, open topic); the admin sets the photo of a coach and not the one of an athlete (open topic).
+
+Then, about the menu:
+
+> El entrenado le faltaria el modulo de documentos en el Menu tanto mobile como Tablet y desktop
+
+The team asked whether the athlete gets it too, in the place of "Torneos" on the phone until it exists: "¿Le pongo Documentos en los tres, en lugar de Torneos en el celular hasta que exista?". The owner answered:
+
+> Si
+
+> y pasa lo mismo con Torneos tanto en tablet como desktop supongo
+
+- **Menu:** "Documentos" for coaches and athletes on phone, tablet and desktop. "Torneos" leaves the three sizes and comes back when it exists. It departs from the artboards on the owner's word (ADR-0031, ADR-0033).
