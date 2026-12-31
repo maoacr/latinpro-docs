@@ -670,3 +670,7 @@ Se le contó al dueño cómo funciona, con el nuevo entrenador de cada grupo ele
 - Queda en el ADR-0038.
 - **Fuera de las palabras del dueño, decidido por el equipo:** el admin todavía le puede dar horas propias a un entrenador, porque en L74 algunos trabajan solo ciertos días y horas; y puede decir que uno no da personalizadas, porque no tener horas ya no significa eso.
 - No había artboard: la pantalla de horas del entrenador reutiliza sus mismas piezas, con una lista arriba para elegir.
+
+A la pregunta de si se publicaba, dejando disponible toda la jornada a quien no tenga horas propias, el dueño respondió:
+
+> Sí, hasta producción

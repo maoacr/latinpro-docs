@@ -670,3 +670,7 @@ The owner was told how it works, with the new coach of each group chosen in the 
 - Recorded in ADR-0038.
 - **Not in the owner's words, decided by the team:** the admin can still give a coach hours of her own, because in L74 some work only certain days and hours; and can say that a coach takes no personalized classes, because having no hours no longer means that.
 - There was no artboard: the screen of the coach's hours reuses its own parts, with a list on top to choose.
+
+Asked whether to publish it, with every coach without hours of her own available the whole day, the owner answered:
+
+> Sí, hasta producción
