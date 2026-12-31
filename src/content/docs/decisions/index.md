@@ -11,7 +11,8 @@ Every technical decision gets one Architecture Decision Record (ADR).
 
 - File name: `NNNN-short-title.md` (zero-padded, never reused).
 - Status: `Proposed`, `Accepted`, `Superseded by ADR-NNNN`, or `Deprecated`.
-- An accepted ADR is never rewritten; a change creates a new ADR that supersedes it.
+- An accepted ADR changes only with an entry of the [Requirements log](/log/), named in the ADR next to what changed. A decision that is replaced as a whole gets a new ADR that supersedes the old one.
+- What an ADR decides and the app does not do yet is marked "not built yet".
 - Each ADR names its Engram topic key so memory and docs stay in sync.
 - Each ADR exists in English (`decisions/`) and Spanish (`es/decisions/`), same file name.
 

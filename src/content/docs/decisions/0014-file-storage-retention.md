@@ -6,7 +6,7 @@ description: Files live in a private Supabase Storage bucket, are compressed bef
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L66
+- **Log**: L15, L16, L45, L46, L57, L66
 
 ## Context
 
@@ -31,7 +31,7 @@ through short-lived signed URLs.
 | File | Retention |
 | --- | --- |
 | Payment receipt image | Deleted automatically after a period configurable by the admin (default 12 months). |
-| Athlete PDF documents | Kept while the athlete is active; deleted immediately when the admin deactivates the athlete. |
+| Athlete PDF documents | They do not expire (log L45). Kept while the athlete is active or "Inactiva"; deleted immediately when she becomes "Retirada" (ADR-0036, log L46). |
 | Profile photo (log L66) | Deleted at once when it is replaced or removed. |
 
 **Profile photos (log L66).** Their bucket is separate and nobody writes to it from the browser: the server checks the real content,
@@ -41,5 +41,6 @@ Deleting a receipt file never deletes the payment record (amount, period, status
 
 ## Consequences
 
-- A scheduled job deletes expired files and records each deletion.
-- A deactivated athlete who returns must upload her documents again.
+- A scheduled job deletes expired files and records each deletion. It is **not built yet**: the app already saves when each receipt expires, and the first ones do so 12 months after they were uploaded.
+- A retired athlete who returns must upload her documents again. The documents module is not built yet (ADR-0033).
+- Size limits: receipts 5 MB and documents 10 MB (settings, log L57).

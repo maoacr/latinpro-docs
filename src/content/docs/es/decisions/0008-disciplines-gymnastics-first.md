@@ -17,8 +17,8 @@ Hoy se cobra como una mensualidad de clases, y la deportista puede sumar paquete
 
 - `Disciplina` es una entidad propia desde el día uno (gimnasia artística, porras).
 - La primera implementación cubre las reglas de gimnasia artística (ADR-0009).
-- Porras se planifica después; su regla conocida hoy es mensualidad más personalizados opcionales.
-- **Porras (L65, dueño):** es un solo grupo, sin importar la edad, y no tiene niveles. La app no le pide modalidad ni nivel, y muestra solo "Porras". Sus paquetes y grupos se crean como los de gimnasia.
+- Porras llegó después de gimnasia; su regla es mensualidad más personalizados opcionales.
+- **Porras (L65, dueño):** es un solo grupo, sin importar la edad, y no tiene niveles. La app no le pide modalidad ni nivel, y muestra solo "Porras". Sus paquetes y grupos se crean como los de gimnasia. La app ya está lista para porras; falta decidir si entra en el lanzamiento (ver [Temas abiertos](/es/project/open-topics/)).
 
 ## Consecuencias
 

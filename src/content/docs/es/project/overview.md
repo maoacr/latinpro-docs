@@ -7,8 +7,9 @@ sidebar:
 
 ## Producto
 
-Un sistema de gestión para una academia de gimnasia artística y porras: gestión de deportistas,
-pagos, inscripción a torneos y otras funcionalidades por definir.
+Un sistema de gestión para una academia de gimnasia artística y porras: deportistas,
+entrenadores, grupos y horarios, planes y pagos del mes, asistencia, clases personalizadas y avisos.
+Los torneos llegan en la fase 2 (ADR-0023).
 
 ## Repositorios
 
@@ -21,10 +22,31 @@ pagos, inscripción a torneos y otras funcionalidades por definir.
 
 ## Reglas de trabajo
 
-1. **Primero la arquitectura.** No se escribe código de la aplicación hasta cerrar la conversación de arquitectura.
+1. **Primero la arquitectura.** La arquitectura se acordó antes de la primera línea de código. Un cambio de arquitectura pasa por un ADR antes que por el código.
 2. **Sincronización triple.** La memoria de Engram, `docs` y `pwa` siempre deben coincidir. Cada decisión
    queda en Engram y como ADR acá; el código de `pwa` sigue los ADR.
 3. **Requerimientos textuales.** Los requerimientos del dueño se registran palabra por palabra en el
    [Registro de requerimientos](/es/log/) antes de interpretarlos.
-4. **Los remotos los crea el dueño.** Los agentes nunca crean ni hacen push a remotos por su cuenta.
-5. **Bilingüe.** Cada página existe en inglés y en español (ADR-0004).
+4. **Los remotos los crea el dueño.** En `docs`, los agentes suben cada commit a `main` (aprobación permanente del dueño). En `pwa`, subir, unir y
+   tocar producción esperan cada vez el visto bueno del dueño.
+5. **Nada queda suelto.** El trabajo que se publica llega hasta producción y no deja ramas ni worktrees sueltos (log L85).
+6. **Bilingüe.** Cada página existe en inglés y en español (ADR-0004).
+
+## Estado de la fase 1
+
+Revisado el 2026-12-30, con el log en L83. Producción es <https://somoslatinpro.com>. Está cerrada al público hasta resolver los puntos de
+[Temas abiertos](/es/project/open-topics/).
+
+| Área | En producción | Todavía sin construir |
+| --- | --- | --- |
+| Entrada | Landing, login con bloqueo, términos, datos personales, plan y avisos en el primer ingreso | Textos legales definitivos; publicar una versión nueva desde la app |
+| Deportistas | Alta, editar nombres, nivel con historial, grupo, estado con motivos, foto | Corregir un documento; que el admin vea su contacto, acudiente, salud y términos aceptados; registrar esos datos por ella |
+| Entrenadores | Alta, edición, foto, horario, baja, reactivación y eliminación; sus "Deportistas" con emergencia y salud | Ficha del entrenador (sin diseño) |
+| Planes y pagos | Paquetes, plan del mes y del siguiente, cobro mensual y del primer mes, Bre-B, comprobantes, confirmar, rechazar, pago manual | Cambiar el precio y los paquetes de personalizadas; borrar los comprobantes vencidos |
+| Horarios | Grupos, horario de la academia, cierres, reposiciones, semana de los tres roles | — |
+| Personalizadas | Agendar, mover, cancelar y asistencia | — |
+| Asistencia | Entrenador y admin, también sin señal | Leer las demás páginas sin señal |
+| Avisos | Celular, centro de notificaciones, recordatorios y su historial | — |
+| Cuentas | "Mi cuenta" de la deportista: foto y avisos de su celular | Editar sus datos; "Mi cuenta" de entrenador y admin; cuentas de admin; desbloquear una cuenta; visor de auditoría |
+| Documentos | — | El módulo completo (ADR-0033) |
+| Configuración | Recordatorios y llaves Bre-B | Los demás valores del ADR-0036, que hoy se cambian solo en la base de datos |

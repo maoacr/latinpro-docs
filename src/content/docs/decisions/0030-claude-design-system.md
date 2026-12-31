@@ -6,7 +6,7 @@ description: The full design system (tokens, components, screens) comes from the
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/design
-- **Log**: L29, L30, L32
+- **Log**: L29, L30, L32, L36, L76, L80, L81
 
 ## Decision
 
@@ -17,5 +17,5 @@ description: The full design system (tokens, components, screens) comes from the
 
 ## Consequences
 
-- Claude Design is the visual source of truth. **Nothing is invented (L36):** no screen is implemented without its design; if a screen seems missing, the agent asks the owner for it.
+- Claude Design is the visual source of truth. **Nothing is invented (L36):** no screen is implemented without its design; if a screen seems missing, the agent asks the owner for it. When the owner asks for something that has no artboard, like the closures or a coach who leaves, it reuses the parts of the designed screens and the log says so (L76, L80, L81).
 - Any design that conflicts with WCAG 2.2 AA (ADR-0026) is flagged before implementation.

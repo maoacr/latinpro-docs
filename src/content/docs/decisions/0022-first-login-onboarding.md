@@ -6,7 +6,7 @@ description: On first login the athlete accepts the terms and then must complete
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L71, L72
+- **Log**: L25, L26, L66, L69, L71, L72, L77
 
 ## Decision
 
@@ -16,13 +16,14 @@ First login of an athlete follows this mandatory order:
 2. **Personal data form.** The athlete must complete it before using the app. It includes the **date of birth**,
    from which the system derives her age.
 3. Plan selection (ADR-0013).
+4. Notices on her phone. She can skip this step (ADR-0039, log L77).
 
 ## Fields (log L26)
 
 | Group | Field | Required |
 | --- | --- | --- |
 | Identity | Date of birth | Yes |
-| Identity | Profile photo | No |
+| Identity | Profile photo | No. She adds it in "Mi cuenta" (ADR-0035, log L66); the form does not ask for it yet |
 | Contact | Athlete's mobile phone | No (young athletes may not have one) |
 | Contact | Address by parts (L71), neighborhood (barrio), city | Yes |
 | Guardian | Guardian's mobile phone | Yes for minors |
@@ -41,5 +42,5 @@ First login of an athlete follows this mandatory order:
 - Age is always derived from the date of birth, never stored as a number.
 - If the date of birth shows an adult while the account was registered as a minor (or the opposite), the admin is alerted to review it.
 - Health fields are sensitive data under Law 1581 (art. 5-6): answering them is optional, the consent (ADR-0021) must state it explicitly,
-  and access is restricted to the admin and the athlete's coaches.
+  and access is restricted to the admin and the coaches of her groups (ADR-0036, log L69).
 - The profile photo of a minor is personal data: it is stored privately (ADR-0014) and never shown on public pages.

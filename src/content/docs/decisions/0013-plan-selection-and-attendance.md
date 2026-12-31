@@ -6,7 +6,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L13, L67, L68, L70, L73, L74
+- **Log**: L13, L14, L57, L67, L68, L70, L73, L74
 
 ## Decision
 
@@ -27,6 +27,7 @@ description: The athlete picks her monthly package and personalized classes; coa
 
   The admin sets a unit price per additional personalized class and price tiers for X quantities (bundles) that are cheaper per class.
 - (c) Personalized classes bought become credit for the month once the payment is confirmed; the athlete then books them (date, hour, coach), per ADR-0038. Until log L74 the admin scheduled them.
+- (d) A quantity that matches no active bundle costs the unit price × quantity; the bundle price applies only to exactly its quantity (log L57, ADR-0037).
 
 ## Attendance (log L67)
 
@@ -37,7 +38,3 @@ description: The athlete picks her monthly package and personalized classes; coa
 - In the athlete's profile, "Asistencias del mes" counts only the classes already marked, and "Clases tomadas" the ones she came to out of the ones she pays that month.
 - In "Inicio" the athlete sees only the totals of her month: classes taken out of the ones she pays, and how many are left (log L68). Which classes, and who marked them, stay with her coach and the admin.
 - A group class she misses uses up one of the classes she pays that month, as a personalized one does (ADR-0037, log L70): "Inicio" subtracts it and says how many she missed. A class nobody has marked uses up nothing until someone marks it.
-
-## Open
-
-- How a quantity that matches no bundle is priced (unit price × quantity, or best bundle combination plus single classes).

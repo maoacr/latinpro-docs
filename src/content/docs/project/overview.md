@@ -8,7 +8,8 @@ sidebar:
 ## Product
 
 A management system for an artistic gymnastics and cheerleading (Porras) academy:
-athlete management, payments, tournament registration, and further features to be defined.
+athletes, coaches, groups and schedules, monthly plans and payments, attendance, personalized classes and notices.
+Tournaments come in phase 2 (ADR-0023).
 
 ## Repositories
 
@@ -21,9 +22,31 @@ athlete management, payments, tournament registration, and further features to b
 
 ## Working rules
 
-1. **Architecture first.** No application code is written until the architecture conversation is closed.
+1. **Architecture first.** The architecture was agreed before the first line of code. A change of architecture goes through an ADR before the code.
 2. **Three-way sync.** Engram memory, `docs`, and `pwa` must always agree. Every decision lands in Engram
    and as an ADR here; code in `pwa` follows the ADRs.
 3. **Verbatim requirements.** The owner's requirements are recorded word for word in the
    [Requirements log](/log/) before being interpreted.
-4. **Remotes are created by the owner.** Agents never create or push remotes on their own.
+4. **Remotes are created by the owner.** In `docs`, agents push every commit to `main` (standing approval of the owner). In `pwa`, pushing, merging and
+   touching production wait for the owner's OK each time.
+5. **Nothing stays loose.** Work that is published reaches production and leaves no branches or worktrees behind (log L85).
+6. **Bilingual.** Every page exists in English and Spanish (ADR-0004).
+
+## State of phase 1
+
+Reviewed on 2026-12-30, with the log at L83. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
+[Open topics](/project/open-topics/) are settled.
+
+| Area | In production | Not built yet |
+| --- | --- | --- |
+| Entry | Landing, login with lockout, terms, personal data, plan and notices on the first login | Final legal texts; publishing a new version from the app |
+| Athletes | Register, edit names, level with history, group, status with reasons, photo | Correcting a document; the admin seeing her contact, guardian, health and accepted terms; registering that data for her |
+| Coaches | Register, edit, photo, hours, taking out, bringing back and deleting; her "Deportistas" with emergency and health | Profile of the coach (no design) |
+| Plans and payments | Packages, plan of the month and of the next one, monthly and first-month charges, Bre-B, receipts, confirming, rejecting, manual payment | Changing the price and the bundles of personalized classes; deleting expired receipts |
+| Schedules | Groups, hours of the academy, closures, make-ups, week of the three roles | — |
+| Personalized classes | Booking, moving, cancelling and attendance | — |
+| Attendance | Coach and admin, also without signal | Reading the other pages without signal |
+| Notices | Phone, notification center, reminders and their history | — |
+| Accounts | "Mi cuenta" of the athlete: photo and notices of her phone | Editing her data; "Mi cuenta" of coach and admin; admin accounts; unlocking an account; audit log viewer |
+| Documents | — | The whole module (ADR-0033) |
+| Settings | Reminders and Bre-B keys | The other values of ADR-0036, which today change only in the database |

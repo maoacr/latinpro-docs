@@ -20,3 +20,7 @@ description: Statically rendered landing with metadata, Open Graph, sitemap, rob
 ## Consequences
 
 - Core Web Vitals are monitored (Vercel Speed Insights).
+
+## Not built yet
+
+- The image for social networks, and Speed Insights. The rest is in production.

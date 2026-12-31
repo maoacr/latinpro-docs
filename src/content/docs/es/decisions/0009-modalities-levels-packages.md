@@ -6,7 +6,7 @@ description: Modalidades competitiva y recreativa, Prenivel y niveles 1-5, paque
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L9, L10, L65, L84
+- **Log**: L9, L10, L52, L57, L65, L84
 
 ## Decisión
 
@@ -27,17 +27,17 @@ tener varios (ADR-0010), pero cada deportista sigue viendo y comprando solo los 
 
 **Paquetes mensuales estándar.** Un paquete da X clases por mes. Hay paquetes estándar para Recreativo y
 para cada nivel de Competitivo (Prenivel y 1-5). El admin los crea, consulta, edita y borra (CRUD).
-Las clases sin usar **se pierden al cerrar el mes** (no se acumulan).
+Las clases sin usar **se pierden al cerrar el mes** (no se acumulan). La única excepción es una personalizada que cancela la academia (ADR-0037, log L52).
+Hoy la app desactiva un paquete en vez de borrarlo: deja de ofrecerse, y quien ya lo tiene lo conserva.
 
 **Clases personalizadas (Personalizados).** Clases exclusivas uno a uno entre entrenador y deportista,
 con objetivos muy específicos, que se cobran aparte del paquete base mensual.
 
 - Una deportista puede facturar la cantidad de personalizados que quiera por mes.
 - Precio de la clase personalizada suelta: valor inicial 45.000, configurable por el admin.
-- El admin puede hacer CRUD de paquetes de personalizados; los paquetes más grandes pueden tener mejor precio por clase.
+- El admin puede hacer CRUD de paquetes de personalizados; los paquetes más grandes pueden tener mejor precio por clase. Una cantidad sin un paquete de ese mismo tamaño cuesta el precio unitario × la cantidad (ADR-0037, log L57).
+- **Todavía sin construir:** la pantalla donde el admin cambia ese precio y sus paquetes. Hoy la app cobra el valor inicial.
 
 **Precios.** El precio se congela en el cobro al momento de la compra. Editar un paquete o un precio nunca cambia cobros pasados.
 
-## Abierto
-
-- ~~Moneda asumida COP~~ — resuelto: COP confirmado (ADR-0011, log L11).
+La moneda es COP (ADR-0011, log L11).

@@ -6,7 +6,7 @@ description: Un modal bloqueante recoge la aceptación versionada, dada por el a
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L22, L23, L24
+- **Log**: L22, L23, L24, L72, L83
 
 ## Contexto
 
@@ -17,7 +17,7 @@ de menores, esa autorización la da su representante legal. Los acudientes no ti
 
 - En el primer login, antes que cualquier otra cosa, aparece un modal bloqueante de **"Términos y Condiciones"**. No se puede usar la app sin aceptarlo.
 - El modal tiene **dos casillas separadas**: Términos y Condiciones, y Política de Tratamiento de Datos Personales.
-- **Cuentas de menores:** el modal pide nombre completo, documento y parentesco del acudiente, y el acudiente acepta
+- **Cuentas de menores:** el modal pide el nombre del acudiente en cuatro campos (log L72), su documento (CC o TI, log L83) y su parentesco, y el acudiente acepta
   con una declaración explícita de actuar como representante legal de la deportista.
 - **Cuentas de adultos** (entrenadores, deportistas mayores de edad) aceptan por sí mismos.
 - Cada aceptación guarda: usuario, versiones aceptadas de los documentos, fecha y hora (America/Bogota), IP, dispositivo (user agent)
@@ -30,4 +30,5 @@ de menores, esa autorización la da su representante legal. Los acudientes no ti
 - **Menor por defecto (L24):** toda cuenta de deportista se crea como menor de edad, salvo que el admin la marque como adulta en el alta.
   La fecha de nacimiento se pide después, en el formulario de datos personales (ADR-0022), no en el alta. Las cuentas de entrenadores son de adultos.
 - Las categorías de torneo por edad, si hacen falta, se deciden con el tema de torneos.
-- Los textos legales los revisa un abogado; este ADR define el mecanismo, no el contenido legal.
+- Los textos legales los revisa un abogado; este ADR define el mecanismo, no el contenido legal. La app todavía tiene un texto provisional, y producción sigue cerrada al público hasta publicar el revisado (log L62).
+- Publicar una versión nueva todavía no tiene pantalla en el admin.

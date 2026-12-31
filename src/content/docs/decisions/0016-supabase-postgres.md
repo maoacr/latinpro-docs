@@ -21,4 +21,5 @@ schedules, attendance, file metadata) lives there.
 
 - Authorization is enforced in the database with Row Level Security on every table exposed to clients.
 - Schema changes are versioned migrations in the `pwa` repository (Supabase CLI), never manual edits in the dashboard.
-- Scheduled jobs (payment reminders, file retention) can use Supabase scheduling (pg_cron) or Edge Functions; decided with the stack.
+- Scheduled jobs use Supabase's pg_cron (ADR-0028).
+- The tables and who reads and writes each one are in [Data model](/architecture/data-model/).

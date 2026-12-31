@@ -22,5 +22,5 @@ La comunicación con Supabase debe ser por IPv4, no IPv6. El host directo de la 
 ## Consecuencias
 
 - Las variables `SUPABASE_DB_URL` (pooler en modo sesión) y `SUPABASE_DB_POOLER_URL` (modo transacción) documentan las URLs del pooler.
-- Las migraciones se suben con `supabase db push --db-url "$SUPABASE_DB_URL"`.
+- Las migraciones se suben con `pnpm exec supabase db push --remote="$SUPABASE_DB_URL"`, normalmente desde el workflow "Database migrations" (ADR-0020).
 - El modo transacción no soporta prepared statements; los clientes que lo usen deben desactivarlos.

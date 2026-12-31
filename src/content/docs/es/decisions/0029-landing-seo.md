@@ -20,3 +20,7 @@ description: Landing renderizada estáticamente con metadatos, Open Graph, sitem
 ## Consecuencias
 
 - Se monitorean las Core Web Vitals (Vercel Speed Insights).
+
+## Todavía sin construir
+
+- La imagen para redes sociales y Speed Insights. Lo demás está en producción.

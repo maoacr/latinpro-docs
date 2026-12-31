@@ -71,7 +71,7 @@ Brief para pegar en Claude Design. Fuente: ADRs de la fase 1 (ADR-0023). Ya dise
 
 ### 3.1 Modal de Términos y Condiciones (bloqueante)
 
-- **Variante menor:** nombre completo, tipo y número de documento y parentesco del acudiente (select: Madre, Padre, Tutor legal, Otro) + declaración "Acepto como representante legal de {nombre}".
+- **Variante menor:** primer nombre, segundo nombre, primer apellido y segundo apellido del acudiente (L72), tipo (CC o TI) y número de documento, y parentesco (select: Madre, Padre, Tutor legal, Otro) + declaración "Acepto como representante legal de {nombre}".
 - **Variante adulto:** acepta por sí mismo.
 - **Variante nueva versión:** "Actualizamos los términos" con resumen de cambios.
 - Dos casillas: **Términos y condiciones** y **Política de tratamiento de datos**, cada una con link "Leer" que abre el texto completo en un sheet con scroll.
@@ -84,9 +84,9 @@ Brief para pegar en Claude Design. Fuente: ADRs de la fase 1 (ADR-0023). Ya dise
 Indicador "Paso 2 de 5", botones "Atrás" y "Siguiente", progreso guardado al avanzar.
 
 1. **Identidad:** fecha de nacimiento (obligatoria; selector de fecha), foto de perfil (opcional; cámara o galería, recorte circular, vista previa, quitar).
-2. **Contacto:** celular de la deportista (opcional), dirección, barrio, ciudad.
-3. **Acudiente:** celular (obligatorio si es menor); "Agregar segundo acudiente" (nombre, parentesco, celular).
-4. **Emergencia:** nombre y celular (obligatorios).
+2. **Contacto:** celular de la deportista (opcional), dirección por partes (L71; ADR-0022), barrio, ciudad.
+3. **Acudiente:** celular (obligatorio si es menor); "Agregar segundo acudiente" (nombre en cuatro campos, parentesco, celular).
+4. **Emergencia:** nombre en cuatro campos y celular (obligatorios).
 5. **Salud (opcional, datos sensibles):** EPS, tipo de sangre (select), alergias, condiciones o lesiones, medicamentos. Nota: "Es opcional. Solo lo ven la administración y tus entrenadoras."
 6. **Resumen:** todos los datos con "Editar" por sección y "Confirmar".
 
@@ -125,8 +125,8 @@ Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada 
 
 ### 4.3 Pagos
 
-- **Mes actual:** total con desglose (paquete + personalizados), **llaves Bre-B activas** (una o varias, cada una con su etiqueta) con **ícono de copiar** al lado (al tocarlo: el ícono pasa a check y toast "Llave copiada"; ADR-0034), fecha límite, estado.
-- **Subir comprobante:** cámara o archivo → vista previa → compresión → subida con progreso → éxito "Comprobante enviado. Queda Por confirmar".
+- **Mes actual:** total con desglose (paquete + personalizados), **llaves Bre-B activas** (una o varias, cada una con su etiqueta y, si lo tiene, su "Titular" con su propio botón de copiar, L60) con **ícono de copiar** al lado (al tocarlo: el ícono pasa a check y toast "Llave copiada"; ADR-0034), fecha límite, estado.
+- **Subir comprobante:** cámara o archivo, con "Fecha del pago" y "Referencia de la transferencia" opcionales (L60) → vista previa → compresión → subida con progreso → éxito "Comprobante enviado. Queda Por confirmar".
   - Errores: formato no soportado, archivo muy pesado, falló la subida ("Reintentar"), sin conexión, ya existe un comprobante por confirmar.
   - Modal "¿Reemplazar comprobante?" si sube otro mientras está por confirmar.
 - **Historial** por mes con badges de estado; vacío "Aún no tienes pagos".
@@ -198,7 +198,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 ### 6.2 Deportistas
 
 - **Tabla/lista:** búsqueda, filtros (modalidad, nivel, estado de pago, activa/inactiva), orden, paginación; vacío y "sin resultados".
-- **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido**, **tipo de documento** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) y **número de documento**; segundo nombre y segundo apellido opcionales; error si ya existe ese tipo + número; marca **"Es adulta"** (por defecto no), disciplina, modalidad(es) y nivel asignados por el admin.
+- **Crear deportista (formulario, ADR-0036):** obligatorios solo **primer nombre**, **primer apellido**, **tipo de documento** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) y **número de documento**; segundo nombre y segundo apellido opcionales; error si ya existe ese tipo + número; marca **"Es adulta"** (por defecto no), disciplina, modalidad, nivel y **grupo** asignados por el admin, todos opcionales (L50, L59); la segunda modalidad se agrega después en la ficha.
   - Sección plegable opcional **"Datos adicionales (opcional)"** con cualquier campo de ADR-0022 que el admin ya tenga (fecha de nacimiento, contacto, acudiente, emergencia, salud); la deportista completa el resto en el onboarding.
   - Errores: campos obligatorios, documento ya registrado, formato de documento.
   - **Éxito: tarjeta de credenciales** con usuario generado y contraseña, botón copiar, aviso "Entrégalas a la deportista. No se volverán a mostrar."
@@ -206,7 +206,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
   - **Cambiar nivel o modalidad:** modal con nivel actual → nuevo, confirmación y toast.
   - **Editar datos:** formulario con "¿Salir sin guardar?".
   - **Pestaña Documentos:** subir documento a la deportista, ver, **eliminar uno** (modal de confirmación) y **eliminar todos los de la deportista** (modal destructivo con confirmación escrita); éxito y error para cada acción.
-- **Cambiar estado (ADR-0036):** acción "Pasar a Inactiva" (modal de confirmación con motivo obligatorio) y "Retirar" (modal destructivo con motivo obligatorio: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", escribiendo el nombre para confirmar); éxito con el nuevo estado "Inactiva" o "Retirada". Al pasar a Inactiva los documentos se conservan; el admin puede eliminarlos desde la pestaña Documentos.
+- **Cambiar estado (ADR-0036):** acción "Pasar a Inactiva" (modal de confirmación con motivo obligatorio) y "Retirar" (modal destructivo con motivo obligatorio: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", escribiendo "RETIRAR" para confirmar); éxito con el nuevo estado "Inactiva" o "Retirada". Al pasar a Inactiva los documentos se conservan; el admin puede eliminarlos desde la pestaña Documentos.
 
 ### 6.3 Entrenadores
 
@@ -234,10 +234,11 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 6.7 Pagos
 
-- **Bandeja "Por confirmar"** ordenada por fecha de envío.
-- **Visor del comprobante:** imagen con zoom o PDF, datos del pago (deportista, mes, monto esperado, fecha de envío).
+- **Bandeja** con las pestañas "Por confirmar", "Confirmados" y "Rechazados" (L61).
+- **Visor del comprobante:** imagen con zoom o PDF, datos del pago (deportista, mes, monto esperado, fecha de envío, y la fecha del pago y la referencia cuando ella las escribió).
 - **Confirmar** (modal de confirmación → toast) y **Rechazar** (motivo obligatorio, con opciones rápidas: monto incorrecto, ilegible, no llegó la transferencia, otro).
-- Filtros por mes y estado; vencidos después del día 5; historial de cada pago.
+- **"Registrar pago manual"** (ADR-0037, L61), aquí y en la ficha de la deportista: advertencia de que no hay comprobante y motivo obligatorio.
+- Filtros por mes y vencidos; historial de cada pago.
 - Vacío: "No hay pagos por confirmar".
 
 ### 6.8 Documentos de todas las deportistas
@@ -260,7 +261,9 @@ Parámetros configurables por el admin (ADR-0036; los valores de negocio son con
 - **Ventana de pago:** días del mes (por defecto 1–5).
 - **Recordatorios de pago:** frecuencia en días y hora, después de la ventana de pago.
 - **Recordatorio de clase:** anticipación (por defecto 1 hora).
-- **Retención de comprobantes:** meses (por defecto 12).
+- **Retención de comprobantes:** meses (por defecto 12); **límites de tamaño:** comprobantes 5 MB, documentos 10 MB (L57).
+- **Asistencia:** días que tiene un entrenador para marcar una clase (por defecto 7, L67).
+- **Personalizadas:** duración (por defecto 60 minutos) y anticipación de los cambios de la deportista (por defecto 24 horas; ADR-0038).
 - **Precio de clase personalizada:** precio de la clase individual (por defecto $45.000; mismo valor que 6.4).
 - **Llaves Bre-B:** lista de llaves (etiqueta opcional + llave); **agregar** (formulario con validación de formato y llave duplicada) y **eliminar** una o varias (modal de confirmación); no se puede eliminar la última (mensaje explicativo); éxito y error. Inicial `@3232940600`.
 - **Términos y política:** versión vigente, publicar nueva versión (modal: "Todas las usuarias deberán aceptarla de nuevo").

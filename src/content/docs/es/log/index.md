@@ -711,3 +711,42 @@ El dueño respondió a "¿Publico el registro civil en producción, con su migra
 > La lógica la veo correcta, lo único es que la UI no me gusta mucho. Yo preferiría que fuera algún tipo de labels o etiquetas que se pudieran agregar desde un campo sencillo y que también tuvieran la X para quitarlas en caso de que sean agregadas por error. Algo mucho más sencillo, más pequeño también, porque en tablet y desktop siento que ocupan muchísimo espacio esos botones.
 
 - Los niveles ahora son etiquetas pequeñas dentro de un solo campo, del ancho de los demás: un menú las agrega y cada una tiene una X.
+
+## L85 — 2026-12-30 — Todo al día, y respuestas que no estaban escritas
+
+El dueño pidió:
+
+> actualiza engram y /docs hasta aqui
+
+El equipo comparó la app en producción con todas las páginas de este sitio. El número va después de L84, que es de un cambio que todavía no se publica.
+
+**Respuestas del dueño que no tenían entrada.** Se citan desde las notas del equipo; "..." marca un corte de esas notas.
+
+- 29 de diciembre, sobre aplicar las migraciones:
+
+  > no quiero estar escribiendo mas los values de las variables de entorno ... quiero que tu lo puedas hacer
+
+  Desde entonces las aplica el workflow manual "Database migrations" (ADR-0020).
+- 30 de diciembre, sobre publicar el trabajo terminado:
+
+  > que todo quede en produccion , sin ramas sueltas, sin worktrees
+
+- 30 de diciembre, sobre que cada persona cree su propia contraseña, con una temporal del admin para quien la olvide:
+
+  > Todavía no
+
+  Queda en el ADR-0007. Se revisa antes de abrir al público.
+- 30 de diciembre, sobre cargar los datos de la academia en producción:
+
+  > Aun no voy a cargar todos los datos reales en produccion
+
+**Contradicciones corregidas**, todas con decisiones que ya estaban en este registro:
+
+- El ADR-0036 decía que el comprobante no lleva campos extra: L60 agregó dos opcionales.
+- El ADR-0013 y Temas abiertos seguían preguntando el precio de una cantidad sin paquete: L57 lo decidió.
+- El ADR-0014 y el ADR-0033 borraban los documentos de cualquier deportista desactivada, y preguntaban si ella puede borrar los suyos: L45 y L46 decidieron las dos cosas.
+- El ADR-0037 contaba el primer mes de dos maneras: ahora L59 es la regla, y el cobro escrito por el admin queda para los casos sin cobro automático.
+- Los ADR-0011, 0016, 0021, 0022, 0028 y 0032 y el brief de diseño guardaban detalles de antes de L12, L56, L60, L61, L69, L71, L72 y L77.
+
+**Páginas nuevas:** [Arquitectura](/es/architecture/), que decía que no había nada decidido, y [Modelo de datos](/es/architecture/data-model/). [Resumen](/es/project/overview/) ahora
+dice qué está en producción y qué falta construir.

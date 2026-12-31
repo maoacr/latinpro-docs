@@ -5,7 +5,8 @@ sidebar:
   order: 3
 ---
 
-Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). Already designed: system, base components, landing, and login.
+Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). It describes the whole phase 1; what is already in production and what is missing is in
+[Overview](/project/overview/).
 
 ## Rules for every screen
 
@@ -71,7 +72,7 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). Already desi
 
 ### 3.1 Terms and Conditions modal (blocking)
 
-- **Minor variant:** guardian's full name, document type and number, and relationship (select: Madre, Padre, Tutor legal, Otro — Mother, Father, Legal guardian, Other) + statement "Acepto como representante legal de {nombre}" (I accept as legal representative of {name}).
+- **Minor variant:** guardian's first name, second name, first surname and second surname (L72), document type (CC or TI) and number, and relationship (select: Madre, Padre, Tutor legal, Otro — Mother, Father, Legal guardian, Other) + statement "Acepto como representante legal de {nombre}" (I accept as legal representative of {name}).
 - **Adult variant:** accepts on her own behalf.
 - **New version variant:** "Actualizamos los términos" (We updated the terms) with a summary of changes.
 - Two checkboxes: **Términos y condiciones** (Terms and conditions) and **Política de tratamiento de datos** (Data processing policy), each with a "Leer" (Read) link that opens the full text in a scrollable sheet.
@@ -84,9 +85,9 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). Already desi
 "Paso 2 de 5" (Step 2 of 5) indicator, "Atrás" (Back) and "Siguiente" (Next) buttons, progress saved when advancing.
 
 1. **Identity:** date of birth (required; date picker), profile photo (optional; camera or gallery, circular crop, preview, remove).
-2. **Contact:** athlete's mobile (optional), address, neighborhood, city.
-3. **Guardian:** mobile (required if a minor); "Agregar segundo acudiente" (Add second guardian) (name, relationship, mobile).
-4. **Emergency:** name and mobile (required).
+2. **Contact:** athlete's mobile (optional), address by parts (L71; ADR-0022), neighborhood, city.
+3. **Guardian:** mobile (required if a minor); "Agregar segundo acudiente" (Add second guardian) (name in four fields, relationship, mobile).
+4. **Emergency:** name in four fields and mobile (required).
 5. **Health (optional, sensitive data):** EPS, blood type (select), allergies, conditions or injuries, medications. Note: "Es opcional. Solo lo ven la administración y tus entrenadoras." (It's optional. Only the administration and your coaches see it.)
 6. **Summary:** all data with "Editar" (Edit) per section and "Confirmar" (Confirm).
 
@@ -125,8 +126,8 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 4.3 Payments
 
-- **Current month:** total with breakdown (package + private classes), **active Bre-B keys** (one or several, each with its label) with a **copy icon** next to it (on tap: icon turns into a check and a "Llave copiada" toast; ADR-0034), due date, status.
-- **Upload receipt:** camera or file → preview → compression → upload with progress → success "Comprobante enviado. Queda Por confirmar" (Receipt sent. It is now Awaiting confirmation).
+- **Current month:** total with breakdown (package + private classes), **active Bre-B keys** (one or several, each with its label and, when it has one, its "Titular" (account holder) with its own copy button, L60) with a **copy icon** next to it (on tap: icon turns into a check and a "Llave copiada" toast; ADR-0034), due date, status.
+- **Upload receipt:** camera or file, with "Fecha del pago" (payment date) and "Referencia de la transferencia" (transfer reference) optional (L60) → preview → compression → upload with progress → success "Comprobante enviado. Queda Por confirmar" (Receipt sent. It is now Awaiting confirmation).
   - Errors: unsupported format, file too large, upload failed ("Reintentar" — Retry), offline, a receipt awaiting confirmation already exists.
   - Modal "¿Reemplazar comprobante?" (Replace receipt?) if she uploads another while one is awaiting confirmation.
 - **History** by month with status badges; empty "Aún no tienes pagos" (You have no payments yet).
@@ -198,7 +199,7 @@ Same module as 4.5 (no guardian or health sections).
 ### 6.2 Athletes
 
 - **Table/list:** search, filters (modality, level, payment status, active/inactive), sorting, pagination; empty and "no results".
-- **Create athlete (form, ADR-0036):** required fields only **first name**, **first surname**, **document type** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) and **document number**; middle name and second surname optional; error if that type + number already exists; **"Es adulta"** (Is an adult) flag (default no), discipline, modality(ies) and level assigned by the admin.
+- **Create athlete (form, ADR-0036):** required fields only **first name**, **first surname**, **document type** (select: CC · Cédula de ciudadanía, TI · Tarjeta de identidad, RC · Registro civil) and **document number**; middle name and second surname optional; error if that type + number already exists; **"Es adulta"** (Is an adult) flag (default no), discipline, modality, level and **group** assigned by the admin, all optional (L50, L59); the second modality is added later in the profile.
   - Optional collapsible section **"Datos adicionales (opcional)"** (Additional data, optional) with any ADR-0022 field the admin already has (date of birth, contact, guardian, emergency, health); the athlete completes the rest in onboarding.
   - Errors: required fields, document already registered, document format.
   - **Success: credentials card** with generated username and password, copy button, notice "Entrégalas a la deportista. No se volverán a mostrar." (Give them to the athlete. They won't be shown again.)
@@ -206,7 +207,7 @@ Same module as 4.5 (no guardian or health sections).
   - **Change level or modality:** modal with current level → new, confirmation and toast.
   - **Edit data:** form with "¿Salir sin guardar?" (Leave without saving?).
   - **Documents tab:** upload a document for the athlete, view, **delete one** (confirmation modal) and **delete all of the athlete's documents** (destructive modal with typed confirmation); success and error for each action.
-- **Change status (ADR-0036):** "Pasar a Inactiva" action (confirmation modal with required reason) and "Retirar" (destructive modal with required reason: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", typing the name to confirm); success with the new status "Inactiva" or "Retirada". On Inactiva the documents are kept; the admin can delete them from the Documents tab.
+- **Change status (ADR-0036):** "Pasar a Inactiva" action (confirmation modal with required reason) and "Retirar" (destructive modal with required reason: "Se borrarán sus documentos de inmediato. Esta acción no se puede deshacer.", typing "RETIRAR" to confirm); success with the new status "Inactiva" or "Retirada". On Inactiva the documents are kept; the admin can delete them from the Documents tab.
 
 ### 6.3 Coaches
 
@@ -234,10 +235,11 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 6.7 Payments
 
-- **"Por confirmar" (Awaiting confirmation) inbox** sorted by submission date.
-- **Receipt viewer:** image with zoom or PDF, payment data (athlete, month, expected amount, submission date).
+- **Inbox** with the tabs "Por confirmar", "Confirmados" and "Rechazados" (Awaiting confirmation, Confirmed, Rejected; L61).
+- **Receipt viewer:** image with zoom or PDF, payment data (athlete, month, expected amount, submission date, and the payment date and reference when she wrote them).
 - **Confirmar** (Confirm; confirmation modal → toast) and **Rechazar** (Reject; reason required, with quick options: incorrect amount, illegible, transfer not received, other).
-- Filters by month and status; overdue after the 5th; history of each payment.
+- **"Registrar pago manual"** (Register a manual payment; ADR-0037, L61), here and in the profile of the athlete: warning that there is no receipt and a required reason.
+- Filters by month and overdue; history of each payment.
 - Empty: "No hay pagos por confirmar" (No payments awaiting confirmation).
 
 ### 6.8 All athletes' documents
@@ -260,7 +262,9 @@ Admin-configurable parameters (ADR-0036; business values are settings, not code)
 - **Payment due window:** days of the month (default 1–5).
 - **Payment reminders:** frequency in days and hour, after the due window.
 - **Class reminder:** lead time (default 1 hour).
-- **Receipt retention:** months (default 12).
+- **Receipt retention:** months (default 12); **size limits:** receipts 5 MB, documents 10 MB (L57).
+- **Attendance:** days a coach has to mark a class (default 7, L67).
+- **Private classes:** length (default 60 minutes) and notice for the changes of the athlete (default 24 hours; ADR-0038).
 - **Private class price:** single class price (default $45.000; same value as 6.4).
 - **Bre-B keys:** list of keys (optional label + key); **add** (form validating format and duplicate key) and **delete** one or several (confirmation modal); the last key cannot be deleted (explanatory message); success and error. Initial `@3232940600`.
 - **Terms and policy:** current version, publish new version (modal: "Todas las usuarias deberán aceptarla de nuevo" — All users will have to accept it again).

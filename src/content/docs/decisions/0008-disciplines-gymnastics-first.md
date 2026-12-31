@@ -17,8 +17,8 @@ Today it is billed as a monthly class fee, and athletes can add personalized-cla
 
 - `Discipline` is a first-class entity from day one (artistic gymnastics, cheerleading).
 - The first implementation covers artistic gymnastics rules (ADR-0009).
-- Cheerleading is planned later; its current known rule is a monthly fee plus optional personalized classes.
-- **Cheerleading (L65, owner):** it is a single group, whatever the age, and has no levels. The app asks neither modality nor level for it and shows only "Porras". Its packages and groups are created like the gymnastics ones.
+- Cheerleading came after gymnastics; its rule is a monthly fee plus optional personalized classes.
+- **Cheerleading (L65, owner):** it is a single group, whatever the age, and has no levels. The app asks neither modality nor level for it and shows only "Porras". Its packages and groups are created like the gymnastics ones. The app is ready for it; whether it is part of the launch is not decided yet (see [Open topics](/project/open-topics/)).
 
 ## Consequences
 

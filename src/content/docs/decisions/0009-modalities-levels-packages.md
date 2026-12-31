@@ -6,7 +6,7 @@ description: Competitive and recreational modalities, Prelevel and levels 1-5, m
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L9, L10, L65, L84
+- **Log**: L9, L10, L52, L57, L65, L84
 
 ## Decision
 
@@ -27,17 +27,17 @@ have several (ADR-0010), but each athlete still sees and buys only the packages 
 
 **Standard monthly packages.** A package grants X classes per month. There are standard packages for
 Recreational and for each Competitive level (Prelevel and 1-5). The admin creates, reads, updates, and deletes them (CRUD).
-Unused classes are **lost when the month closes** (no carry-over).
+Unused classes are **lost when the month closes** (no carry-over). The one exception is a personalized class that the academy cancels (ADR-0037, log L52).
+Today the app deactivates a package instead of deleting it: it is no longer offered, and who already has it keeps it.
 
 **Personalized classes (Personalizados).** Exclusive one-to-one classes between a coach and an athlete,
 with very specific goals, charged on top of the monthly base package.
 
 - An athlete can be billed any number of personalized classes per month.
 - Single personalized class price: initial value 45,000, configurable by the admin.
-- The admin can CRUD personalized-class bundles; larger bundles may have a better unit price.
+- The admin can CRUD personalized-class bundles; larger bundles may have a better unit price. A quantity with no bundle of exactly that size costs the unit price × quantity (ADR-0037, log L57).
+- **Not built yet:** the screen where the admin changes that price and its bundles. Today the app charges the initial value.
 
 **Prices.** The price is frozen on the charge at purchase time. Editing a package or price never changes past charges.
 
-## Open
-
-- ~~Currency assumed to be COP~~ — resolved: COP confirmed (ADR-0011, log L11).
+The currency is COP (ADR-0011, log L11).

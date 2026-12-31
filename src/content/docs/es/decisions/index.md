@@ -11,7 +11,8 @@ Cada decisión técnica tiene un Architecture Decision Record (ADR).
 
 - Nombre de archivo: `NNNN-titulo-corto.md` (con ceros a la izquierda, nunca se reutiliza).
 - Estado: `Propuesto`, `Aceptado`, `Reemplazado por ADR-NNNN` u `Obsoleto`.
-- Un ADR aceptado nunca se reescribe; un cambio crea un ADR nuevo que lo reemplaza.
+- Un ADR aceptado cambia solo con una entrada del [Registro de requerimientos](/es/log/), nombrada en el ADR junto a lo que cambió. Una decisión que se reemplaza completa crea un ADR nuevo que reemplaza al anterior.
+- Lo que un ADR decide y la app todavía no hace se marca "todavía sin construir".
 - Cada ADR nombra su topic key de Engram para mantener memoria y docs sincronizados.
 - Cada ADR existe en inglés (`decisions/`) y en español (`es/decisions/`), con el mismo nombre de archivo.
 
