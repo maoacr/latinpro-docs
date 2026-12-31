@@ -6,7 +6,7 @@ description: The database writes a notice for each change and reminder; everyone
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/notices-web-push
-- **Log**: L77, L78, L79, L90
+- **Log**: L77, L78, L79, L91
 
 ## Context
 
@@ -31,7 +31,7 @@ and anyone near a phone can read its locked screen.
 
 - Nobody is told of what she did herself.
 - A closure of several days is one notice with all its classes, not one per class.
-- **The last two wait 5 minutes** before they go to the phone, because an admin rarely changes one thing (L90). What changes meanwhile goes in the same notice, and what is undone leaves it. The notification center has it at once.
+- **The last two wait 5 minutes** before they go to the phone, because an admin rarely changes one thing (L91). What changes meanwhile goes in the same notice, and what is undone leaves it. The notification center has it at once.
 - **A requested document:** correcting its name tells nobody and corrects the notice already written. "Volver a pedir" tells only who has not delivered it, and nobody who was told of it in the last day. Who is registered or comes back later gets no old notice.
 - **A timetable:** the name, the levels and the coach of a group do not count, nor does a new group.
 - The admin chooses the three times of the reminders in "Configuración".
@@ -40,8 +40,8 @@ and anyone near a phone can read its locked screen.
 
 - **Phone:** enough to know what it is about without opening the app (L78). A group class has its group, day, hour, reason and whether it is made up; a closure of several days, its dates and groups; a personalized class, its day and hour, its reason when the academy cancels it and, for the athlete, the coach; a payment, its month.
 - **Reasons on the phone:** only the ones of the list of ADR-0038, the name of a holiday and the ones the app writes itself. Of a reason written by hand, the notice says that it is in the app (L79).
-- **A new timetable** has the group, its days and hours, and the ones before (L90).
-- **Never on the phone:** the name of a requested document, which the admin writes by hand (it says how many there are, L90), the name of an athlete, an amount, or the reason of a rejected receipt.
+- **A new timetable** has the group, its days and hours, and the ones before (L91).
+- **Never on the phone:** the name of a requested document, which the admin writes by hand (it says how many there are, L91), the name of an athlete, an amount, or the reason of a rejected receipt.
 - Days go with their date, because the notice can be read the day after. Only the reminder of a class of the same day says "hoy".
 - **Notification center:** everything, for her alone. The database gives each person only her own notices.
 - **History of the admin** ("Configuración › Recordatorios"): only the class and payment reminders, with how far each one got: "Enviado", "Solo en la app" (no phone turned on) or "No salió".

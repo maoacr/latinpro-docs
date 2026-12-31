@@ -6,7 +6,7 @@ description: La base de datos escribe un aviso por cada cambio y recordatorio; c
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/notices-web-push
-- **Log**: L77, L78, L79, L90
+- **Log**: L77, L78, L79, L91
 
 ## Contexto
 
@@ -31,7 +31,7 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 
 - A nadie se le avisa de lo que hizo ella misma.
 - Un cierre de varios días es un solo aviso con todas sus clases, no uno por clase.
-- **Los dos últimos esperan 5 minutos** antes de salir al celular, porque un admin casi nunca cambia una sola cosa (L90). Lo que cambie mientras tanto va en el mismo aviso, y lo que se deshace sale de él. El centro de notificaciones lo tiene de inmediato.
+- **Los dos últimos esperan 5 minutos** antes de salir al celular, porque un admin casi nunca cambia una sola cosa (L91). Lo que cambie mientras tanto va en el mismo aviso, y lo que se deshace sale de él. El centro de notificaciones lo tiene de inmediato.
 - **Un documento solicitado:** corregir su nombre no le avisa a nadie y corrige el aviso ya escrito. "Volver a pedir" solo le avisa a quien no lo ha entregado, y a nadie que ya recibió ese aviso en el último día. Quien se registra o vuelve después no recibe avisos viejos.
 - **Un horario:** no cuentan el nombre, los niveles ni el entrenador del grupo, y tampoco un grupo nuevo.
 - El admin elige los tres tiempos de los recordatorios en "Configuración".
@@ -40,8 +40,8 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 
 - **Celular:** lo necesario para saber de qué se trata sin abrir la app (L78). Una clase de grupo lleva su grupo, día, hora, motivo y si se repone; un cierre de varios días, sus fechas y grupos; una personalizada, su día y hora, su motivo cuando la cancela la academia y, para la deportista, el entrenador; un pago, su mes.
 - **Motivos en el celular:** solo los de la lista del ADR-0038, el nombre de un festivo y los que escribe la app misma. De un motivo escrito a mano, el aviso dice que está en la app (L79).
-- **Un horario nuevo** lleva el grupo, sus días y horas, y los de antes (L90).
-- **Nunca en el celular:** el nombre de un documento solicitado, que el admin escribe a mano (dice cuántos son, L90), el nombre de una deportista, un valor, ni el motivo de un comprobante rechazado.
+- **Un horario nuevo** lleva el grupo, sus días y horas, y los de antes (L91).
+- **Nunca en el celular:** el nombre de un documento solicitado, que el admin escribe a mano (dice cuántos son, L91), el nombre de una deportista, un valor, ni el motivo de un comprobante rechazado.
 - Los días van con su fecha, porque el aviso se puede leer al día siguiente. Solo el recordatorio de una clase del mismo día dice "hoy".
 - **Centro de notificaciones:** todo, solo para ella. La base de datos le entrega a cada persona únicamente sus avisos.
 - **Historial del admin** ("Configuración › Recordatorios"): solo los recordatorios de clase y de pago, con hasta dónde llegó cada uno: "Enviado", "Solo en la app" (sin celular activado) o "No salió".

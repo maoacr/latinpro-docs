@@ -6,7 +6,7 @@ description: A blocking modal collects versioned consent, given by the guardian 
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L22, L23, L24, L72, L83
+- **Log**: L22, L23, L24, L72, L83, L89
 
 ## Context
 
@@ -29,6 +29,7 @@ that authorization must come from their legal representative. Guardians have no 
 
 - **Minor by default (L24):** every athlete account is created as a minor unless the admin marks it as an adult at registration.
   The date of birth is collected later, in the personal data form (ADR-0022), not at registration. Coach accounts are adults.
+- **The guardian who accepted stays as accepted (log L89):** her name and relationship do not change in "Mi cuenta", only the mobile phone. How another guardian takes her place is an [open topic](/project/open-topics/).
 - Age-based tournament categories, if needed, are decided with the tournaments topic.
 - The legal texts must be reviewed by a lawyer; this ADR defines the mechanism, not the legal content. The app still holds a placeholder text, and production stays closed to the public until the reviewed one is published (log L62).
 - Publishing a new version has no admin screen yet.

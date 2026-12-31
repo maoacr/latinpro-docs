@@ -6,7 +6,7 @@ description: The admin decides which documents the academy asks of the athletes 
 - **Status**: Accepted, built
 - **Date**: 2026-12-27
 - **Engram**: latinpro/file-storage
-- **Log**: L39, L45, L46, L69, L87, L88, L90
+- **Log**: L39, L45, L46, L69, L87, L88, L90, L91
 
 ## Decision
 
@@ -26,14 +26,14 @@ description: The admin decides which documents the academy asks of the athletes 
 
 ## How it was built (logs L87 and L88)
 
-- **Where:** the athlete and the coach enter from "Mis documentos" in the user menu, and the athlete also from "Mi cuenta"; the admin, from the profile of the person, or from "Documentos" in the menu, which has the two lists and every delivered file, with a search by person, document and date; the coach reads the ones of her athlete in "Resumen".
+- **Where:** the athlete and the coach enter from "Documentos" in the main menu in every size, and from "Mis documentos" in the user menu and in "Mi cuenta", which says how many are missing (log L90); the admin, from the profile of the person, or from "Documentos" in the menu, which has the two lists and every delivered file, with a search by person, document and date; the coach reads the ones of her athlete in "Resumen".
 - **One file per document is a rule of the database** (`documents_one_per_request`), so two uploads at the same time cannot leave two. The second one asks whether to replace.
 - **Replacing never loses the previous file:** it is deleted only after the new one is saved.
 - **A name is not repeated** in a list, without looking at capitals. Correcting it changes it for everybody.
 - **"Dejar de pedir"** takes a document out of the pending ones. The files already delivered stay, visible for their owner and the admin with the mark "Ya no se pide", and they can be deleted but not replaced. "Volver a pedir" brings it back with its files. A requested document is never deleted.
 - **There are two states,** "Pendiente" and "Entregado". Nobody approves a document: an admin who does not accept a file deletes it, and it is pending again.
 - **The admin sees "Entregado por 12 de 40 deportistas"** in each document of the list, and what a person still owes in her profile. Only active people count.
-- **Whoever still has to deliver a document is told** when it is asked for, on the phone and in "Notificaciones" (ADR-0039, L90).
+- **Whoever still has to deliver a document is told** when it is asked for, on the phone and in "Notificaciones" (ADR-0039, L91).
 - **PDF or photo,** up to 10 MB before the server makes it lighter (ADR-0014). A document with two sides goes as one PDF, or as two documents of the list.
 - **"Subido por la academia"** marks what an admin uploaded. Its owner can delete it too, like any document of hers.
 - **Deleting many is all or nothing,** and says how many before the word "ELIMINAR". If the number changed meanwhile, nothing is deleted. That is why the artboard with a part left to retry is not used.

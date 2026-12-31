@@ -16,7 +16,7 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). It describes
 - Colombian Spanish, prices in COP (`$45.000`), dates `lunes 12 de enero`, times `4:00 p. m.`.
 - Login with **username**, never email. No form asks for an email.
 - Reminders only via **app push**; there is no WhatsApp option for reminders.
-- "Torneos" (Tournaments) always disabled as **"Próximamente"** (Coming soon).
+- "Torneos" (Tournaments) is not in the menu of the app until it exists (L90).
 
 ### Required states on every screen
 
@@ -51,8 +51,8 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). It describes
 
 1. **Signed-in app:** bottom bar on mobile; sidebar + header (name, role, user menu) on tablet and desktop.
 2. **Bottom bar by role:**
-   - Athlete: Inicio · Mis clases · Pagos · Mi plan · Torneos (Próximamente) — Home · My classes · Payments · My plan · Tournaments (Coming soon)
-   - Coach: Inicio · Asistencia · Deportistas · Agenda — Home · Attendance · Athletes · Schedule
+   - Athlete: Inicio · Mis clases · Pagos · Mi plan · Documentos — Home · My classes · Payments · My plan · Documents. Tournaments comes back when it exists (L90)
+   - Coach: Inicio · Asistencia · Deportistas · Agenda · Documentos — Home · Attendance · Athletes · Schedule · Documents (L90)
    - Admin: Inicio · Deportistas · Pagos · Horarios · Más — Home · Athletes · Payments · Timetables · More
 3. **"Más" (More; admin, mobile):** Entrenadores, Paquetes, Personalizados, Asistencia, Configuración (Coaches, Packages, Private classes, Attendance, Settings).
 4. **User menu:** name, role, "Mi cuenta" (My profile), "Cerrar sesión" (Sign out) → confirmation modal.
@@ -144,7 +144,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 **"Mi cuenta"** (My account) module (ADR-0035), the same for athlete, coach and admin:
 
-- **View and edit** own personal data by section (identity, contact, guardian and emergency for athletes, optional health), each with "Editar" in a sheet or form, "Guardar" and "Cancelar".
+- **View and edit** own personal data by section (identity, contact, guardian and emergency for athletes, optional health), each with its own form, "Guardar" and "Cancelar". What the academy registered is read-only, with "Cargado por el club"; ADR-0035 has who changes what (L89).
 - **Profile photo:** change (camera or gallery, crop) and remove (confirmation modal).
 - **Username and password:** shown read-only with the note "Tu usuario y contraseña los gestiona la academia" (ADR-0006, ADR-0007).
 - **Notifications:** permission status and "Activar".
@@ -164,7 +164,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 ### 5.1 Home
 
 - Today's classes (time, group, number of athletes) with a "Tomar asistencia" (Take attendance) button.
-- Private classes assigned today and upcoming.
+- Private classes assigned today and upcoming, and the cancelled ones with who cancelled them (ADR-0038, L90).
 - Empty: "No tienes clases hoy" (You have no classes today).
 
 ### 5.2 Take attendance
@@ -182,7 +182,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 5.5 My account
 
-Same module as 4.5 (no guardian or health sections). "Mis documentos" is the one of 4.6, with the list of the coaches (L88).
+Same module as 4.5, with names, document, mobile phone, photo and notices (L89), and the same card of "Mis documentos" as the athlete (L90). "Mis documentos" is the one of 4.6, with the list of the coaches (L88).
 
 ### 5.4 Schedule
 
@@ -254,7 +254,7 @@ Same module as 4.5 (no guardian or health sections). "Mis documentos" is the one
 
 ### 6.11 My account
 
-Same module as 4.5 (no guardian or health sections).
+Same module as 4.5, with names, document, mobile phone, photo and notices. The admin corrects her own names (L89).
 
 ### 6.10 Settings
 
