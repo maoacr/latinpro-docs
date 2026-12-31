@@ -67,9 +67,9 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 ## Resolved (log L80)
 
-- **A coach who leaves** ("Dar de baja") loses the access, her devices stop receiving notices and she leaves the list and every picker. Her history stays. The admin can bring her back: she keeps her username and her hours, and returns without groups.
+- **A coach who leaves** ("Dar de baja") loses the access, her devices stop receiving notices and she leaves the list and every picker. Her history stays, with the documents she delivered (log L88). The admin can bring her back: she keeps her username and her hours, and returns without groups.
 - **Her groups** go to another active coach in the same step (ADR-0010).
-- **Deleting a coach** ("Eliminar") is only for an account without history: no personalized class, also a cancelled one, no attendance she marked, and no groups. It deletes her sign-in, personal data, photo, hours and notices; the audit log keeps her name and username.
+- **Deleting a coach** ("Eliminar") is only for an account without history: no personalized class, also a cancelled one, no attendance she marked, and no groups. It deletes her sign-in, personal data, photo, documents, hours and notices; the audit log keeps her name and username.
 - Every one of these changes is audited with the admin who made it.
 
 ## Resolved (log L54)
@@ -98,4 +98,4 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 ## Open
 
-- Types of the documents an athlete uploads: closed by log L87, they have free names (ADR-0033).
+- Types of the documents an athlete uploads: closed by log L88, the admin decides them (ADR-0033).

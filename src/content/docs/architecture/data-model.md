@@ -17,7 +17,8 @@ The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | `personal_data`, `health_data` | Birth date, contact, address by parts, emergency contact, photo; health apart | Herself, admins, and the coaches of her groups | 0022, 0036 |
 | `guardians` | The guardians of an athlete | Herself and admins | 0022 |
 | `legal_documents`, `consents` | Versions of the terms and the policy, and each acceptance as evidence | The published version, everyone signed in; the acceptances, herself and admins | 0021 |
-| `athlete_documents` | Name, size and file of each document of an athlete, and who uploaded it | Herself, admins, and the coaches of her groups; none once she is retired, because they are deleted | 0033 |
+| `requested_documents` | What the academy asks of the athletes and of the coaches, and whether it still asks it | Whoever is signed in | 0033 |
+| `documents` | File, size and date of what a person delivered for each requested document, and who uploaded it | Herself and admins; the ones of an athlete, also the coaches of her groups. Retiring an athlete deletes them | 0033 |
 | `login_attempts` | Attempts to sign in, for the lockout; the failures before a corrected document are marked and stop counting | Only the server | 0007 |
 
 ## Training
@@ -73,7 +74,7 @@ The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 - One active package per discipline, modality, level and number of classes.
 - A personalized class never overlaps another one of the same coach or of the same athlete, even if two people book at the same second (ADR-0038).
 - One mark per athlete and class (ADR-0013), and one notice per person and event (ADR-0039).
-- Two documents of one athlete never share a name (ADR-0033).
+- One file per person and requested document, and no repeated name in a list (ADR-0033).
 - At least one active Bre-B key (ADR-0034).
 - The acceptances, the payment events, the credit ledger, the corrections of a charge and the audit log only grow.
 

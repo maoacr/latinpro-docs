@@ -37,6 +37,7 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 
 - [ ] Si Recreativo sigue como un solo grupo sin niveles, o también se divide en niveles 2 a 5 (ADR-0009, L65).
 - [ ] Si el admin puede asignarle un paquete a una deportista; hoy solo lo elige ella, y el admin lo ve (ADR-0013, L73).
+- [ ] Cuánto tiempo se conservan los documentos de un entrenador que se fue; hoy, hasta que un admin los borre (ADR-0014, ADR-0033, L88).
 - [ ] Si se suben los 10 MB de un documento: un escaneo de varias páginas en la mejor calidad de un celular puede pesar más, y se rechaza aunque quedaría guardado en menos de 2 MB (ADR-0014, ADR-0033, L87).
 - [ ] Si nivel 1 novato y avanzado comparten paquetes y precios; hoy sí (ADR-0009, L65).
 - [ ] Si porras sale en la fase 1 con sus propios paquetes; la app ya lo permite (ADR-0008, ADR-0023, L65).

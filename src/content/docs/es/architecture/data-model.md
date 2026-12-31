@@ -17,7 +17,8 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `personal_data`, `health_data` | Fecha de nacimiento, contacto, dirección por partes, contacto de emergencia, foto; la salud aparte | Ella, los admins y los entrenadores de sus grupos | 0022, 0036 |
 | `guardians` | Los acudientes de una deportista | Ella y los admins | 0022 |
 | `legal_documents`, `consents` | Versiones de los términos y la política, y cada aceptación como evidencia | La versión publicada, quien haya ingresado; las aceptaciones, ella y los admins | 0021 |
-| `athlete_documents` | Nombre, tamaño y archivo de cada documento de una deportista, y quién lo subió | Ella, los admins y los entrenadores de sus grupos; ninguno cuando se retira, porque se borran | 0033 |
+| `requested_documents` | Lo que la academia pide a las deportistas y a los entrenadores, y si todavía lo pide | Quien haya ingresado | 0033 |
+| `documents` | Archivo, tamaño y fecha de lo que entregó una persona para cada documento solicitado, y quién lo subió | Ella y los admins; los de una deportista, también los entrenadores de sus grupos. Retirar a una deportista los borra | 0033 |
 | `login_attempts` | Intentos de ingreso, para el bloqueo; los fallos de antes de corregir un documento quedan marcados y dejan de contar | Solo el servidor | 0007 |
 
 ## Entrenamiento
@@ -73,7 +74,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 - Un paquete activo por disciplina, modalidad, nivel y cantidad de clases.
 - Una personalizada nunca se cruza con otra del mismo entrenador ni de la misma deportista, aunque dos personas agenden en el mismo segundo (ADR-0038).
 - Una marca por deportista y clase (ADR-0013), y un aviso por persona y suceso (ADR-0039).
-- Dos documentos de una deportista nunca comparten nombre (ADR-0033).
+- Un archivo por persona y documento solicitado, y ningún nombre repetido en una lista (ADR-0033).
 - Al menos una llave Bre-B activa (ADR-0034).
 - Las aceptaciones, los sucesos de un pago, el libro de créditos, las correcciones de un cobro y la auditoría solo crecen.
 
