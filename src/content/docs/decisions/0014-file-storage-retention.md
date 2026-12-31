@@ -6,7 +6,7 @@ description: Files live in a private Supabase Storage bucket, are compressed bef
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66
+- **Log**: L15, L16, L45, L46, L57, L66, L87
 
 ## Context
 
@@ -23,8 +23,20 @@ through short-lived signed URLs.
 
 - Images are compressed in the browser before upload: converted to WebP, resized to a maximum dimension,
   and stripped of EXIF metadata (including GPS location).
-- PDFs get a maximum size and a light server-side optimization.
+- PDFs get a maximum size and a light server-side optimization (below).
 - The server validates real file type and size on every upload.
+
+**Lighter PDFs (log L87).** The weight of a PDF is almost always the photos of a scan. The server rewrites only those images: at most
+2200 pixels on the long side (about 190 dots per inch on a letter page) and JPEG of quality 70. Text, fonts and drawings stay as they are.
+
+- Measured with invented files: a scan of 3 pages from a phone goes from 11.4 MB to 0.8 MB, one from an office scanner from 1.8 MB to 0.2 MB, and one of digital text stays at a few KB. Text of 7 points reads the same.
+- The original is kept when it cannot get at least 5 % lighter, and when touching it could damage it: with a password, with a digital signature, damaged, or with colors for a printing press.
+- The same step takes the **PDF receipts**. If it fails, the receipt is submitted as it came: weight never stops a payment.
+- Images are not converted again on the server: they arrive as WebP, or as JPEG from an iPhone.
+
+**Path of a document (log L87).** A function of Vercel takes less than a document can weigh, so the browser leaves the file in the private
+bucket `document-inbox`, where nobody reads. The server takes it from there, checks its real content, makes it lighter and keeps it in the private bucket
+`documents`, where no browser writes. A file opens only while its row exists and only for whoever can read that row, with links of 60 seconds.
 
 **Retention.**
 
@@ -42,5 +54,6 @@ Deleting a receipt file never deletes the payment record (amount, period, status
 ## Consequences
 
 - A scheduled job deletes expired files and records each deletion. It is **not built yet**: the app already saves when each receipt expires, and the first ones do so 12 months after they were uploaded.
-- A retired athlete who returns must upload her documents again. The documents module is not built yet (ADR-0033).
-- Size limits: receipts 5 MB and documents 10 MB (settings, log L57).
+- A retired athlete who returns must upload her documents again (ADR-0033).
+- The hourly job `document-cleanup` deletes the files that no document uses: an upload left halfway, or a deletion that did not reach the file (ADR-0028).
+- Size limits: receipts 5 MB and documents 10 MB (settings, log L57). They count before the optimization, because the file has to travel.

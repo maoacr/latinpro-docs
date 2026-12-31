@@ -17,6 +17,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `personal_data`, `health_data` | Fecha de nacimiento, contacto, dirección por partes, contacto de emergencia, foto; la salud aparte | Ella, los admins y los entrenadores de sus grupos | 0022, 0036 |
 | `guardians` | Los acudientes de una deportista | Ella y los admins | 0022 |
 | `legal_documents`, `consents` | Versiones de los términos y la política, y cada aceptación como evidencia | La versión publicada, quien haya ingresado; las aceptaciones, ella y los admins | 0021 |
+| `athlete_documents` | Nombre, tamaño y archivo de cada documento de una deportista, y quién lo subió | Ella, los admins y los entrenadores de sus grupos; ninguno cuando se retira, porque se borran | 0033 |
 | `login_attempts` | Intentos de ingreso, para el bloqueo; los fallos de antes de corregir un documento quedan marcados y dejan de contar | Solo el servidor | 0007 |
 
 ## Entrenamiento
@@ -61,7 +62,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 
 ## Cómo se escriben
 
-- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia y la baja de un entrenador.
+- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos y la baja de un entrenador.
 - **Por su dueña o un admin**, con RLS: datos personales y de salud, acudientes, aceptaciones, paquetes, inscripciones, llaves Bre-B y configuraciones.
 - **Por la misma base:** los avisos y casi toda la auditoría los escriben triggers, en la misma transacción del cambio.
 - Los precios y los nombres se copian donde importa el historial: un cobro conserva su precio, y la asistencia, el nombre de un grupo borrado.
@@ -72,9 +73,10 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 - Un paquete activo por disciplina, modalidad, nivel y cantidad de clases.
 - Una personalizada nunca se cruza con otra del mismo entrenador ni de la misma deportista, aunque dos personas agenden en el mismo segundo (ADR-0038).
 - Una marca por deportista y clase (ADR-0013), y un aviso por persona y suceso (ADR-0039).
+- Dos documentos de una deportista nunca comparten nombre (ADR-0033).
 - Al menos una llave Bre-B activa (ADR-0034).
 - Las aceptaciones, los sucesos de un pago, el libro de créditos, las correcciones de un cobro y la auditoría solo crecen.
 
 ## Todavía fuera de la base
 
-- Los documentos de las deportistas (ADR-0033) y todo lo de la fase 2.
+- Todo lo de la fase 2.

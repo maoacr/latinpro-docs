@@ -767,3 +767,18 @@ The owner answered:
 
 - Recorded in ADR-0006, ADR-0007, ADR-0015 and ADR-0036. It closes the open topic of L66 and L83, except for the document of an admin.
 - **Not in the owner's words, decided by the team:** the username never changes; with a new number her open sessions end and a locked account opens; with only a new type (RC to TI) nothing changes for her; the document of a retired athlete or coach can be corrected too; the audit keeps no number.
+
+## L87 — 2026-12-31 — Documents of the athletes, and the weight of every upload
+
+The team proposed the next module, "Documentos", with free names and without a list of types, and asked "¿Empiezo ahora con Documentos, revisando
+primero si "Nueva deportista" se abre con la credencial anterior?". The owner answered:
+
+> Sí, empieza
+
+And added:
+
+> Recuerda que hay que optimizar el peso de todos los documentos que se suben
+
+- Recorded in ADR-0033, ADR-0014, ADR-0028 and ADR-0036. It closes the open topic of the types.
+- **The credentials card did stay:** opening "Nueva deportista" or "Nuevo entrenador" for the second time showed the card of the person registered before. Now both open empty. The page only kept it on the device of the same admin.
+- **Not in the owner's words, decided by the team:** a name in use asks before replacing; photos are accepted besides PDF; the coach sees them in "Resumen"; the athlete enters from "Mi cuenta" and can delete also what the academy uploaded for her; deleting many is all or nothing; the PDF receipts get lighter with the same step; and the limits of L57 stay, counted before the optimization.

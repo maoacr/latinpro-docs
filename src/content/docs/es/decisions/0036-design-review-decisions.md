@@ -63,7 +63,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - **Asistencia**: un entrenador lee solo las clases de los grupos que tiene a cargo, y nunca cuántas clases paga la deportista. Las corrige en "Asistencia", dentro de su plazo (ADR-0013).
 - **La deportista de otro entrenador** muestra la misma "Página no encontrada" que una que no existe. El artboard "salud restringida", con "Solicitar acceso", no se usa: un entrenador sin permiso no es su entrenador.
 - **Los datos de salud quedan fuera** de la copia que abre sin señal (ADR-0027), de la caché del navegador, de las direcciones y de los registros del servidor. Sin señal, el contacto de emergencia no se puede leer.
-- No se muestran, siguen abiertos: su foto y su número de documento. Sus documentos llegan con su módulo.
+- No se muestran, siguen abiertos: su foto y su número de documento. Sus documentos se leen en "Resumen" (ADR-0033, log L87).
 
 ## Resuelto (log L80)
 
@@ -98,4 +98,4 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 
 ## Pendientes
 
-- Tipos de los documentos que se suben (ADR-0033): la propuesta es documentos con nombre libre (sin lista predefinida), salvo que el dueño defina tipos.
+- Tipos de los documentos que se suben: lo cierra el log L87, tienen nombre libre (ADR-0033).

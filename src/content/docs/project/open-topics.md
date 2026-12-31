@@ -37,7 +37,7 @@ Production works and stays closed until these are settled (L62).
 
 - [ ] Whether Recreational stays a single group without levels, or is also split into levels 2 to 5 (ADR-0009, L65).
 - [ ] Whether the admin can assign a package to an athlete; today only she chooses it, and the admin sees it (ADR-0013, L73).
-- [ ] Types of the documents an athlete uploads; the proposal is free names, without a list (ADR-0033, ADR-0036).
+- [ ] Whether to raise the 10 MB of a document: a scan of several pages in the best quality of a phone can weigh more, and is refused although it would be stored in less than 2 MB (ADR-0014, ADR-0033, L87).
 - [ ] Whether level 1 novice and advanced share packages and prices; today they do (ADR-0009, L65).
 - [ ] Whether cheerleading launches in phase 1 with its own packages; the app already allows it (ADR-0008, ADR-0023, L65).
 - [ ] Coach profile screen for the admin: it has no design yet (ADR-0030, L63).

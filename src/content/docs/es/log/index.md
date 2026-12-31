@@ -767,3 +767,18 @@ El dueño respondió:
 
 - Queda en los ADR-0006, ADR-0007, ADR-0015 y ADR-0036. Cierra el tema abierto de L66 y L83, salvo el documento de un admin.
 - **No está en palabras del dueño, lo decidió el equipo:** el usuario nunca cambia; con un número nuevo se cierran sus sesiones abiertas y se abre una cuenta bloqueada; si solo cambia el tipo (de RC a TI), para ella nada cambia; también se corrige el documento de una deportista o un entrenador dados de baja; la auditoría no guarda ningún número.
+
+## L87 — 2026-12-31 — Documentos de las deportistas, y el peso de todo lo que se sube
+
+El equipo propuso el siguiente módulo, "Documentos", con nombre libre y sin lista de tipos, y preguntó "¿Empiezo ahora con Documentos, revisando
+primero si "Nueva deportista" se abre con la credencial anterior?". El dueño respondió:
+
+> Sí, empieza
+
+Y agregó:
+
+> Recuerda que hay que optimizar el peso de todos los documentos que se suben
+
+- Queda en los ADR-0033, ADR-0014, ADR-0028 y ADR-0036. Cierra el tema abierto de los tipos.
+- **La tarjeta de credenciales sí se quedaba:** abrir "Nueva deportista" o "Nuevo entrenador" por segunda vez mostraba la tarjeta de la persona registrada antes. Ahora los dos abren vacíos. La página solo la guardaba en el dispositivo del mismo admin.
+- **No está en palabras del dueño, lo decidió el equipo:** un nombre ya usado pregunta antes de reemplazar; se aceptan fotos además de PDF; la entrenadora los ve en "Resumen"; la deportista entra desde "Mi cuenta" y puede eliminar también lo que la academia subió por ella; borrar muchos es todo o nada; los comprobantes en PDF se aligeran con el mismo paso; y los límites de L57 siguen, contados antes de la optimización.

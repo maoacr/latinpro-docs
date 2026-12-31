@@ -152,10 +152,10 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 4.6 Documents (ADR-0033)
 
-- **"Documentos"** section of the profile: list of documents (name, type, upload date, size) with "Ver" (View).
-- **Upload document:** pick a PDF or photo → preview → compression → progress → success "Documento subido" (Document uploaded).
+- **"Documentos"** section of the profile: list of documents (free name, PDF or photo, upload date, size) with "Ver" (View).
+- **Upload document:** pick a PDF or photo → name → compression → progress → success "Documento subido" (Document uploaded).
   - Errors: unsupported format, file too large, upload failed ("Reintentar"), offline.
-  - "¿Reemplazar documento?" (Replace document?) modal when one of the same type already exists.
+  - "¿Reemplazar documento?" (Replace document?) modal when one with the same name already exists.
 - **Delete own document** (ADR-0036): confirmation modal ("¿Eliminar documento?" — Delete document?) → success toast "Documento eliminado" (Document deleted); error with "Reintentar".
 - Empty: "Aún no subiste documentos" with "Subir documento".
 
@@ -244,8 +244,8 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 6.8 All athletes' documents
 
-- Global documents view with filters (athlete, type, date).
-- **Delete all documents of all athletes:** destructive modal showing the count ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") and asking to type "ELIMINAR"; progress and result (success, partial error with details).
+- Global documents view with a search (athlete or name) and the date.
+- **Delete all documents of all athletes:** destructive modal showing the count ("Se eliminarán 128 documentos de 42 deportistas. No se puede deshacer.") and asking to type "ELIMINAR"; result (all or nothing, ADR-0033).
 
 ### 6.9 Attendance
 
@@ -303,4 +303,4 @@ Admin-configurable parameters (ADR-0036; business values are settings, not code)
 
 ## To define before designing
 
-- **Uploaded document types**: proposal, free-named documents with no predefined list (ADR-0036). Who uploads them is defined (ADR-0033); the athlete can delete her own (ADR-0036).
+- **Uploaded document types**: closed, free-named documents with no predefined list (ADR-0033, L87). Who uploads them is defined (ADR-0033); the athlete can delete her own (ADR-0036).

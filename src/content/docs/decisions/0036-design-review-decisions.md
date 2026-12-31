@@ -63,7 +63,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **Attendance**: a coach reads only the classes of the groups she leads, and never how many classes the athlete pays. She corrects them in "Asistencia", within her days (ADR-0013).
 - **Another coach's athlete** gives the same "Página no encontrada" as one that does not exist. The artboard "salud restringida", with "Solicitar acceso", is not used: a coach without permission is not her coach.
 - **Health data stays out** of the copy that opens without signal (ADR-0027), of the browser cache, of the addresses and of the logs. Without signal, the emergency contact cannot be read.
-- Not shown, still open: her photo and her document number. Her documents come with their module.
+- Not shown, still open: her photo and her document number. Her documents are read in "Resumen" (ADR-0033, log L87).
 
 ## Resolved (log L80)
 
@@ -98,4 +98,4 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 ## Open
 
-- Types of the documents an athlete uploads (ADR-0033): proposal is free-named documents (no predefined list) unless the owner defines types.
+- Types of the documents an athlete uploads: closed by log L87, they have free names (ADR-0033).

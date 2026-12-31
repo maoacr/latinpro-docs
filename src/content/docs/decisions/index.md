@@ -69,7 +69,7 @@ description: One-line summary.
 | [0030](/decisions/0030-claude-design-system/) | Design system from Claude Design | Accepted |
 | [0031](/decisions/0031-design-system-adjustments/) | Design system tokens and adjustments | Accepted |
 | [0032](/decisions/0032-supabase-ipv4/) | Supabase connections over IPv4 | Accepted |
-| [0033](/decisions/0033-athlete-documents/) | Athlete documents module | Accepted (types pending) |
+| [0033](/decisions/0033-athlete-documents/) | Athlete documents module | Accepted |
 | [0034](/decisions/0034-bre-b-transfer-key/) | Bre-B transfer key | Accepted |
 | [0035](/decisions/0035-my-account-module/) | "My account" module for every role | Accepted |
 | [0036](/decisions/0036-design-review-decisions/) | Decisions from the management design review | Accepted |
