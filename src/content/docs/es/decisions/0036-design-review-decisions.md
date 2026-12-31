@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L67, L69, L80
+- **Log**: L45, L46, L67, L69, L80, L82
 
 ## Contexto
 
@@ -43,6 +43,16 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - "Aplica desde" no puede ser anterior a la fecha de alta de la deportista.
 - El admin puede cancelar un cambio "Programado" desde el historial de nivel (con confirmación; auditado).
 - Desactivar entrenadores y admins también pide un motivo de la misma lista.
+
+## Resuelto (log L82)
+
+- **"Deportistas" del entrenador** está pensada para un accidente: desde la lista, un toque llama al contacto de emergencia y una marca dice que hay una alerta de salud. La lista nunca dice cuál; la ficha sí.
+- **Una alerta** es una alergia, una condición o una medicación que diga algo distinto de "ninguna" o parecido. Ante la duda, alerta. De una deportista que dejó vacío el paso de salud se dice que no respondió, no que no tiene nada.
+- **La ficha** tiene primero el contacto de emergencia, luego la salud (con la EPS y el tipo de sangre), sus grupos con ese entrenador, la asistencia del mes y sus datos de contacto.
+- **Asistencia**: un entrenador lee solo las clases de los grupos que tiene a cargo, y nunca cuántas clases paga la deportista. Las corrige en "Asistencia", dentro de su plazo (ADR-0013).
+- **La deportista de otro entrenador** muestra la misma "Página no encontrada" que una que no existe. El artboard "salud restringida", con "Solicitar acceso", no se usa: un entrenador sin permiso no es su entrenador.
+- **Los datos de salud quedan fuera** de la copia que abre sin señal (ADR-0027), de la caché del navegador, de las direcciones y de los registros del servidor. Sin señal, el contacto de emergencia no se puede leer.
+- No se muestran, siguen abiertos: su foto y su número de documento. Sus documentos llegan con su módulo.
 
 ## Resuelto (log L80)
 

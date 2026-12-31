@@ -176,8 +176,8 @@ Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 
 ### 5.3 Mis deportistas
 
-- Lista con búsqueda; ficha con datos, plan, asistencia.
-- Sección de salud visible solo con permiso; para quien no lo tiene: "Información restringida".
+- Lista con búsqueda y filtro por nivel, llamada al contacto de emergencia y la marca de una alerta de salud; ficha con emergencia, salud, grupos, asistencia y contacto (ADR-0036, L82).
+- La salud la ve solo el entrenador de uno de sus grupos ese día; para cualquier otro, la deportista no existe.
 
 ### 5.5 Mi cuenta
 

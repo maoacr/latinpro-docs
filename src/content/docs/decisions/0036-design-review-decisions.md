@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L67, L69, L80
+- **Log**: L45, L46, L67, L69, L80, L82
 
 ## Context
 
@@ -43,6 +43,16 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - "Aplica desde" cannot be earlier than the athlete's registration date.
 - The admin can cancel a "Programado" change from the level history (with confirmation; audited).
 - Deactivating coaches and admins also requires a reason from the same list.
+
+## Resolved (log L82)
+
+- **"Deportistas" of the coach** is made for an accident: from the list, one tap calls the emergency contact, and a mark says that there is a health alert. The list never says which one; the profile does.
+- **An alert** is an allergy, a condition or a medication that says something other than "ninguna" or similar. In doubt, it alerts. An athlete who left the health step empty shows that she did not answer, not that she has nothing.
+- **The profile** has the emergency contact first, then health (with the insurer and the blood type), her groups with that coach, the attendance of the month and her contact data.
+- **Attendance**: a coach reads only the classes of the groups she leads, and never how many classes the athlete pays. She corrects them in "Asistencia", within her days (ADR-0013).
+- **Another coach's athlete** gives the same "Página no encontrada" as one that does not exist. The artboard "salud restringida", with "Solicitar acceso", is not used: a coach without permission is not her coach.
+- **Health data stays out** of the copy that opens without signal (ADR-0027), of the browser cache, of the addresses and of the logs. Without signal, the emergency contact cannot be read.
+- Not shown, still open: her photo and her document number. Her documents come with their module.
 
 ## Resolved (log L80)
 

@@ -176,8 +176,8 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 5.3 My athletes
 
-- List with search; profile with data, plan, attendance.
-- Health section visible only with permission; for those without it: "Información restringida" (Restricted information).
+- List with search and level filter, a call to the emergency contact and the mark of a health alert; profile with emergency, health, groups, attendance and contact (ADR-0036, L82).
+- Health is visible only to the coach of one of her groups that day; for any other coach the athlete does not exist.
 
 ### 5.5 My account
 
