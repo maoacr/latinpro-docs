@@ -660,3 +660,17 @@ The app already wrote everything but the reason, so the team read it as the reas
 The owner was told how it works, with the new coach of each group chosen in the same step. Asked "¿Llevo la baja y eliminación de entrenadores a producción?", the owner answered:
 
 > si
+
+## L81 — 2026-12-30 — Coaches follow the hours of the academy
+
+> ok, sigamos trabajando. Resulta que en el tema de los horarios de los entrenadores veo yo que hay que cargar los horarios de cada entrenador y no me gusta esto porque me parece que es duplicar trabajos. ¿Por qué? Porque al crear un entrenador, por defecto se le habilitan los slots de 1 hora durante la jornada completa de las horas de servicio de la academia de gimnasia. Entonces, estos horarios van muy conectados porque si hay un día donde la academia por alguna razón no abre todo el día o mediodía o algunas horas, entonces ningún profesor tendrá disponibilidad en esas horas. Entonces, el horario completo del entrenador por defecto es toda la jornada laboral del horario de la academia, para que no me hagas volver a configurar estas horas.
+
+- Every coach has all the hours of the academy, from the moment she is created. They are read each time, not copied, so closing a day or some hours closes them for every coach. It replaces the part of L74 where the admin set the hours of each coach.
+- Coaches who existed without hours follow the academy too. The ones who had hours of their own keep them.
+- Recorded in ADR-0038.
+- **Not in the owner's words, decided by the team:** the admin can still give a coach hours of her own, because in L74 some work only certain days and hours; and can say that a coach takes no personalized classes, because having no hours no longer means that.
+- There was no artboard: the screen of the coach's hours reuses its own parts, with a list on top to choose.
+
+Asked whether to publish it, with every coach without hours of her own available the whole day, the owner answered:
+
+> Sí, hasta producción
