@@ -700,6 +700,22 @@ Asked "¿Publico el registro civil en producción, con su migración, después d
 
 > si, Deploy Registro civil
 
+## L84 — 2026-12-30 — A group with several levels
+
+> Hablemos de algo importante y son los grupos de entrenamiento. Resulta que en este momento, cada vez que yo creo un grupo de entrenamiento, tengo que asignarle un nivel al que corresponde ese grupo. Por ende, yo tengo que duplicar los mismos horarios por cada nivel. Y lo que quiero es más bien poder agregarle a un grupo múltiples niveles y no solamente un nivel, para que exactamente de la misma forma los estudiantes puedan ver los horarios y comprar los paquetes de esos niveles correspondientes, pero desde la configuración no tengo que crear los mismos grupos varias veces solamente para cambiarles el nivel. ¿Me entiendes?
+
+- Recorded in ADR-0009 and ADR-0010. Replaces the part of L63 where a group had one modality and one level.
+- **Not in the owner's words, decided by the team:** Recreational can be mixed with levels; the athlete keeps one level per modality; a level cannot be taken away while active athletes who need it are in the group; repeated groups are not merged automatically.
+- The "grupo nuevo" artboard asks for no levels. The first version marked them with buttons like the ones of "Días". Asked whether to publish it, the owner answered:
+
+> La lógica la veo correcta, lo único es que la UI no me gusta mucho. Yo preferiría que fuera algún tipo de labels o etiquetas que se pudieran agregar desde un campo sencillo y que también tuvieran la X para quitarlas en caso de que sean agregadas por error. Algo mucho más sencillo, más pequeño también, porque en tablet y desktop siento que ocupan muchísimo espacio esos botones.
+
+- The levels are now small tags inside one field, as wide as the others: a menu adds them and each one has an X.
+
+Asked again "¿Publico los grupos con varios niveles en producción, con su migración, si todas las pruebas pasan?", the owner answered:
+
+> Publicar
+
 ## L85 — 2026-12-30 — Everything up to date, and answers that were not written down
 
 The owner asked:

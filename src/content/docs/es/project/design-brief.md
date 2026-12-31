@@ -220,7 +220,7 @@ Mismo módulo que 4.5 (sin acudiente ni salud).
 
 ### 6.5 Grupos y horarios
 
-- Grupos por disciplina, modalidad y nivel; días y horas; entrenador.
+- Grupos por disciplina, con uno o más niveles (ADR-0010, L84); días y horas; entrenador.
 - **Vista semanal** de todos los grupos y personalizadas, con cierres, clases canceladas y reposiciones, semana por semana (L76).
 - Casos: varios grupos a la misma hora en una sola tarjeta, sin advertencia de choque (L65), grupo sin entrenador, borrar grupo con deportistas (modal), éxito.
 - **Horario de la academia (ADR-0038):** semana habitual con varias franjas por día, cierres y horas extra por fecha, próximos festivos para cerrar o no, y clases por reponer. Cada entrenador sigue estas horas por defecto (L81): su pantalla las muestra, y el admin le puede dar horas propias o sacarlo de las personalizadas.

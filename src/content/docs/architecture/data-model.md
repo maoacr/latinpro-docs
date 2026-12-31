@@ -24,8 +24,8 @@ The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | Table | What it keeps | Who reads it | ADR |
 | --- | --- | --- | --- |
 | `disciplines` | Artistic gymnastics and Porras; the second has no levels | Everyone signed in | 0008 |
-| `enrollments`, `enrollment_level_history` | Discipline, modality and level of an athlete, and every change with the date it applies from | Herself, admins and coaches | 0009, 0036 |
-| `groups`, `schedules` | A group with its coach, and its weekly classes | Admins, its coach, and the athletes of that level | 0010 |
+| `enrollments`, `enrollment_level_history` | Discipline, modality and level of an athlete, and every change with the date it applies from | Herself, admins, and the coaches of her groups | 0009, 0036 |
+| `groups`, `schedules` | A group with its levels and its coach, and its weekly classes | Admins, its coach, and the athletes of any of its levels | 0010 |
 | `athlete_group_memberships` | In which group each athlete is, from when and until when | Herself, admins and the coach of the group | 0037 |
 
 ## Plans and payments

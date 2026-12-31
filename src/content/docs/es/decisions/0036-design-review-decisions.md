@@ -82,7 +82,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 
 ## Resuelto (log L49)
 
-- Puede haber varios grupos con la misma disciplina, modalidad y nivel (distintas entrenadoras o días); todo es configurable por el admin.
+- Puede haber varios grupos con la misma disciplina y nivel (distintas entrenadoras o días), y un grupo puede tener varios niveles (ADR-0010, L84); todo es configurable por el admin.
 - Valores iniciales de recordatorios de pago: cada 2 días a las 9:00 desde el día 6 (configurables por el admin).
 
 ## Resuelto (log L46)

@@ -700,6 +700,22 @@ El dueño respondió a "¿Publico el registro civil en producción, con su migra
 
 > si, Deploy Registro civil
 
+## L84 — 2026-12-30 — Un grupo con varios niveles
+
+> Hablemos de algo importante y son los grupos de entrenamiento. Resulta que en este momento, cada vez que yo creo un grupo de entrenamiento, tengo que asignarle un nivel al que corresponde ese grupo. Por ende, yo tengo que duplicar los mismos horarios por cada nivel. Y lo que quiero es más bien poder agregarle a un grupo múltiples niveles y no solamente un nivel, para que exactamente de la misma forma los estudiantes puedan ver los horarios y comprar los paquetes de esos niveles correspondientes, pero desde la configuración no tengo que crear los mismos grupos varias veces solamente para cambiarles el nivel. ¿Me entiendes?
+
+- Queda en el ADR-0009 y el ADR-0010. Reemplaza la parte de L63 en la que un grupo tenía una modalidad y un nivel.
+- **Fuera de las palabras del dueño, decidido por el equipo:** Recreativo se puede mezclar con niveles; la deportista conserva un solo nivel por modalidad; un nivel no se puede quitar mientras haya deportistas activas que lo necesiten en el grupo; los grupos repetidos no se unen solos.
+- El artboard "grupo nuevo" no pide niveles. La primera versión los marcaba con botones como los de "Días". Ante la pregunta de publicarla, el dueño respondió:
+
+> La lógica la veo correcta, lo único es que la UI no me gusta mucho. Yo preferiría que fuera algún tipo de labels o etiquetas que se pudieran agregar desde un campo sencillo y que también tuvieran la X para quitarlas en caso de que sean agregadas por error. Algo mucho más sencillo, más pequeño también, porque en tablet y desktop siento que ocupan muchísimo espacio esos botones.
+
+- Los niveles ahora son etiquetas pequeñas dentro de un solo campo, del ancho de los demás: un menú las agrega y cada una tiene una X.
+
+El dueño respondió de nuevo a "¿Publico los grupos con varios niveles en producción, con su migración, si todas las pruebas pasan?":
+
+> Publicar
+
 ## L85 — 2026-12-30 — Todo al día, y respuestas que no estaban escritas
 
 El dueño pidió:

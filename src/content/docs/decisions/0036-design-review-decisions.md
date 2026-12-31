@@ -82,7 +82,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 
 ## Resolved (log L49)
 
-- Several groups may share the same discipline, modality and level (different coaches or days); everything is configurable by the admin.
+- Several groups may share the same discipline and level (different coaches or days), and a group can have several levels (ADR-0010, L84); everything is configurable by the admin.
 - Payment reminder defaults: every 2 days at 9:00 from day 6 (admin-configurable).
 
 ## Resolved (log L46)
