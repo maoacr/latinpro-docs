@@ -633,3 +633,14 @@ El dueño activó los avisos en producción, le llegó uno real y escribió:
 
 - Queda en el ADR-0039. Reemplaza la parte de L77 que dejaba los grupos y los motivos fuera del celular.
 - **Fuera de las palabras del dueño, decidido por el equipo:** qué datos van en el celular y cuáles no. El nombre de una deportista, los valores y los motivos que son solo de ella se quedan dentro de la app, porque muchas deportistas son menores y cualquiera puede leer una pantalla bloqueada. Por lo mismo, los campos del motivo de una clase de grupo piden no poner nombres ni datos de salud.
+
+## L79 — 2026-12-30 — Los motivos salen de una lista
+
+Después de aprobar los avisos de L78, el dueño preguntó:
+
+> Y estos mensajes no puedes crearlos tú o predefinirlos tú mejor?
+
+La app ya escribía todo menos el motivo, así que el equipo lo entendió como el motivo.
+
+- Queda en el ADR-0038 y en el ADR-0039. Reemplaza la parte de L78 que pedía no poner nombres ni datos de salud en el motivo: con una lista no hay nada que escribir.
+- **Fuera de las palabras del dueño, decidido por el equipo:** los nombres de la lista, que "Otro motivo" permita un detalle, y que ni un detalle ni un motivo de antes lleguen al celular.
