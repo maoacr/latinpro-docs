@@ -74,3 +74,4 @@ description: Resumen de una línea.
 | [0036](/es/decisions/0036-design-review-decisions/) | Decisiones de la revisión del diseño de gestión | Aceptado |
 | [0037](/es/decisions/0037-manual-payments-credits-charge/) | Pagos manuales, créditos de personalizados y cobro mensual | Aceptado |
 | [0038](/es/decisions/0038-hours-closures-personalized-booking/) | Horario de la academia, cierres y reserva de personalizadas | Aceptado |
+| [0039](/es/decisions/0039-notices-and-web-push/) | Avisos y Web Push | Aceptado |

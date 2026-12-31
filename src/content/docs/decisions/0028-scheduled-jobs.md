@@ -27,3 +27,4 @@ description: Supabase pg_cron runs hourly jobs that call protected Next.js route
 ## Implementation (L56)
 
 - pg_cron is enabled by migration (`20261228220000_level_history_followups.sql`). First job: `apply-scheduled-level-changes`, schedule `1 5 * * *` UTC (00:01 America/Bogota), executable only by `service_role`. Verified on latin-dev.
+- The notices use a job of every minute, `run-notices`, instead of an hourly one, because a class reminder has an exact time (ADR-0039). The log of its runs is kept for 7 days.

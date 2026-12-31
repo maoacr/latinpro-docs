@@ -1,0 +1,63 @@
+---
+title: 'ADR-0039: Notices and Web Push'
+description: The database writes a notice for each change and reminder; everyone reads hers in the notification center, and the phone gets a discreet version of it.
+---
+
+- **Status**: Accepted
+- **Date**: 2026-12-30
+- **Engram**: latinpro/notices-web-push
+- **Log**: L77
+
+## Context
+
+ADR-0010 chose Web Push for the class reminders, ADR-0012 and ADR-0036 added the payment reminders, the notification center and the
+history of what was sent, and ADR-0038 left athletes and coaches reading a cancelled class only inside the app. Many athletes are minors,
+and anyone near a phone can read its locked screen.
+
+## Decision
+
+### Who is told of what
+
+| Notice | Who gets it | When |
+| --- | --- | --- |
+| Class cancelled, brought back or made up | Athletes of the group and its coach | At once |
+| Personalized class booked, changed or cancelled | The athlete and the coach | At once |
+| Class reminder | The athlete | 1 hour before (setting `class_reminder_lead_minutes`) |
+| Payment pending, with every month she owes | The athlete | From day 6, every 2 days at 9:00, until she uploads the receipt (settings `payment_reminder_every_days` and `payment_reminder_hour`) |
+| Payment confirmed, or receipt rejected | The athlete | At once |
+| New receipt | The admins | At once |
+
+- Nobody is told of what she did herself.
+- A closure of several days is one notice with all its classes, not one per class.
+- The admin chooses the three times of the reminders in "Configuración".
+
+### What each place says
+
+- **Phone:** that something changed and when. Never the name of a person or a group, a reason or an amount. Those are read inside the app.
+- **Notification center:** everything, for her alone. The database gives each person only her own notices.
+- **History of the admin** ("Configuración › Recordatorios"): only the class and payment reminders, with how far each one got: "Enviado", "Solo en la app" (no phone turned on) or "No salió".
+
+### Turning them on
+
+- Each device is turned on by its owner, with a press. The browser asks for the permission, and the app never asks for it on its own.
+- An athlete is offered it as the last step of her first login, and she can skip it. Everyone can do it later in "Notificaciones"; "Inicio" says so until she does it or hides the note.
+- **iPhone and iPad** take notices only from the installed app (iOS 16.4 or later), so the app shows how to install it.
+- Signing out stops the notices of that device. They come back only when the same person signs in again, because a phone can be shared.
+
+### How they are sent
+
+- The notice is written in the same transaction as the change: without the change there is no notice, and the other way around.
+- A pg_cron job of every minute writes the reminders that are due and, only when something waits, calls the app (`/api/avisos`) with the shared secret (ADR-0028). The app sends them with the Web Push standard and gives the outcome back.
+- The app gives the database its address and the secret when a device is turned on, and Supabase Vault keeps them encrypted. Nobody copies them by hand.
+- A busy service is tried again, up to three times. A device that no longer exists is forgotten. A notice older than 12 hours is no longer sent to the phone, and a class reminder never arrives after the class starts.
+- The app sends only to the push services of the browsers (Google, Apple, Mozilla and Microsoft). The text travels encrypted to the device.
+
+## Consequences
+
+- "Enviado" means that the push service took the notice. No service tells whether the phone showed it or she read it.
+- The previews have no keys to send with, so the phone notices work only in production. The notification center works everywhere.
+- The coach gets no class reminder: ADR-0010 has them for athletes. An artboard draws one for her.
+- Changing the timetable of a group does not send a notice.
+- Notices are not deleted on their own yet.
+- Guardians have no account (ADR-0006): what they read is what arrives at the phone where the athlete's account is.
+- The bell beside the avatar is not in the artboards, which draw the center and not the way to it.

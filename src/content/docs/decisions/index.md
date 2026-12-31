@@ -74,3 +74,4 @@ description: One-line summary.
 | [0036](/decisions/0036-design-review-decisions/) | Decisions from the management design review | Accepted |
 | [0037](/decisions/0037-manual-payments-credits-charge/) | Manual payments, personalized-class credits and monthly charge | Accepted |
 | [0038](/decisions/0038-hours-closures-personalized-booking/) | Academy hours, closures and personalized-class booking | Accepted |
+| [0039](/decisions/0039-notices-and-web-push/) | Notices and Web Push | Accepted |

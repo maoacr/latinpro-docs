@@ -614,3 +614,13 @@ El equipo respondió que faltaban tres: un solo calendario del admin con grupos 
 - Queda en el ADR-0010 (vistas) y en el ADR-0038 (quién lee las horas).
 - **Fuera de las palabras del dueño, decidido por el equipo:** los calendarios van desde esta semana hasta unos dos meses adelante, sin semanas pasadas, porque el horario de los grupos no guarda historia; una personalizada cancelada sale del calendario, porque su hora queda libre otra vez; el entrenador ve solo esta semana, como antes; la deportista lee el nombre del entrenador de sus grupos, y todavía no ve su asistencia.
 - No había artboard para las horas del entrenador, para cambiar de semana, ni para los cierres, las clases canceladas y las reposiciones dentro del calendario. Reutilizan las piezas de las otras pantallas.
+
+## L77 — 2026-12-30 — Avisos en el celular
+
+Con los horarios en producción, el equipo preguntó: "¿empiezo con los avisos al celular? Serían para clases canceladas, recordatorios de clase y pagos pendientes." El dueño respondió:
+
+> Sí, empieza
+
+- Queda en el ADR-0039. Completa el ADR-0010, el ADR-0012, el ADR-0028, el ADR-0036, el ADR-0037 y el ADR-0038.
+- **Fuera de las palabras del dueño, decidido por el equipo:** los avisos de reposiciones, clases retomadas, personalizadas, pagos confirmados o rechazados y comprobantes nuevos; en el celular no van nombres, grupos, motivos ni valores; cerrar sesión detiene los avisos de ese dispositivo; los recordatorios de clase son solo para las deportistas; la campana en el encabezado, y "Enviado" en lugar de "Entregado", porque ningún servicio push informa si el aviso se mostró.
+- El icono de la app instalada es la L y la P del logo, porque el icono que existía corta la P.

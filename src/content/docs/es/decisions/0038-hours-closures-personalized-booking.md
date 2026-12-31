@@ -64,6 +64,6 @@ mientras tanto se agendó algo nuevo, la app pregunta otra vez. Desactivar a un 
 ## Consecuencias
 
 - Marcar una personalizada (Asistió / No asistió) necesita señal: no hace parte de la asistencia sin conexión (ADR-0027). El entrenador tiene los mismos 7 días del ADR-0013.
-- Web Push y el centro de notificaciones no existen todavía: las deportistas y los entrenadores leen los cambios, con su motivo, de primeras en "Inicio", "Mis clases" y "Agenda".
+- Las deportistas y los entrenadores reciben un aviso de cada cambio (ADR-0039) y lo leen, con su motivo, de primeras en "Inicio", "Mis clases" y "Agenda".
 - El artboard "Planes personalizados" listaba planes con precio fijo; los planes viven en "Mi plan" (ADR-0013), así que la pantalla del admin muestra clases.
 - Las dos configuraciones de arriba todavía no tienen campo en "Configuración".

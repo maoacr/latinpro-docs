@@ -289,10 +289,10 @@ Parámetros configurables por el admin (ADR-0036; los valores de negocio son con
 
 ## 8. Vistas agregadas al alcance (ADR-0036)
 
-- **Centro de notificaciones** (todos los roles): lista de notificaciones leídas y no leídas, marcar como leída; vacío, cargando y error.
+- **Centro de notificaciones** (todos los roles; ADR-0039), se abre desde la campana del encabezado: lista de notificaciones leídas y no leídas, marcar como leída; vacío, cargando y error.
 - **Visor del registro de auditoría** (admin): quién cambió qué y cuándo, con filtros por usuario, entidad y fecha; vacío, sin resultados y error.
 - **Gestión de cuentas de admin** (admin): lista, alta con tarjeta de credenciales, dar de baja (modal de confirmación); errores de validación, éxito y error.
-- **Historial de recordatorios enviados** (admin): recordatorios enviados por tipo, deportista y fecha con estado de entrega; vacío y error.
+- **Historial de recordatorios enviados** (admin): recordatorios enviados por tipo, deportista y fecha con hasta dónde llegó cada uno ("Enviado", "Solo en la app", "No salió"); vacío y error.
 - **Desbloquear cuenta** (admin): cuentas bloqueadas por intentos fallidos (ADR-0007) con "Desbloquear" (modal de confirmación); toast de éxito y error.
 - **Reactivar deportista** (admin): desde "Retirada" o "Inactiva" (mostrando el motivo), modal de confirmación; toast de éxito y error.
 - **Créditos de personalizados** (deportista): clases personalizadas compradas, agendadas, tomadas y restantes del mes; vacío ("sin créditos") y error.

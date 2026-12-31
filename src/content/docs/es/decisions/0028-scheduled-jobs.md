@@ -27,3 +27,4 @@ description: pg_cron de Supabase ejecuta tareas cada hora que llaman route handl
 ## Implementación (L56)
 
 - pg_cron se activa por migración (`20261228220000_level_history_followups.sql`). Primera tarea: `apply-scheduled-level-changes`, horario `1 5 * * *` UTC (00:01 America/Bogota), ejecutable solo por `service_role`. Verificado en latin-dev.
+- Los avisos usan una tarea de cada minuto, `run-notices`, en vez de una cada hora, porque un recordatorio de clase tiene una hora exacta (ADR-0039). El registro de sus ejecuciones se guarda 7 días.

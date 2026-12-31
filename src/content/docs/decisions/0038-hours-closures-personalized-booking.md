@@ -64,6 +64,6 @@ new was booked meanwhile, the app asks again. Deactivating a coach or an athlete
 ## Consequences
 
 - Marking a personalized class (Asistió / No asistió) needs signal: it is not part of the offline attendance (ADR-0027). The coach has the same 7 days as in ADR-0013.
-- Web Push and the notifications center do not exist yet: athletes and coaches read the changes, with their reason, first in "Inicio", "Mis clases" and "Agenda".
+- Athletes and coaches get a notice of each change (ADR-0039) and read it, with its reason, first in "Inicio", "Mis clases" and "Agenda".
 - The artboard "Planes personalizados" listed plans with a fixed price; plans live in "Mi plan" (ADR-0013), so the admin screen shows classes.
 - The two settings above have no field in "Configuración" yet.

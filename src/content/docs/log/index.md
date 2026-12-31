@@ -614,3 +614,13 @@ The team answered that three were missing: one calendar for the admin with group
 - Recorded in ADR-0010 (views) and ADR-0038 (who reads the hours).
 - **Not in the owner's words, decided by the team:** the calendars go from this week to about two months ahead, without past weeks, because the timetable keeps no history; a personalized class that was cancelled leaves the calendar, since its hour is free again; the coach sees only this week, as before; the athlete reads the name of the coach of her groups, and does not see her attendance yet.
 - There was no artboard for the hours of the coach, for changing the week, or for closures, cancelled classes and make-ups inside the calendar. They reuse the parts of the other screens.
+
+## L77 — 2026-12-30 — Notices on the phone
+
+With the schedules in production, the team asked: "¿empiezo con los avisos al celular? Serían para clases canceladas, recordatorios de clase y pagos pendientes." The owner answered:
+
+> Sí, empieza
+
+- Recorded in ADR-0039. It completes ADR-0010, ADR-0012, ADR-0028, ADR-0036, ADR-0037 and ADR-0038.
+- **Not in the owner's words, decided by the team:** the notices of make-ups, classes brought back, personalized classes, confirmed or rejected payments and new receipts; no names, groups, reasons or amounts on the phone; signing out stops the notices of that device; reminders of classes only for athletes; the bell in the header, and "Enviado" in place of "Entregado", because no push service tells whether the notice was shown.
+- The icon of the installed app is the L and the P of the logo, because the existing icon cuts the P.
