@@ -34,14 +34,14 @@ Los torneos llegan en la fase 2 (ADR-0023).
 
 ## Estado de la fase 1
 
-Revisado el 2026-12-30, con el log en L84. Producción es <https://somoslatinpro.com>. Está cerrada al público hasta resolver los puntos de
+Revisado el 2026-12-30, con el log en L86. Producción es <https://somoslatinpro.com>. Está cerrada al público hasta resolver los puntos de
 [Temas abiertos](/es/project/open-topics/).
 
 | Área | En producción | Todavía sin construir |
 | --- | --- | --- |
 | Entrada | Landing, login con bloqueo, términos, datos personales, plan y avisos en el primer ingreso | Textos legales definitivos; publicar una versión nueva desde la app |
-| Deportistas | Alta, editar nombres, nivel con historial, grupo, estado con motivos, foto | Corregir un documento; que el admin vea su contacto, acudiente, salud y términos aceptados; registrar esos datos por ella |
-| Entrenadores | Alta, edición, foto, horario, baja, reactivación y eliminación; sus "Deportistas" con emergencia y salud | Ficha del entrenador (sin diseño) |
+| Deportistas | Alta, editar nombres, corregir el documento, nivel con historial, grupo, estado con motivos, foto | Que el admin vea su contacto, acudiente, salud y términos aceptados; registrar esos datos por ella |
+| Entrenadores | Alta, edición, corregir el documento, foto, horario, baja, reactivación y eliminación; sus "Deportistas" con emergencia y salud | Ficha del entrenador (sin diseño) |
 | Planes y pagos | Paquetes, plan del mes y del siguiente, cobro mensual y del primer mes, Bre-B, comprobantes, confirmar, rechazar, pago manual | Cambiar el precio y los paquetes de personalizadas; borrar los comprobantes vencidos |
 | Horarios | Grupos con uno o más niveles, horario de la academia, cierres, reposiciones, semana de los tres roles | — |
 | Personalizadas | Agendar, mover, cancelar y asistencia | — |

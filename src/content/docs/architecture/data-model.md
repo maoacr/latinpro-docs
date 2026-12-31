@@ -17,7 +17,7 @@ The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | `personal_data`, `health_data` | Birth date, contact, address by parts, emergency contact, photo; health apart | Herself, admins, and the coaches of her groups | 0022, 0036 |
 | `guardians` | The guardians of an athlete | Herself and admins | 0022 |
 | `legal_documents`, `consents` | Versions of the terms and the policy, and each acceptance as evidence | The published version, everyone signed in; the acceptances, herself and admins | 0021 |
-| `login_attempts` | Attempts to sign in, for the lockout | Only the server | 0007 |
+| `login_attempts` | Attempts to sign in, for the lockout; the failures before a corrected document are marked and stop counting | Only the server | 0007 |
 
 ## Training
 
@@ -68,7 +68,7 @@ The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 
 ## Rules the tables enforce
 
-- One account per type and number of document, and one per username (ADR-0006). RC only for athletes (log L83).
+- One account per type and number of document, and one per username (ADR-0006). RC only for athletes (log L83). The document changes only with its password (log L86).
 - One active package per discipline, modality, level and number of classes.
 - A personalized class never overlaps another one of the same coach or of the same athlete, even if two people book at the same second (ADR-0038).
 - One mark per athlete and class (ADR-0013), and one notice per person and event (ADR-0039).
