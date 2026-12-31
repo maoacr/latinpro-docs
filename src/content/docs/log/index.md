@@ -633,3 +633,14 @@ The owner turned the notices on in production, a real one arrived, and the owner
 
 - Recorded in ADR-0039. It replaces the part of L77 that kept groups and reasons out of the phone.
 - **Not in the owner's words, decided by the team:** which facts go on the phone and which do not. The name of an athlete, the amounts and the reasons that are only hers stay inside the app, because many athletes are minors and anyone can read a locked screen. For the same reason, the fields of the reason of a group class ask for no names or health data.
+
+## L79 — 2026-12-30 — The reasons come from a list
+
+After approving the notices of L78, the owner asked:
+
+> Y estos mensajes no puedes crearlos tú o predefinirlos tú mejor?
+
+The app already wrote everything but the reason, so the team read it as the reason.
+
+- Recorded in ADR-0038 and ADR-0039. It replaces the part of L78 that asked for no names or health data in the reason: with a list there is nothing to write.
+- **Not in the owner's words, decided by the team:** the names of the list, that "Otro motivo" allows a detail, and that a detail or a reason from before never goes to the phone.

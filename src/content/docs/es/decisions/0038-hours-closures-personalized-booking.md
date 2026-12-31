@@ -6,7 +6,7 @@ description: El admin define el horario de la academia, sus cierres y las horas 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76
+- **Log**: L74, L75, L76, L79
 
 ## Contexto
 
@@ -37,6 +37,7 @@ y cuándo trabaja cada entrenador.
 - **Dos deportistas, la misma hora:** queda la primera. A la otra se le avisa y ve las horas que siguen libres.
 - **Anticipación:** la deportista agenda, mueve y cancela hasta **24 horas antes** (configuración `personalized_notice_hours`), y se aplica de una vez, sin aprobación. Después solo puede el admin.
 - El **admin** puede agendar, mover y cancelar por cualquier deportista sin esa anticipación, y nunca en el pasado.
+- **Motivos (L79):** cuando la academia cancela una clase o cierra, el admin elige uno de una lista: Festivo, Mantenimiento del gimnasio, Entrenador no disponible, Evento o competencia, Corte de luz o agua, Clima, Otro motivo. "Otro motivo" permite escribir un detalle, que se lee solo dentro de la app (ADR-0039). El motivo de una fecha especial de un entrenador se sigue escribiendo, porque solo lo leen los admins y el entrenador.
 - Si la deportista cancela o mueve su clase, la conserva para su mismo mes. Cuando cancela la **academia**, con un motivo, la puede usar ese mes o el siguiente (ADR-0037).
 
 ### Clases de grupo que no se dan
