@@ -10,23 +10,34 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 ## Decidido
 
 - [x] **Identidad y cuentas**: ADR-0005, 0006, 0007, 0015.
-- [x] **Dominio (fase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023, 0038, 0039.
-- [x] **Pagos**: ADR-0012, 0013.
-- [x] **Archivos**: ADR-0014.
-- [x] **Backend, framework, deploys, entornos**: ADR-0016, 0017, 0018, 0019, 0020.
+- [x] **Dominio (fase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023, 0036, 0038.
+- [x] **Pagos**: ADR-0012, 0013, 0034, 0037.
+- [x] **Avisos**: ADR-0010, 0039.
+- [x] **Archivos**: ADR-0014, 0033.
+- [x] **Backend, framework, deploys, entornos**: ADR-0016, 0017, 0018, 0019, 0020, 0032.
 - [x] **Privacidad y autorización**: ADR-0011, 0021, 0022.
-- [x] **Librería de UI y sistema de diseño**: ADR-0024.
+- [x] **Librería de UI y sistema de diseño**: ADR-0024, 0030, 0031, 0036.
 - [x] **Calidad**: ADR-0025.
 - [x] **Accesibilidad**: ADR-0026.
 - [x] **Offline**: ADR-0027.
 - [x] **Tareas programadas**: ADR-0028.
 - [x] **SEO**: ADR-0029.
 
+## Antes de abrir al público
+
+Producción funciona y sigue cerrada hasta resolver esto (L62).
+
+- [ ] **Textos legales:** los revisa un abogado, y la app muestra los definitivos en vez del provisional (ADR-0021).
+- [ ] **Contraseñas propias:** el dueño respondió "Todavía no" (L85). Hasta entonces la contraseña es el documento (ADR-0007).
+- [ ] **Acudiente:** nada comprueba que quien acepta los términos sea el acudiente; solo lo declara (ADR-0021).
+- [ ] **Plan de Vercel:** la app necesita un plan para uso comercial antes de abrir (ADR-0017).
+- [ ] **Datos reales de la academia:** el dueño dirá cuándo cargarlos (L85).
+
 ## Abierto (fase 1)
 
-- [x] Remoto del repositorio `pwa`: `https://github.com/maoacr/latinpro-pwa.git`.
-- [ ] Precio de una cantidad de personalizados que no coincide con ningún paquete (ADR-0013).
 - [ ] Si Recreativo sigue como un solo grupo sin niveles, o también se divide en niveles 2 a 5 (ADR-0009, L65).
+- [ ] Si el admin puede asignarle un paquete a una deportista; hoy solo lo elige ella, y el admin lo ve (ADR-0013, L73).
+- [ ] Tipos de los documentos que sube una deportista; la propuesta es nombre libre, sin lista (ADR-0033, ADR-0036).
 - [ ] Si nivel 1 novato y avanzado comparten paquetes y precios; hoy sí (ADR-0009, L65).
 - [ ] Si porras sale en la fase 1 con sus propios paquetes; la app ya lo permite (ADR-0008, ADR-0023, L65).
 - [ ] Ficha del entrenador para el admin: todavía no tiene diseño (ADR-0030, L63).

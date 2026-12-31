@@ -21,4 +21,5 @@ paquetes, pagos, horarios, asistencia, metadatos de archivos) viven ahí.
 
 - La autorización se aplica en la base con Row Level Security en cada tabla expuesta a los clientes.
 - Los cambios de esquema son migraciones versionadas en el repositorio `pwa` (Supabase CLI), nunca ediciones manuales en el dashboard.
-- Las tareas programadas (recordatorios de pago, retención de archivos) pueden usar la programación de Supabase (pg_cron) o Edge Functions; se decide con el stack.
+- Las tareas programadas usan pg_cron de Supabase (ADR-0028).
+- Las tablas y quién lee y escribe cada una están en [Modelo de datos](/es/architecture/data-model/).

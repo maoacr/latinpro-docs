@@ -6,7 +6,7 @@ description: Solo el admin crea cuentas de deportistas y entrenadores; los usuar
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L5, L6, L8, L66
+- **Log**: L5, L6, L8, L50, L59, L66, L83
 
 ## Contexto
 
@@ -22,7 +22,8 @@ No hay auto-registro. El admin da de alta a deportistas y entrenadores y les ent
 | Segundo nombre | No |
 | Primer apellido | Sí |
 | Segundo apellido | No |
-| Tipo y número de documento | Sí (es la contraseña, ver ADR-0007) |
+| Tipo y número de documento | Sí (es la contraseña, ver ADR-0007). CC o TI; RC solo para una deportista (ADR-0036, log L83) |
+| Disciplina, modalidad, nivel y grupo (deportistas) | No, se pueden asignar después en su ficha (log L50, L59) |
 
 El sistema crea el registro y responde con los datos iniciales de login.
 
@@ -38,7 +39,7 @@ Ejemplo: María José De la Cruz Peña → `mariadelacruzp`.
    (`mariagomezperez2`, `mariagomez2`).
 
 **Cambios.** Por ahora las deportistas no pueden cambiar su usuario ni su contraseña. El admin puede corregir los nombres de una
-deportista o un entrenador; el usuario, que ya se entregó, no cambia con el nombre nuevo (log L66).
+deportista o un entrenador; el usuario, que ya se entregó, no cambia con el nombre nuevo (log L66). El documento todavía nadie lo puede corregir en la app, porque es la contraseña (ver [Temas abiertos](/es/project/open-topics/)).
 
 **Menores.** La deportista usa la cuenta. Los tutores no tienen cuenta.
 
@@ -46,4 +47,4 @@ deportista o un entrenador; el usuario, que ya se entregó, no cambia con el nom
 
 - El generador de usuarios es determinista y debe tener tests para cada paso de choque.
 - La generación y el chequeo de unicidad deben ser atómicos (restricción única) para evitar carreras entre dos admins.
-- Los avisos a tutores necesitan un canal fuera de la app (se decide con integraciones).
+- Los tutores no reciben avisos propios: leen lo que llega al celular donde está la cuenta de la deportista (ADR-0039).

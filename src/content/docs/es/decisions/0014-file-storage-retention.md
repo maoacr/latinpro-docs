@@ -6,7 +6,7 @@ description: Los archivos viven en un bucket privado de Supabase Storage, se com
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L66
+- **Log**: L15, L16, L45, L46, L57, L66
 
 ## Contexto
 
@@ -31,7 +31,7 @@ con URLs firmadas de corta duración.
 | Archivo | Retención |
 | --- | --- |
 | Imagen de comprobante de pago | Se borra automáticamente tras un periodo configurable por el admin (por defecto 12 meses). |
-| Documentos PDF de la deportista | Se conservan mientras esté activa; se borran inmediatamente cuando el admin la da de baja. |
+| Documentos PDF de la deportista | No vencen (log L45). Se conservan mientras esté activa o "Inactiva"; se borran de inmediato cuando pasa a "Retirada" (ADR-0036, log L46). |
 | Foto de perfil (log L66) | Se borra de inmediato al reemplazarla o quitarla. |
 
 **Fotos de perfil (log L66).** Tienen su propio bucket y nadie escribe en él desde el navegador: el servidor revisa el contenido real,
@@ -41,5 +41,6 @@ Borrar el archivo de un comprobante nunca borra el registro del pago (monto, per
 
 ## Consecuencias
 
-- Una tarea programada borra los archivos vencidos y registra cada borrado.
-- Una deportista dada de baja que vuelve tiene que subir sus documentos de nuevo.
+- Una tarea programada borra los archivos vencidos y registra cada borrado. **Todavía no está construida**: la app ya guarda cuándo vence cada comprobante, y los primeros vencen 12 meses después de subirlos.
+- Una deportista retirada que vuelve tiene que subir sus documentos de nuevo. El módulo de documentos todavía no está construido (ADR-0033).
+- Límites de tamaño: comprobantes 5 MB y documentos 10 MB (configuraciones, log L57).

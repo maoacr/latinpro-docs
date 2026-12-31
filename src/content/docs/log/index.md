@@ -699,3 +699,42 @@ The owner was told how it works. Asked "¿Publico también Deportistas del entre
 Asked "¿Publico el registro civil en producción, con su migración, después de Deportistas y si todas las pruebas pasan?", the owner answered:
 
 > si, Deploy Registro civil
+
+## L85 — 2026-12-30 — Everything up to date, and answers that were not written down
+
+The owner asked:
+
+> actualiza engram y /docs hasta aqui
+
+The team compared the app in production with every page of this site. The number goes after L84, which belongs to a change that is not published yet.
+
+**Answers of the owner that had no entry.** They are quoted from the notes of the team; "..." marks a cut in those notes.
+
+- Dec 29, on applying migrations:
+
+  > no quiero estar escribiendo mas los values de las variables de entorno ... quiero que tu lo puedas hacer
+
+  Since then, the manual workflow "Database migrations" applies them (ADR-0020).
+- Dec 30, on publishing finished work:
+
+  > que todo quede en produccion , sin ramas sueltas, sin worktrees
+
+- Dec 30, on each person creating her own password, with a temporary one from the admin for whoever forgets it:
+
+  > Todavía no
+
+  Recorded in ADR-0007. It is reviewed before opening to the public.
+- Dec 30, on loading the academy's data in production:
+
+  > Aun no voy a cargar todos los datos reales en produccion
+
+**Contradictions fixed**, all with decisions that were already in this log:
+
+- ADR-0036 said that the receipt has no extra fields: L60 added two optional ones.
+- ADR-0013 and Open topics still asked for the price of a quantity without a bundle: L57 decided it.
+- ADR-0014 and ADR-0033 deleted the documents of any athlete who is deactivated, and asked whether she can delete her own: L45 and L46 decided both.
+- ADR-0037 told the first month in two ways: now L59 is the rule, and the charge written by the admin is for the cases without an automatic one.
+- ADR-0011, 0016, 0021, 0022, 0028 and 0032 and the design brief kept details from before L12, L56, L60, L61, L69, L71, L72 and L77.
+
+**New pages:** [Architecture](/architecture/), which said that nothing was decided, and [Data model](/architecture/data-model/). [Overview](/project/overview/) now says
+what is in production and what is not built yet.

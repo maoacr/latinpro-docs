@@ -21,4 +21,4 @@ The academy needs a public face and a private management system.
 ## Consequences
 
 - The landing page is public and indexable; the management system sits behind authentication.
-- SEO and rendering strategy for public pages are decided in a later ADR.
+- SEO and rendering strategy for public pages are in ADR-0029.

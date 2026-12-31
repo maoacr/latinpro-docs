@@ -10,23 +10,34 @@ Each topic moves out of this list once it has an accepted ADR.
 ## Decided
 
 - [x] **Identity and accounts**: ADR-0005, 0006, 0007, 0015.
-- [x] **Domain (phase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023, 0038, 0039.
-- [x] **Payments**: ADR-0012, 0013.
-- [x] **Files**: ADR-0014.
-- [x] **Backend, framework, deploys, environments**: ADR-0016, 0017, 0018, 0019, 0020.
+- [x] **Domain (phase 1)**: ADR-0008, 0009, 0010, 0013, 0022, 0023, 0036, 0038.
+- [x] **Payments**: ADR-0012, 0013, 0034, 0037.
+- [x] **Notices**: ADR-0010, 0039.
+- [x] **Files**: ADR-0014, 0033.
+- [x] **Backend, framework, deploys, environments**: ADR-0016, 0017, 0018, 0019, 0020, 0032.
 - [x] **Privacy and consent**: ADR-0011, 0021, 0022.
-- [x] **UI library and design system**: ADR-0024.
+- [x] **UI library and design system**: ADR-0024, 0030, 0031, 0036.
 - [x] **Quality**: ADR-0025.
 - [x] **Accessibility**: ADR-0026.
 - [x] **Offline**: ADR-0027.
 - [x] **Scheduled jobs**: ADR-0028.
 - [x] **SEO**: ADR-0029.
 
+## Before opening to the public
+
+Production works and stays closed until these are settled (L62).
+
+- [ ] **Legal texts:** a lawyer reviews them, and the app shows the real ones instead of the placeholder (ADR-0021).
+- [ ] **Own passwords:** the owner answered "Todavía no" (L85). Until then the password is the ID document (ADR-0007).
+- [ ] **Guardian:** nothing checks that the person who accepts the terms is the guardian; she only declares it (ADR-0021).
+- [ ] **Vercel plan:** the app needs a plan for commercial use before opening (ADR-0017).
+- [ ] **Real data of the academy:** the owner will say when to load it (L85).
+
 ## Open (phase 1)
 
-- [x] `pwa` repository remote: `https://github.com/maoacr/latinpro-pwa.git`.
-- [ ] Pricing of a personalized quantity that matches no bundle (ADR-0013).
 - [ ] Whether Recreational stays a single group without levels, or is also split into levels 2 to 5 (ADR-0009, L65).
+- [ ] Whether the admin can assign a package to an athlete; today only she chooses it, and the admin sees it (ADR-0013, L73).
+- [ ] Types of the documents an athlete uploads; the proposal is free names, without a list (ADR-0033, ADR-0036).
 - [ ] Whether level 1 novice and advanced share packages and prices; today they do (ADR-0009, L65).
 - [ ] Whether cheerleading launches in phase 1 with its own packages; the app already allows it (ADR-0008, ADR-0023, L65).
 - [ ] Coach profile screen for the admin: it has no design yet (ADR-0030, L63).

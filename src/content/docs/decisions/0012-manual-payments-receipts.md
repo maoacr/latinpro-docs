@@ -6,7 +6,7 @@ description: Athletes pay by bank transfer and upload the receipt; the admin con
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L12, L13
+- **Log**: L12, L13, L51, L60, L61
 
 ## Decision
 
@@ -19,7 +19,8 @@ description: Athletes pay by bank transfer and upload the receipt; the admin con
   with an admin-configurable frequency in days and hour, until a receipt is uploaded (status **To confirm**).
 - Non-payment has no other consequence (no class blocking, no late fee); the admin sees overdue payments in the panel.
 - The system stores the date the athlete registered the payment and all related data:
-  amount, period, receipt, and status history (who changed it and when).
+  amount, period, receipt, and status history (who changed it and when). The athlete can add the date of the payment and the reference of the transfer (ADR-0034, log L60).
+- The admin can also confirm a payment without a receipt, with a warning and a reason (ADR-0037, log L51, L61).
 
 ## Consequences
 

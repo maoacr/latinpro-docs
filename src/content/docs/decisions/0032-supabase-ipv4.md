@@ -22,5 +22,5 @@ Communication with Supabase must use IPv4, not IPv6. Supabase's direct database 
 ## Consequences
 
 - Environment variables `SUPABASE_DB_URL` (session pooler) and `SUPABASE_DB_POOLER_URL` (transaction pooler) document the pooler URLs.
-- Migrations are pushed with `supabase db push --db-url "$SUPABASE_DB_URL"`.
+- Migrations are pushed with `pnpm exec supabase db push --remote="$SUPABASE_DB_URL"`, normally from the "Database migrations" workflow (ADR-0020).
 - Transaction mode does not support prepared statements; clients using it must disable them.

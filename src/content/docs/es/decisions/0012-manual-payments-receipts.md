@@ -6,7 +6,7 @@ description: La deportista paga por transferencia y adjunta el comprobante; el a
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L12, L13
+- **Log**: L12, L13, L51, L60, L61
 
 ## Decisión
 
@@ -19,7 +19,8 @@ description: La deportista paga por transferencia y adjunta el comprobante; el a
   con una frecuencia configurable por el admin en días y hora, hasta que se adjunte un comprobante (estado **Por confirmar**).
 - La mora no tiene otra consecuencia (no se bloquean clases, no hay recargo); el admin ve los pagos vencidos en el panel.
 - El sistema guarda la fecha en la que la deportista registró el pago y todos los datos relacionados:
-  monto, periodo, comprobante e historial de estados (quién lo cambió y cuándo).
+  monto, periodo, comprobante e historial de estados (quién lo cambió y cuándo). La deportista puede agregar la fecha del pago y la referencia de la transferencia (ADR-0034, log L60).
+- El admin también puede confirmar un pago sin comprobante, con una advertencia y un motivo (ADR-0037, log L51, L61).
 
 ## Consecuencias
 

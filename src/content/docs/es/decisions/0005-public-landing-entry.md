@@ -21,4 +21,4 @@ La academia necesita una cara pública y un sistema de gestión privado.
 ## Consecuencias
 
 - La landing es pública e indexable; el sistema de gestión queda detrás de autenticación.
-- El SEO y la estrategia de renderizado de las páginas públicas se deciden en un ADR posterior.
+- El SEO y la estrategia de renderizado de las páginas públicas están en el ADR-0029.
