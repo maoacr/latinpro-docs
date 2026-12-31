@@ -6,11 +6,11 @@ description: El admin configura los horarios de entrenamiento; la app recuerda l
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11, L63, L65, L74, L76, L80
+- **Log**: L10, L11, L63, L65, L74, L76, L80, L84
 
 ## Decisión
 
-- Desde el panel de administración, el admin configura qué grupo (disciplina, modalidad, nivel) entrena qué días de la semana y a qué horas.
+- Desde el panel de administración, el admin configura qué grupo (disciplina y uno o más niveles) entrena qué días de la semana y a qué horas.
 - La app envía recordatorios de las clases programadas, tanto grupales como personalizadas.
 
 - La deportista agenda sus clases personalizadas (entrenador, fecha y hora), y el admin puede hacerlo por ella; el horario de los grupos cabe en el de la academia (ADR-0038, log L74).
@@ -20,6 +20,16 @@ description: El admin configura los horarios de entrenamiento; la app recuerda l
 horarios semanales con día (de lunes a domingo), hora de inicio y hora de fin. El grupo y sus horarios se guardan juntos o no se guarda nada.
 Los horarios de un mismo grupo no se pueden cruzar. No hay salas (ADR-0036).
 Cuando un entrenador se va, el admin elige en el mismo paso quién sigue con cada uno de sus grupos (ADR-0036, log L80).
+
+**Varios niveles en un grupo (log L84, dueño).** El admin marca todos los niveles que entrenan en ese horario: Prenivel, 1 a 5 y Recreativo,
+en cualquier combinación de una misma disciplina. El horario se crea una sola vez. Porras no tiene niveles, así que no se preguntan.
+
+- Una deportista puede estar en un grupo que tenga su nivel. Si pasa a otro nivel del mismo grupo, sigue en él: sin saltos en su asistencia y sin cobros.
+- No se puede quitar un nivel mientras haya en el grupo deportistas activas que lo necesiten. El mensaje dice cuántas son, y el admin las pasa primero.
+- Cada modalidad de una deportista entrena en un grupo; si tiene las dos, un mismo grupo puede servir para ambas. Pasarla a otro grupo empieza hoy, termina el anterior ayer y no cobra nada.
+- Un entrenador lee los datos de las deportistas de sus grupos, no los de todas las que tienen esos niveles (ADR-0036).
+- Varios grupos pueden seguir compartiendo un nivel, como novato y avanzado. Los grupos de antes conservan su nivel, y ninguno se une solo.
+- Borrar un grupo borra quién estuvo en él. Una deportista que no ha elegido su primer plan pierde así su fecha de ingreso, que usa su primer cobro (ADR-0037).
 
 **Varios grupos a la misma hora (log L65, dueño).** Es normal que un entrenador tenga varios niveles a la misma hora, así que no hay
 advertencia de choque. Los grupos con la misma hora de inicio y de fin se muestran juntos, en una sola tarjeta:

@@ -6,7 +6,7 @@ description: Competitive and recreational modalities, Prelevel and levels 1-5, m
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L9, L10, L65
+- **Log**: L9, L10, L65, L84
 
 ## Decision
 
@@ -15,12 +15,15 @@ description: Competitive and recreational modalities, Prelevel and levels 1-5, m
 | Modality | Levels | Rules |
 | --- | --- | --- |
 | Competitive (Competitivo) | Prelevel (Prenivel) and 1 to 5 | Yearly level promotions; the admin can change an athlete's level at any time. |
-| Recreational (Recreativo) | None (single group) | — |
+| Recreational (Recreativo) | None | — |
 
 An athlete can hold **both** modalities at the same time.
 
 **Prelevel (L65, owner)** comes before level 1. **Level 1** is split into **novice** (novato) and **advanced** (avanzado), which train at
 different times: they are two groups of level 1 (ADR-0010) and share its packages. Moving from novice to advanced is a change of group.
+
+**The level belongs to the athlete, not to her group (L84).** She has one level per modality, and packages are of one level. A group can
+have several (ADR-0010), but each athlete still sees and buys only the packages of hers.
 
 **Standard monthly packages.** A package grants X classes per month. There are standard packages for
 Recreational and for each Competitive level (Prelevel and 1-5). The admin creates, reads, updates, and deletes them (CRUD).

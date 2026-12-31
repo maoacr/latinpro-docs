@@ -688,3 +688,11 @@ El equipo ofreció: "¿Empiezo con la sección Deportistas del entrenador, con c
 Se le contó al dueño cómo funciona. A "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?" el dueño respondió:
 
 > Sí, también
+
+## L84 — 2026-12-30 — Un grupo con varios niveles
+
+> Hablemos de algo importante y son los grupos de entrenamiento. Resulta que en este momento, cada vez que yo creo un grupo de entrenamiento, tengo que asignarle un nivel al que corresponde ese grupo. Por ende, yo tengo que duplicar los mismos horarios por cada nivel. Y lo que quiero es más bien poder agregarle a un grupo múltiples niveles y no solamente un nivel, para que exactamente de la misma forma los estudiantes puedan ver los horarios y comprar los paquetes de esos niveles correspondientes, pero desde la configuración no tengo que crear los mismos grupos varias veces solamente para cambiarles el nivel. ¿Me entiendes?
+
+- Queda en el ADR-0009 y el ADR-0010. Reemplaza la parte de L63 en la que un grupo tenía una modalidad y un nivel.
+- **Fuera de las palabras del dueño, decidido por el equipo:** Recreativo se puede mezclar con niveles; la deportista conserva un solo nivel por modalidad; un nivel no se puede quitar mientras haya deportistas activas que lo necesiten en el grupo; los grupos repetidos no se unen solos.
+- El artboard "grupo nuevo" no pide niveles: se marcan con las mismas piezas de "Días".

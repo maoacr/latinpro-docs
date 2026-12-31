@@ -6,7 +6,7 @@ description: Modalidades competitiva y recreativa, Prenivel y niveles 1-5, paque
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L9, L10, L65
+- **Log**: L9, L10, L65, L84
 
 ## Decisión
 
@@ -15,12 +15,15 @@ description: Modalidades competitiva y recreativa, Prenivel y niveles 1-5, paque
 | Modalidad | Niveles | Reglas |
 | --- | --- | --- |
 | Competitivo | Prenivel y 1 a 5 | Promociones de nivel cada año; el admin puede cambiar el nivel de una deportista en cualquier momento. |
-| Recreativo | Ninguno (un solo grupo) | — |
+| Recreativo | Ninguno | — |
 
 Una deportista puede tener **ambas** modalidades a la vez.
 
 **Prenivel (L65, dueño)** va antes del nivel 1. **Nivel 1** se divide en **novato** y **avanzado**, que entrenan en horarios distintos:
 son dos grupos del nivel 1 (ADR-0010) y comparten sus paquetes. Pasar de novato a avanzado es cambiar de grupo.
+
+**El nivel es de la deportista, no de su grupo (L84).** Ella tiene un nivel por modalidad, y los paquetes son de un solo nivel. Un grupo puede
+tener varios (ADR-0010), pero cada deportista sigue viendo y comprando solo los paquetes del suyo.
 
 **Paquetes mensuales estándar.** Un paquete da X clases por mes. Hay paquetes estándar para Recreativo y
 para cada nivel de Competitivo (Prenivel y 1-5). El admin los crea, consulta, edita y borra (CRUD).

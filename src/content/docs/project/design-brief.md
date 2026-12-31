@@ -220,7 +220,7 @@ Same module as 4.5 (no guardian or health sections).
 
 ### 6.5 Groups and timetables
 
-- Groups by discipline, modality, and level; days and times; coach.
+- Groups by discipline, with one or more levels (ADR-0010, L84); days and times; coach.
 - **Weekly view** of all groups and private classes, with closures, cancelled classes and make-ups, week by week (L76).
 - Cases: several groups at the same time in a single card, with no clash warning (L65), group without a coach, deleting a group with athletes (modal), success.
 - **Academy hours (ADR-0038):** usual week with several ranges per day, closures and extra hours by date, upcoming holidays to close or not, and classes to be made up. Each coach follows these hours by default (L81): her screen shows them, and lets the admin give her hours of her own or take her out of the personalized classes.

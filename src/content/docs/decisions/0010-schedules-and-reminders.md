@@ -6,11 +6,11 @@ description: The admin configures training schedules; the app reminds athletes o
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L10, L11, L63, L65, L74, L76, L80
+- **Log**: L10, L11, L63, L65, L74, L76, L80, L84
 
 ## Decision
 
-- From the admin panel, the admin configures which group (discipline, modality, level) trains on which weekdays and at what times.
+- From the admin panel, the admin configures which group (discipline and one or more levels) trains on which weekdays and at what times.
 - The app sends reminders of scheduled classes, both group classes and personalized classes.
 
 - The athlete books her personalized classes (coach, date and hour), and the admin can do it for her; the timetable of the groups fits inside the hours of the academy (ADR-0038, log L74).
@@ -20,6 +20,16 @@ description: The admin configures training schedules; the app reminds athletes o
 weekly slots with weekday (Monday to Sunday), start time and end time. A group and its slots are saved together or not at all.
 The slots of a group cannot overlap. There are no rooms (ADR-0036).
 When a coach leaves, the admin chooses who takes each of her groups in the same step (ADR-0036, log L80).
+
+**Several levels in one group (log L84, owner).** The admin marks every level that trains at those hours: Prelevel, 1 to 5 and Recreational,
+in any mix of one discipline. The timetable is created once. Porras (Cheer) has no levels, so none are asked.
+
+- An athlete can be in a group that has her level. If her level changes to another one of the group, she stays: no gap in her attendance and no charge.
+- Taking a level away is refused while active athletes who need it are in the group. The message says how many, and the admin moves them first.
+- Each modality of an athlete trains in one group; if she has both, one group can serve both. Moving her to another group starts today, ends the previous one yesterday and charges nothing.
+- A coach reads the data of the athletes of her groups, not of everyone with those levels (ADR-0036).
+- Several groups can still share a level, as novice and advanced do. Groups created before keep their level, and none are merged automatically.
+- Deleting a group deletes who was in it. An athlete who has not chosen her first plan loses her join date with it, which her first charge uses (ADR-0037).
 
 **Several groups at the same time (log L65, owner).** It is normal for a coach to have several levels at the same time, so there is no
 clash warning. Groups with the same start and end time are shown together, in a single card:

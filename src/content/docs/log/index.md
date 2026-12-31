@@ -688,3 +688,11 @@ The team offered: "¿Empiezo con la sección Deportistas del entrenador, con con
 The owner was told how it works. Asked "¿Publico también Deportistas del entrenador justo después, con su migración, si sus pruebas pasan?", the owner answered:
 
 > Sí, también
+
+## L84 — 2026-12-30 — A group with several levels
+
+> Hablemos de algo importante y son los grupos de entrenamiento. Resulta que en este momento, cada vez que yo creo un grupo de entrenamiento, tengo que asignarle un nivel al que corresponde ese grupo. Por ende, yo tengo que duplicar los mismos horarios por cada nivel. Y lo que quiero es más bien poder agregarle a un grupo múltiples niveles y no solamente un nivel, para que exactamente de la misma forma los estudiantes puedan ver los horarios y comprar los paquetes de esos niveles correspondientes, pero desde la configuración no tengo que crear los mismos grupos varias veces solamente para cambiarles el nivel. ¿Me entiendes?
+
+- Recorded in ADR-0009 and ADR-0010. Replaces the part of L63 where a group had one modality and one level.
+- **Not in the owner's words, decided by the team:** Recreational can be mixed with levels; the athlete keeps one level per modality; a level cannot be taken away while active athletes who need it are in the group; repeated groups are not merged automatically.
+- The "grupo nuevo" artboard asks for no levels: they are marked with the same parts as "Días".
