@@ -806,3 +806,13 @@ After publishing "Documentos", the team asked "¿Empiezo ahora con Mi cuenta?". 
 - Recorded in ADR-0035, with ADR-0021 and ADR-0022. It builds what L43 asked and was missing: the athlete edits her data, and coaches and admins have their own "Mi cuenta".
 - **Not in the owner's words, decided by the team:** the names registered by the academy are read-only for athletes and coaches, who only add a missing second name or surname, and the admin corrects her own; the main guardian, who accepted the terms, only changes the mobile phone; health can be changed and emptied without accepting the terms again; coaches and admins have a mobile phone, optional, and no address, date of birth or emergency contact; each person changes her own photo and the admin still sets the one of a coach; the audit keeps which fields changed and never their values.
 - **Open:** how another person becomes the main guardian, and where the admin reads the mobile phone of a coach.
+
+## L90 — 2026-12-31 — The coach has the same as the athlete
+
+The owner saw the samples of L89, before anything was published, and answered:
+
+> En la vista del entrenador no veo el mismo módulo de mis documentos en caso de que el administrador haya solicitado algunos documentos a los entrenadores, y en la vista del entrenador no veo que pueda cambiar su foto de perfil. No entiendo por qué las inconsistencias.
+
+- Recorded in ADR-0035, ADR-0033 and ADR-0038. The samples and production were two different things: the photo of the coach was already in the new version, and production has no "Mi cuenta" for coaches yet.
+- **Made equal:** "Mis documentos" in "Mi cuenta" of the coach, with how many are missing; her disciplines under her name, like the artboard; and in "Inicio" and "Agenda", the personalized classes that were cancelled, as ADR-0038 already said and only the athlete had.
+- **Differences that stay, each with its reason:** address, date of birth, emergency, guardian and health, which nobody uses of a coach (ADR-0035); payments and plan, which a coach does not have; the documents of an athlete are read also by her coaches, and the ones of a coach only by the admins (L88); the reminder before a class, only for athletes (ADR-0010, open topic); the admin sets the photo of a coach and not the one of an athlete (open topic).

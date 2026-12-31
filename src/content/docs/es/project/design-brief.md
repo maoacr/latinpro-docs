@@ -163,7 +163,7 @@ Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 ### 5.1 Inicio
 
 - Clases de hoy (hora, grupo, cantidad de deportistas) con botón "Tomar asistencia".
-- Personalizados asignados hoy y próximos.
+- Personalizados asignados hoy y próximos, y los cancelados con quién los canceló (ADR-0038, L90).
 - Vacío: "No tienes clases hoy".
 
 ### 5.2 Tomar asistencia
@@ -181,7 +181,7 @@ Módulo **"Mi cuenta"** (ADR-0035), igual para deportista, entrenador y admin:
 
 ### 5.5 Mi cuenta
 
-Mismo módulo que 4.5, con nombres, documento, celular, foto y avisos (L89). "Mis documentos" es el de 4.6, con la lista de los entrenadores (L88).
+Mismo módulo que 4.5, con nombres, documento, celular, foto y avisos (L89), y la misma tarjeta de "Mis documentos" de la deportista (L90). "Mis documentos" es el de 4.6, con la lista de los entrenadores (L88).
 
 ### 5.4 Agenda
 

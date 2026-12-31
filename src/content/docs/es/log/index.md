@@ -806,3 +806,13 @@ Después de publicar "Documentos", el equipo preguntó "¿Empiezo ahora con Mi c
 - Queda en el ADR-0035, con ADR-0021 y ADR-0022. Construye lo que pidió L43 y faltaba: la deportista edita sus datos, y los entrenadores y admins tienen su propia "Mi cuenta".
 - **No está en palabras del dueño, lo decidió el equipo:** los nombres que registró la academia son de solo lectura para deportistas y entrenadores, que solo agregan un segundo nombre o apellido que falte, y el admin corrige los suyos; del acudiente principal, quien aceptó los términos, solo cambia el celular; la salud se cambia y se vacía sin volver a aceptar los términos; entrenadores y admins tienen celular, opcional, y no dirección, fecha de nacimiento ni contacto de emergencia; cada persona cambia su propia foto y el admin sigue poniendo la de un entrenador; la auditoría guarda qué campos cambiaron y nunca sus valores.
 - **Abierto:** cómo pasa otra persona a ser el acudiente principal, y dónde lee el admin el celular de un entrenador.
+
+## L90 — 2026-12-31 — El entrenador tiene lo mismo que la deportista
+
+El dueño vio las muestras de L89, antes de publicar nada, y respondió:
+
+> En la vista del entrenador no veo el mismo módulo de mis documentos en caso de que el administrador haya solicitado algunos documentos a los entrenadores, y en la vista del entrenador no veo que pueda cambiar su foto de perfil. No entiendo por qué las inconsistencias.
+
+- Queda en los ADR-0035, ADR-0033 y ADR-0038. Las muestras y producción eran dos cosas distintas: la foto del entrenador ya estaba en la versión nueva, y producción todavía no tiene "Mi cuenta" para entrenadores.
+- **Se igualó:** "Mis documentos" en "Mi cuenta" del entrenador, con cuántos le faltan; sus disciplinas debajo de su nombre, como el artboard; y en "Inicio" y "Agenda", las clases personalizadas canceladas, como ya decía el ADR-0038 y solo tenía la deportista.
+- **Diferencias que quedan, cada una con su razón:** dirección, fecha de nacimiento, emergencia, acudiente y salud, que nadie usa de un entrenador (ADR-0035); pagos y plan, que un entrenador no tiene; los documentos de una deportista los leen también sus entrenadores, y los de un entrenador solo los admins (L88); el recordatorio antes de clase, solo para deportistas (ADR-0010, tema abierto); el admin pone la foto de un entrenador y no la de una deportista (tema abierto).

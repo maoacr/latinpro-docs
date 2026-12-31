@@ -6,7 +6,7 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L43, L66, L77, L89
+- **Log**: L43, L66, L77, L89, L90
 
 ## Decisión
 
@@ -34,7 +34,8 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 | Salud | La cambia y la vacía, siempre opcional | — | — |
 | Foto y avisos de su celular | Los cambia | Los cambia | Los cambia |
 
+- **El entrenador tiene lo mismo que la deportista (log L90):** su foto, sus documentos con cuántos le faltan, la disciplina que dirige debajo de su nombre y los avisos de su celular. Las filas con "—" son la única diferencia: nada en la app usa esos datos de un entrenador o un admin.
+- Un admin no tiene "Mis documentos": la academia solo pide documentos a deportistas y entrenadores (ADR-0033).
 - La tabla la hace cumplir la base de datos, no solo las pantallas: también se rechaza una petición hecha por fuera de la app.
-- A un entrenador y a un admin no se les pide dirección, fecha de nacimiento ni contacto de emergencia: nada en la app los usa.
 - **Auditoría:** guarda quién, cuándo y qué campos cambiaron. Nunca guarda los valores de contacto, acudientes o salud. De un nombre propio guarda el anterior y el nuevo.
 - **Fecha de nacimiento:** cuando no coincide con la marca de menor, ella lee "La academia revisará este cambio" y el admin lo ve en "Inicio". La marca no cambia sola.

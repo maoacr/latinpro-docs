@@ -164,7 +164,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 ### 5.1 Home
 
 - Today's classes (time, group, number of athletes) with a "Tomar asistencia" (Take attendance) button.
-- Private classes assigned today and upcoming.
+- Private classes assigned today and upcoming, and the cancelled ones with who cancelled them (ADR-0038, L90).
 - Empty: "No tienes clases hoy" (You have no classes today).
 
 ### 5.2 Take attendance
@@ -182,7 +182,7 @@ Cases: invalid or future date; mobile with invalid format; photo too large or un
 
 ### 5.5 My account
 
-Same module as 4.5, with names, document, mobile phone, photo and notices (L89). "Mis documentos" is the one of 4.6, with the list of the coaches (L88).
+Same module as 4.5, with names, document, mobile phone, photo and notices (L89), and the same card of "Mis documentos" as the athlete (L90). "Mis documentos" is the one of 4.6, with the list of the coaches (L88).
 
 ### 5.4 Schedule
 

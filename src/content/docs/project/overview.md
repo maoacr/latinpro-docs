@@ -34,7 +34,7 @@ Tournaments come in phase 2 (ADR-0023).
 
 ## State of phase 1
 
-Reviewed on 2026-12-31, with the log at L89. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
+Reviewed on 2026-12-31, with the log at L90. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
 [Open topics](/project/open-topics/) are settled.
 
 | Area | In production | Not built yet |

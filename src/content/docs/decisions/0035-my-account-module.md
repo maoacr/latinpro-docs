@@ -6,7 +6,7 @@ description: Athletes, coaches and admins manage their own personal information 
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L43, L66, L77, L89
+- **Log**: L43, L66, L77, L89, L90
 
 ## Decision
 
@@ -34,7 +34,8 @@ description: Athletes, coaches and admins manage their own personal information 
 | Health | Changes and empties it, always optional | — | — |
 | Photo and notices of her phone | Changes them | Changes them | Changes them |
 
+- **The coach has the same as the athlete (log L90):** her photo, her documents with how many are missing, the discipline she leads under her name, and the notices of her phone. The rows with "—" are the only difference: nothing in the app uses that data of a coach or an admin.
+- An admin has no "Mis documentos": the academy asks documents only of athletes and coaches (ADR-0033).
 - The database enforces the table, not only the screens: a request made outside the app is refused too.
-- A coach and an admin are not asked for address, date of birth or emergency contact: nothing in the app uses them.
 - **Audit:** it keeps who, when and which fields changed. It never keeps the values of contact, guardians or health. Of an own name it keeps the old and the new one.
 - **Date of birth:** when it does not match the minor flag, she reads "La academia revisará este cambio" and the admin sees it in "Inicio". The flag does not change by itself.

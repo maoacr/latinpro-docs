@@ -6,7 +6,7 @@ description: El admin define el horario de la academia y sus cierres, que siguen
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L74, L75, L76, L79, L81
+- **Log**: L74, L75, L76, L79, L81, L90
 
 ## Contexto
 
@@ -69,6 +69,6 @@ Las de un entrenador se muestran antes, junto con las que pierden quienes recibe
 ## Consecuencias
 
 - Marcar una personalizada (Asistió / No asistió) necesita señal: no hace parte de la asistencia sin conexión (ADR-0027). El entrenador tiene los mismos 7 días del ADR-0013.
-- Las deportistas y los entrenadores reciben un aviso de cada cambio (ADR-0039) y lo leen, con su motivo, de primeras en "Inicio", "Mis clases" y "Agenda".
+- Las deportistas y los entrenadores reciben un aviso de cada cambio (ADR-0039) y lo leen, con su motivo, de primeras en "Inicio", "Mis clases" y "Agenda". El entrenador lee también la personalizada que canceló la deportista (log L90).
 - El artboard "Planes personalizados" listaba planes con precio fijo; los planes viven en "Mi plan" (ADR-0013), así que la pantalla del admin muestra clases.
 - Las dos configuraciones de arriba todavía no tienen campo en "Configuración".
