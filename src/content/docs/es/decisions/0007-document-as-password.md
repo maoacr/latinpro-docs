@@ -6,7 +6,7 @@ description: La contraseña es el número de documento; riesgo aceptado por el d
 - **Estado**: Aceptado (riesgo aceptado por el dueño)
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L5, L6, L48, L85, L86
+- **Log**: L5, L6, L48, L85, L86, L97
 
 ## Contexto
 
@@ -26,7 +26,7 @@ Mitigaciones obligatorias:
 
 ## Corregir el documento (log L86)
 
-Solo lo hace el admin, desde la página de la deportista o del entrenador, y confirma después de leer qué cambia:
+Solo lo hace el admin, desde la página de la deportista, del entrenador o de otro admin (log L97), y confirma después de leer qué cambia:
 
 | | Número nuevo | Solo el tipo (de RC a TI) |
 | --- | --- | --- |
@@ -43,6 +43,23 @@ Solo lo hace el admin, desde la página de la deportista o del entrenador, y con
 - La auditoría guarda quién, cuándo, los tipos y si cambió el número. Ningún número, viejo o nuevo, queda en la auditoría ni en los registros del servidor.
 - La app le pregunta a Supabase Auth en cada petición, así que una sesión abierta termina con el siguiente toque. Un token sacado de la app podría seguir leyendo sus propios datos por la API hasta que venza, una hora como máximo.
 
+## Desbloquear una cuenta (log L97)
+
+Un admin abre la cuenta de una deportista, un entrenador u otro admin sin cambiar nada más.
+
+| | La cuenta está bloqueada | La red está bloqueada |
+| --- | --- | --- |
+| Por qué | 5 fallos con un mismo usuario | 30 fallos desde una misma IP |
+| Qué ve el admin | Hasta cuándo, cuántos fallos y "Desbloquear" | Hasta cuándo, y que se puede ingresar desde otra red, como los datos del celular |
+| Si la puede abrir | Sí, y lo confirma | No: protege todas las cuentas, y se abre sola |
+
+- **Dónde:** en la página de cada persona, en "Configuración › Cuentas bloqueadas" y en una nota de "Inicio" cuando hay algo bloqueado. Una cuenta activa sin bloqueo dice "Sin bloqueos".
+- **La hora que se ve es la que obedece el login.** Los dos usan la misma cuenta: intentar durante el bloqueo también cuenta, así que la hora se puede correr.
+- Desbloquear marca los fallos de ese usuario y los conserva, así que la auditoría queda completa. Dejan de contar para la cuenta y **siguen contando para la red**. Desde L97 pasa lo mismo al corregir un documento: antes también bajaba la cuenta de la red.
+- La dirección de la red nunca se muestra, ni siquiera al admin.
+- No muestra la contraseña ni la cambia.
+- La auditoría guarda quién desbloqueó a quién y cuántos fallos había.
+
 ## Contraseñas propias (log L85)
 
 El equipo propuso que cada persona cree su propia contraseña la primera vez que ingresa, y que el admin le dé una temporal a quien la
@@ -51,5 +68,5 @@ olvide. El dueño respondió "Todavía no". Por ahora nada cambia, y se revisa a
 ## Consecuencias
 
 - La toma de una cuenta por alguien que conoce el documento es un riesgo aceptado y documentado.
-- Una cuenta bloqueada por intentos fallidos se vuelve a abrir sola a los 15 minutos. Corregir el número también la abre (log L86). La pantalla del admin para desbloquearla sin cambiar nada (ADR-0036) todavía no está construida.
+- Una cuenta bloqueada por intentos fallidos se vuelve a abrir sola a los 15 minutos. Corregir el número también la abre (log L86). Un admin también la puede desbloquear sin cambiar nada (log L97). Si la persona bloqueada es el único admin, espera esos 15 minutos.
 - Revisar este ADR antes de agregar funciones sensibles de autogestión (pagos hechos por la deportista, datos personales editables).

@@ -6,7 +6,7 @@ description: Authentication uses Supabase Auth; users log in with username and I
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L17
+- **Log**: L17, L97
 
 ## Context
 
@@ -18,7 +18,7 @@ while LatinPro users log in with a generated username (ADR-0006) and their ID do
 - Authentication uses **Supabase Auth**.
 - Each account gets an internal, never-shown email derived from its username, under a domain reserved for this purpose.
   The login screen asks only for username and password; the app maps the username to the internal email.
-- Accounts are created only by the admin, server-side with the service role (no public sign-up; sign-up disabled in Supabase).
+- Accounts, also the ones of other admins, are created only by the admin, server-side with the service role (no public sign-up; sign-up disabled in Supabase).
 - Roles (admin, coach, athlete) live in the application database and are enforced with Postgres Row Level Security.
 
 ## Consequences
@@ -27,4 +27,4 @@ while LatinPro users log in with a generated username (ADR-0006) and their ID do
   endpoint that applies the lockout before calling Supabase Auth.
 - The internal email domain must never receive mail; email-based flows (password reset, magic links) are disabled.
 - The service role key lives only on the server, never in the PWA bundle.
-- **Implementation (L47):** internal email domain is `usuarios.somoslatinpro.com` (no mailbox). A guard trigger lets only an active admin change role, username, document, minor flag or status of **another** account; nobody can change those on their own row. Since L86 the document changes only with `correct_document()`, which changes the password with it (ADR-0007). The first admin is created once per environment with `pnpm admin:bootstrap`, which refuses to run when an admin exists. Document numbers are 6–15 digits.
+- **Implementation (L47):** internal email domain is `usuarios.somoslatinpro.com` (no mailbox). A guard trigger lets only an active admin change role, username, document, minor flag or status of **another** account; nobody can change those on their own row. Since L86 the document changes only with `correct_document()`, which changes the password with it (ADR-0007). The first admin is created once per environment with `pnpm admin:bootstrap`, which refuses to run when an admin exists; the rest are created in the app. Since L97 the role of an admin never changes, and her status changes only with `retire_admin()` and `reactivate_admin()` (ADR-0036). Document numbers are 6–15 digits.

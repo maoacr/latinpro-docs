@@ -21,7 +21,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | `image_question_postponed` | Athletes who left that question for later, and for which text | Only the server | 0040 |
 | `requested_documents` | What the academy asks of the athletes and of the coaches, and whether it still asks it | Whoever is signed in | 0033 |
 | `documents` | File, size and date of what a person delivered for each requested document, and who uploaded it | Herself and admins; the ones of an athlete, also the coaches of her groups. Retiring an athlete deletes them | 0033 |
-| `login_attempts` | Attempts to sign in, for the lockout; the failures before a corrected document are marked and stop counting | Only the server | 0007 |
+| `login_attempts` | Attempts to sign in, for the lockout; the failures before a corrected document or an unlocked account are marked and stop counting for that account, not for its network | Only the server; the admins, with functions that say who is locked and until when | 0007 |
 
 ## Training
 
@@ -66,7 +66,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 
 ## How they are written
 
-- **Through a function**, which checks the role and the rule and saves everything or nothing: plans, charges, payments, credits, groups with their timetable, hours, closures, personalized classes, attendance, documents, the leaving of a coach, what the academy registers of an athlete with her account (`register_athlete_data()`, log L92), and her contact, guardians and emergency contact when she or an admin changes them (`save_athlete_contact()`, log L96).
+- **Through a function**, which checks the role and the rule and saves everything or nothing: plans, charges, payments, credits, groups with their timetable, hours, closures, personalized classes, attendance, documents, the leaving of a coach or an admin, unlocking an account, what the academy registers of an athlete with her account (`register_athlete_data()`, log L92), and her contact, guardians and emergency contact when she or an admin changes them (`save_athlete_contact()`, log L96).
 - **By its owner or an admin**, with RLS: packages, enrollments, Bre-B keys and settings. The first-login form, health and acceptances, only by her; the screens of the admin read them.
 - **With a guard on top of RLS:** triggers keep each person to her own editable fields, by role: names, personal data and the main guardian (ADR-0035, log L89).
 - **By the database itself:** the notices and most of the audit log are written by triggers, in the same transaction as the change.
@@ -75,6 +75,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 ## Rules the tables enforce
 
 - One account per type and number of document, and one per username (ADR-0006). RC only for athletes (log L83). The document changes only with its password (log L86).
+- At least one active admin, always. A lock makes two admins who deactivate each other wait for one another (log L97).
 - One active package per discipline, modality, level and number of classes.
 - A personalized class never overlaps another one of the same coach or of the same athlete, even if two people book at the same second (ADR-0038).
 - One mark per athlete and class (ADR-0013), and one notice per person and event (ADR-0039).

@@ -47,7 +47,9 @@ Production works and stays closed until these are settled (L62).
 - [ ] Notices: whether the coach also gets class reminders, whether another coach for a group is told, and how long notices are kept (ADR-0039).
 - [ ] Whether the athletes get a notice when a price changes what they pay; today "Mi plan" shows it and the admin sees who it reaches (ADR-0037, ADR-0039, L93).
 - [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
-- [ ] Correcting the document of an admin: nobody can in the app, and it is also the password. It belongs with the management of admin accounts (ADR-0006, ADR-0036, L86).
+- [ ] Whether the account of an admin can be deleted. Today it is only deactivated, and the audit log keeps her name. The team recommends leaving it so (ADR-0036, L97).
+- [ ] Levels of admin, for example one without payments. Today every admin sees and changes everything. The team recommends leaving it so until somebody needs less (ADR-0036, L97).
+- [ ] A coach who is also an admin: a document has one account and an account one role, so today she cannot be both (ADR-0006, L97).
 - [ ] How another person becomes the main guardian of a minor. Today nobody can change the name or relationship of the one who accepted the terms, only the mobile phone. The team recommends that the new guardian accepts the terms again (ADR-0021, ADR-0035, L89).
 - [ ] Whether the athlete gets a notice when the admin corrects her contact, her guardians or her emergency contact; today she sees it in "Mi cuenta". The team recommends yes: it protects her if somebody asks the academy for a change in her name (ADR-0036, ADR-0039, L96).
 - [ ] Whether the admin may write health data at registration, as the design drew it; today nobody does before the terms are accepted (ADR-0021, ADR-0022, L92).
