@@ -34,7 +34,7 @@ Tournaments come in phase 2 (ADR-0023).
 
 ## State of phase 1
 
-Reviewed on 2027-01-01, with the log at L102. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
+Reviewed on 2027-01-01, with the log at L103. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
 [Open topics](/project/open-topics/) are settled.
 
 | Area | In production | Not built yet |
@@ -45,7 +45,8 @@ Reviewed on 2027-01-01, with the log at L102. Production is <https://somoslatinp
 | Plans and payments | Monthly packages, price and bundles of personalized classes, plan of the month and of the next one, monthly and first-month charges, Bre-B, receipts, confirming, rejecting, manual payment, deleting the expired receipts | — |
 | Schedules | Groups with one or more levels, hours of the academy, closures, make-ups, week of the three roles | — |
 | Personalized classes | Booking, moving, cancelling and attendance | — |
-| Attendance | Coach and admin, also without signal | Reading the other pages without signal |
+| Attendance | Coach and admin, also without signal | — |
+| Without signal | The classes until the Sunday of next week and the plan of the athlete, with the date of the data | — |
 | Notices | Classes, timetables, payments, new prices and requested documents, on the phone and in the notification center; reminders and their history | — |
 | Accounts | "Mi cuenta" of the three roles: own data, photo and notices of the phone; admin accounts; unlocking an account; changing the main guardian, who accepts the terms | — |
 | Documents | What the admin asks of athletes and coaches, with one PDF or photo for each: each person hers, the admin all, the coach reads the ones of her athletes | — |

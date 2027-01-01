@@ -34,7 +34,7 @@ Los torneos llegan en la fase 2 (ADR-0023).
 
 ## Estado de la fase 1
 
-Revisado el 2027-01-01, con el log en L102. Producción es <https://somoslatinpro.com>. Está cerrada al público hasta resolver los puntos de
+Revisado el 2027-01-01, con el log en L103. Producción es <https://somoslatinpro.com>. Está cerrada al público hasta resolver los puntos de
 [Temas abiertos](/es/project/open-topics/).
 
 | Área | En producción | Todavía sin construir |
@@ -45,7 +45,8 @@ Revisado el 2027-01-01, con el log en L102. Producción es <https://somoslatinpr
 | Planes y pagos | Paquetes mensuales, precio y paquetes de personalizadas, plan del mes y del siguiente, cobro mensual y del primer mes, Bre-B, comprobantes, confirmar, rechazar, pago manual, borrado de los comprobantes vencidos | — |
 | Horarios | Grupos con uno o más niveles, horario de la academia, cierres, reposiciones, semana de los tres roles | — |
 | Personalizadas | Agendar, mover, cancelar y asistencia | — |
-| Asistencia | Entrenador y admin, también sin señal | Leer las demás páginas sin señal |
+| Asistencia | Entrenador y admin, también sin señal | — |
+| Sin señal | Las clases hasta el domingo de la semana siguiente y el plan de la deportista, con la fecha de los datos | — |
 | Avisos | Clases, horarios, pagos, precios nuevos y documentos solicitados, en el celular y en el centro de notificaciones; recordatorios y su historial | — |
 | Cuentas | "Mi cuenta" de los tres roles: sus datos, su foto y los avisos del celular; cuentas de admin; desbloquear una cuenta; cambiar el acudiente principal, que acepta los términos | — |
 | Documentos | Lo que el admin pide a deportistas y entrenadores, con un PDF o foto por cada uno: cada persona los suyos, el admin todos, la entrenadora lee los de sus deportistas | — |

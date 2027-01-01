@@ -990,3 +990,15 @@ The team gave the owner a list of what was left. Its second point was changing t
 - **The safest option until the owner decides:** only an admin starts it, not the family; the permission for photos is asked again, and the earlier yes stops counting; the emergency contact stays as it is, and the screens warn when it is the person who leaves; the pending change does not expire; the admins get no notice when it is accepted.
 - **Nothing is lost:** the earlier acceptances and answers stay as they were, and the change happens whole or not at all, also when the admin cancels it at the same second in which the new guardian accepts.
 - **Open:** the points above that the owner can change, and a minor without a main guardian.
+
+## L103 — 2027-01-01 — The classes and the plan can be read without signal
+
+The team gave the owner the list of what was left to choose from. Number 2 was changing the main guardian, and number 4 was seeing the app without internet: timetable and plan, when only "Asistencia" opened without signal. The owner answered:
+
+> Vamos con la 2 y luego la 4
+
+- Recorded in ADR-0027. It builds the reading that L28 decided and L67 left pending.
+- **Not in the owner's words, decided by the team:** one page "Sin conexión" for each role instead of a copy of every screen; classes until the Sunday of next week; no amounts or payments, not even the ones of the athlete; the copies last 7 days; the reason of a cancelled class is not kept; signing out without signal deletes the copies, and the session itself ends when there is signal.
+- **The artboards** draw a screen without signal that promises saved data in general. They do not draw what it holds, so it uses the cards of "Inicio" and the notice of "Asistencia".
+- **Found on the way:** when the server failed halfway, the error page took the place of the good copy of "Asistencia". Now the earlier copy stays.
+- **Open:** whether seven days is right, and whether the names of the athletes may stay on the devices of coaches and admins. The team recommends both as they are.

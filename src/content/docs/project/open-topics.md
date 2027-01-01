@@ -70,6 +70,8 @@ Production works and stays closed until these are settled (L62).
 - [ ] Whether coaches see which athletes of their groups have no permission for photos; today they do not. The team recommends yes, because they are the ones who film (ADR-0040, L95).
 - [ ] Whether coaches are also asked for permission for their own image; today they are not. The team recommends yes, with the text for adults (ADR-0040, L95).
 - [ ] Whether the academy gets a notice when a permission for photos is withdrawn, and how soon it takes down what is published; today it sees it in the list of athletes. The team recommends the notice (ADR-0039, ADR-0040, L95).
+- [ ] How long a device keeps what it shows without signal. Today 7 days; the team recommends leaving it so (ADR-0027, L103).
+- [ ] Whether the names of the athletes may stay on the devices of coaches and admins, in "Asistencia" and in the personalized classes, until they sign out or 7 days pass. The team recommends yes: without them nobody can take attendance without signal (ADR-0027, L103).
 
 ## Phase 2
 

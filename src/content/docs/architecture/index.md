@@ -15,7 +15,7 @@ One Next.js application and one Supabase project per environment. This page is t
 | **Supabase Postgres** | All the data, the access rules (RLS), the business functions and the scheduled jobs | 0016, 0028 |
 | **Supabase Auth** | Accounts. The username maps to an internal email that nobody sees; public sign-up is off | 0006, 0007, 0015 |
 | **Supabase Storage** | Private buckets `receipts`, `profile-photos`, `documents` and `document-inbox`, opened with short-lived signed links | 0014 |
-| **Service worker** | Opens "Asistencia" without signal and shows the notices of the phone | 0027, 0039 |
+| **Service worker** | Keeps "Sin conexión" and "Asistencia" to read without signal, and shows the notices of the phone | 0027, 0039 |
 | **Push services** | Google, Apple, Mozilla and Microsoft take each encrypted notice to its phone | 0039 |
 
 ## How a request works

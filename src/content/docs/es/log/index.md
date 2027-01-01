@@ -990,3 +990,15 @@ El equipo le dio al dueño una lista de lo que faltaba. Su segundo punto era cam
 - **La opción más segura hasta que el dueño decida:** solo lo inicia un admin, no la familia; el permiso de fotos se pregunta otra vez, y el sí anterior deja de contar; el contacto de emergencia queda como está, y las pantallas avisan cuando es la persona que sale; el cambio pendiente no vence; a los admins no les llega un aviso cuando se acepta.
 - **Nada se pierde:** las aceptaciones y respuestas anteriores quedan como estaban, y el cambio ocurre completo o no ocurre, también si el admin lo cancela en el mismo segundo en que el nuevo acudiente acepta.
 - **Abierto:** los puntos de arriba que el dueño puede cambiar, y una menor sin acudiente principal.
+
+## L103 — 2027-01-01 — Las clases y el plan se pueden leer sin señal
+
+El equipo le dio al dueño la lista de lo que faltaba para escoger. La número 2 era cambiar el acudiente principal, y la número 4 era ver la app sin internet: horarios y plan, cuando solo "Asistencia" abría sin señal. El dueño respondió:
+
+> Vamos con la 2 y luego la 4
+
+- Queda en el ADR-0027. Construye la lectura que L28 decidió y que L67 dejó pendiente.
+- **No está en palabras del dueño, lo decidió el equipo:** una página "Sin conexión" por rol en vez de una copia de cada pantalla; clases hasta el domingo de la semana siguiente; sin valores ni pagos, tampoco los de la deportista; las copias duran 7 días; el motivo de una clase cancelada no se guarda; cerrar sesión sin señal borra las copias, y la sesión termina cuando hay señal.
+- **Los diseños** dibujan una pantalla sin señal que promete datos guardados en general. No dibujan qué tiene, así que usa las tarjetas de "Inicio" y el aviso de "Asistencia".
+- **Encontrado en el camino:** cuando el servidor fallaba a mitad de camino, la página de error tomaba el lugar de la copia buena de "Asistencia". Ahora queda la copia anterior.
+- **Abierto:** si siete días está bien, y si los nombres de las deportistas pueden quedar en los dispositivos de entrenadores y admins. El equipo recomienda dejar las dos como están.
