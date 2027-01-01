@@ -49,7 +49,10 @@ Production works and stays closed until these are settled (L62).
 - [ ] Whether the account of an admin can be deleted. Today it is only deactivated, and the audit log keeps her name. The team recommends leaving it so (ADR-0036, L97).
 - [ ] Levels of admin, for example one without payments. Today every admin sees and changes everything. The team recommends leaving it so until somebody needs less (ADR-0036, L97).
 - [ ] A coach who is also an admin: a document has one account and an account one role, so today she cannot be both (ADR-0006, L97).
-- [ ] How another person becomes the main guardian of a minor. Today nobody can change the name or relationship of the one who accepted the terms, only the mobile phone. In the first login it is settled: who accepts is the main one (L101). Afterwards, the team recommends that the new guardian accepts the terms again (ADR-0021, ADR-0035, L89).
+- [ ] Whether the family can ask for another main guardian from "Mi cuenta". Today they tell the academy, and only an admin starts the change. The team recommends leaving it so: the academy knows who is asking (ADR-0021, ADR-0035, L102).
+- [ ] Whether the admins get a notice when the new main guardian accepts. Today they see it in the record and in "Auditoría". The team recommends leaving it so until somebody needs it (ADR-0021, ADR-0039, L102).
+- [ ] Whether the permission for photos of the guardian before keeps counting until the new one answers. Today it stops counting at once, which is the safest. The lawyer should confirm it (ADR-0040, L102).
+- [ ] A minor without a main guardian, because she was registered as an adult: the admin cannot ask for the change, and the guardian she writes in "Mi cuenta" has not accepted the terms (ADR-0021, ADR-0035, L102).
 - [ ] Athletes with more than two guardians. Today the limit is two (ADR-0021, ADR-0022, L101).
 - [ ] Whether the athlete gets a notice when the admin corrects her contact, her guardians or her emergency contact; today she sees it in "Mi cuenta". The team recommends yes: it protects her if somebody asks the academy for a change in her name (ADR-0036, ADR-0039, L96).
 - [ ] Whether the admin may write health data at registration, as the design drew it; today nobody does before the terms are accepted (ADR-0021, ADR-0022, L92).

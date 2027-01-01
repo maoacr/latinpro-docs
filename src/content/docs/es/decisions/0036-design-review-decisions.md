@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99, L102
 
 ## Contexto
 
@@ -28,6 +28,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - **El admin ve, de cada deportista:** contacto, acudientes, dirección, contacto de emergencia y fecha de nacimiento en "Datos"; la salud en "Salud"; y cada versión aceptada en "Términos", con la fecha y quién aceptó. La deportista los cambia en "Mi cuenta" (ADR-0035, log L92).
 - **El admin corrige, desde "Datos" (log L96):** el celular y la dirección, el contacto de emergencia, el celular del acudiente principal y el segundo acudiente, que puede agregar, cambiar y quitar. También de una deportista inactiva o retirada, que no puede entrar a hacerlo.
   - Nunca el nombre ni el parentesco del acudiente que aceptó los términos (ADR-0021), la fecha de nacimiento, la salud ni las aceptaciones.
+  - Otro acudiente principal es un cambio que esa persona tiene que aceptar: "Cambiar acudiente principal", en "Datos" (ADR-0021, log L102). No tiene artboard: usa el formulario de "Corregir" y las opciones de "elegir plan". "Auditoría" dice quién lo pidió, quién lo canceló y cuándo ocurrió, sin nombres.
   - Antes de su primer ingreso es lo que registró la academia, así que la dirección puede faltar, y ella lo revisa todo. Desde que acepta los términos hasta que termina el formulario, el admin solo lee.
   - Cada corrección queda en la auditoría con el admin y los campos, sin los valores. A ella no le llega un aviso: si debe llegarle es un [tema abierto](/es/project/open-topics/).
 - **Recordatorio de clase 1 hora antes** (ADR-0010).

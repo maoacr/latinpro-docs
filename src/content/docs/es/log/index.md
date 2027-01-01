@@ -977,3 +977,16 @@ Cuando le preguntaron dónde pasó, el dueño respondió:
 - **Enviar un paso dos veces no cambia nada.** Una sesión que terminó la lleva a ingresar de nuevo, sigue donde iba, y el registro del servidor dice por qué, sin datos personales.
 - **Deportistas que aceptaron antes de esto:** puede faltar el acudiente principal que registró la academia, o el segundo puede estar dos veces. "Auditoría" muestra que la deportista quitó el "Acudiente principal". Los valores no se guardan ahí, así que el admin los escribe otra vez en "Datos".
 - **Abierto:** cómo pasa otra persona a ser el acudiente principal después del primer ingreso, y las deportistas con más de dos acudientes.
+
+## L102 — 2027-01-01 — Otra persona pasa a ser el acudiente principal, y acepta los términos
+
+El equipo le dio al dueño una lista de lo que faltaba. Su segundo punto era cambiar el acudiente principal, que no se podía después del primer ingreso; el nuevo acudiente aceptaría otra vez los términos. El cuarto era leer la app sin conexión. El dueño respondió:
+
+> Vamos con la 2 y luego la 4
+
+- Queda en el ADR-0021, con los ADR-0035, ADR-0036, ADR-0039 y ADR-0040. Cierra el tema abierto de L89 y L101.
+- **Dicho al dueño con la lista:** el de ahora sigue siendo el acudiente principal hasta que el nuevo acepte.
+- **No está en palabras del dueño, lo decidió el equipo:** lo inicia el admin desde "Datos" y dice quién queda como segundo; el nuevo acudiente acepta en la cuenta de la deportista, con su documento; lo puede dejar para después, y nunca bloquea a la deportista; el admin lo puede cancelar hasta entonces; a la deportista le llega un aviso que no nombra a nadie; mientras espera, solo pueden cambiar los celulares de los acudientes.
+- **La opción más segura hasta que el dueño decida:** solo lo inicia un admin, no la familia; el permiso de fotos se pregunta otra vez, y el sí anterior deja de contar; el contacto de emergencia queda como está, y las pantallas avisan cuando es la persona que sale; el cambio pendiente no vence; a los admins no les llega un aviso cuando se acepta.
+- **Nada se pierde:** las aceptaciones y respuestas anteriores quedan como estaban, y el cambio ocurre completo o no ocurre, también si el admin lo cancela en el mismo segundo en que el nuevo acudiente acepta.
+- **Abierto:** los puntos de arriba que el dueño puede cambiar, y una menor sin acudiente principal.

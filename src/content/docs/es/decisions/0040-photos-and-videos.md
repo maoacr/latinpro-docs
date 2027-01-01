@@ -6,7 +6,7 @@ description: Un sí o un no aparte de los términos, que firma el acudiente de u
 - **Estado**: Aceptado, construido
 - **Fecha**: 2026-12-31
 - **Engram**: latinpro/image-use
-- **Log**: L95
+- **Log**: L95, L102
 
 ## Contexto
 
@@ -30,6 +30,7 @@ silencio nunca es un sí (art. 7).
 
 - **Cuándo se pregunta:** en el primer ingreso, justo después de los términos; y en la siguiente visita, a quien ya usa la app o respondió una versión anterior.
 - **"Responder después"** y "Firmar después" siguen sin respuesta, porque el acudiente puede no estar ahí. No se vuelve a preguntar por el mismo texto: desde ahí es un pendiente más en "Documentos", y también cuenta en "Inicio", en "Mi cuenta" y en lo que el admin ve de sus documentos. Es de la app, así que nadie lo edita ni lo quita de la lista.
+- **Otro acudiente principal (log L102):** la respuesta del anterior deja de contar cuando el nuevo acepta los términos, aunque el texto sea el mismo, y se le pregunta al nuevo. Mientras no responda es un no: el perfil dice "Fotos: sin permiso". Las respuestas anteriores quedan.
 - **Al cumplir 18:** el sí del acudiente deja de contar ese día, por su fecha de nacimiento. Ella responde cuando el admin cambia su marca de menor. Hasta entonces nadie puede decir que sí, porque ella escribe su propia fecha de nacimiento y eso no puede dejar decidir a una menor.
 - **Una menor con los términos aceptados sin acudiente** (se registró por error como adulta) no puede tener un sí hasta que un acudiente los acepte.
 - **El admin lo ve** como "Fotos: con permiso" o "Fotos: sin permiso" en el encabezado de cada perfil, con cada respuesta en "Términos"; y la lista de deportistas tiene un filtro, donde "Sin permiso" incluye a quien no ha respondido. **"Permiso retirado"** marca un no después de un sí, porque puede haber algo que quitar.
