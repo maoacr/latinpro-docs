@@ -62,7 +62,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | `push_subscriptions` | The phones that take notices | Only the server | 0039 |
 | `settings` | Business values | The public ones, everyone signed in; all, admins | 0036 |
 | `payment_due_days` | Last day to pay from each month on; before the first row, the setting | Everyone signed in | 0036 |
-| `audit_log` | Who changed what and when; it only grows | Admins | 0036 |
+| `audit_log` | Who changed what and when; it only grows | Admins; the screen reads it with `audit_entries()`, which puts the rows of one step together (log L99) | 0036 |
 
 ## How they are written
 

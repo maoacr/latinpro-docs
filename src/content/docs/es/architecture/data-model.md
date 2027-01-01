@@ -62,7 +62,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `push_subscriptions` | Los celulares que reciben avisos | Solo el servidor | 0039 |
 | `settings` | Valores de negocio | Los públicos, quien haya ingresado; todos, los admins | 0036 |
 | `payment_due_days` | Último día para pagar desde cada mes; antes de la primera fila, la configuración | Quien tenga sesión | 0036 |
-| `audit_log` | Quién cambió qué y cuándo; solo crece | Los admins | 0036 |
+| `audit_log` | Quién cambió qué y cuándo; solo crece | Los admins; la pantalla la lee con `audit_entries()`, que junta las filas de un mismo paso (log L99) | 0036 |
 
 ## Cómo se escriben
 
