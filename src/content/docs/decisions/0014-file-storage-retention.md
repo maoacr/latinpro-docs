@@ -6,7 +6,7 @@ description: Files live in a private Supabase Storage bucket, are compressed bef
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94, L95
+- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94, L95, L100
 
 ## Context
 
@@ -53,9 +53,18 @@ rebuilds the file without metadata and uploads it. Only the owner and active adm
 
 Deleting a receipt file never deletes the payment record (amount, period, status history, who confirmed).
 
+**Deleting the expired receipts (log L100).** The job `receipt-retention` looks every hour for the receipts whose date already passed (ADR-0028).
+
+- Each submission keeps its own date, so a receipt that was rejected and replaced by another one is deleted too, on its own day.
+- One still "Por confirmar" is never deleted, even past its date: it waits until the admin confirms or rejects it.
+- The file is deleted first. The database writes it down only when the file is really gone, so a run that stops halfway is finished by the next one, and running it twice changes nothing.
+- The athlete and the admin read "Comprobante eliminado por antigüedad" where the receipt was. The month, the amount, the dates, the reference and the history stay the same. "Auditoría" says that the system deleted it.
+- A deleted receipt cannot be recovered from the app.
+
 ## Consequences
 
-- A scheduled job deletes expired files and records each deletion. It is **not built yet**: the app already saves when each receipt expires, and the first ones do so 12 months after they were uploaded.
+- A scheduled job deletes the expired receipts and records each deletion. None expires before 6 months, the shortest time the admin can choose.
+- A receipt rejected and replaced before this job existed had no date of its own. It is kept 60 months, the longest time there is, so nothing is deleted early.
 - A retired athlete who returns must upload her documents again (ADR-0033).
 - The hourly job `document-cleanup` deletes the files that no document and no permission uses: an upload left halfway, or a deletion that did not reach the file (ADR-0028).
 - Size limits: receipts 5 MB and documents 10 MB (settings, log L57). They count before the optimization, because the file has to travel.

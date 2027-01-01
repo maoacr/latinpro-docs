@@ -6,7 +6,7 @@ description: Los archivos viven en un bucket privado de Supabase Storage, se com
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94, L95
+- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94, L95, L100
 
 ## Contexto
 
@@ -53,9 +53,18 @@ rehace el archivo sin metadatos y lo sube. Solo la dueña y los admins activos p
 
 Borrar el archivo de un comprobante nunca borra el registro del pago (monto, periodo, historial de estados, quién confirmó).
 
+**Borrado de los comprobantes vencidos (log L100).** La tarea `receipt-retention` busca cada hora los comprobantes cuya fecha ya pasó (ADR-0028).
+
+- Cada envío guarda su propia fecha, así que un comprobante rechazado y reemplazado por otro también se borra, en su día.
+- Uno que sigue "Por confirmar" nunca se borra, aunque ya pasara su fecha: espera a que el admin lo confirme o lo rechace.
+- Primero se borra el archivo. La base de datos lo anota solo cuando el archivo de verdad ya no está, así que una ejecución que se corta la termina la siguiente, y ejecutarla dos veces no cambia nada.
+- La deportista y el admin leen "Comprobante eliminado por antigüedad" donde estaba el comprobante. El mes, el monto, las fechas, la referencia y el historial quedan iguales. "Auditoría" dice que lo borró el sistema.
+- Un comprobante borrado no se puede recuperar desde la app.
+
 ## Consecuencias
 
-- Una tarea programada borra los archivos vencidos y registra cada borrado. **Todavía no está construida**: la app ya guarda cuándo vence cada comprobante, y los primeros vencen 12 meses después de subirlos.
+- Una tarea programada borra los comprobantes vencidos y registra cada borrado. Ninguno vence antes de 6 meses, el menor tiempo que el admin puede elegir.
+- Un comprobante rechazado y reemplazado antes de que existiera esta tarea no tenía fecha propia. Se conserva 60 meses, el mayor tiempo que hay, para no borrar nada antes de tiempo.
 - Una deportista retirada que vuelve tiene que subir sus documentos de nuevo (ADR-0033).
 - La tarea de cada hora `document-cleanup` borra los archivos que ningún documento ni permiso usa: una subida que quedó a medias, o un borrado que no alcanzó el archivo (ADR-0028).
 - Límites de tamaño: comprobantes 5 MB y documentos 10 MB (configuraciones, log L57). Cuentan antes de la optimización, porque el archivo tiene que viajar.

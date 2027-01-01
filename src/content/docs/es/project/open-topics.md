@@ -54,6 +54,7 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Si el admin puede escribir datos de salud en el alta, como lo dibujó el diseño; hoy nadie lo hace antes de aceptar los términos (ADR-0021, ADR-0022, L92).
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
 - [ ] Si las entrenadoras ven las fotos de sus deportistas; el diseño las dibuja en la lista de asistencia, y hoy no las ven (ADR-0036, L66).
+- [ ] Un comprobante subido pero nunca enviado, porque el navegador se cerró a mitad: nadie lo usa, no tiene fecha y ninguna tarea lo borra. El equipo recomienda borrarlo después de un día, como los documentos sin terminar (ADR-0014, L100).
 - [ ] La foto de una deportista retirada: borrarla de inmediato, como sus documentos, o conservarla; hoy se conserva (ADR-0014, L66).
 - [ ] Días que tiene un entrenador para marcar o corregir una clase; hoy son 7, y el admin no tiene límite (ADR-0013, L67).
 - [ ] Si una clase que nadie marcó cuenta en "Asistencias del mes"; hoy no cuenta (ADR-0013, L67).

@@ -941,3 +941,15 @@ El equipo le contó al dueño el orden de lo que falta por construir, con el vis
 - **La opción más segura hasta que el dueño decida:** se guarda sin fecha de vencimiento, nadie lo puede editar ni borrar, y no se puede descargar.
 - **Encontrado de paso:** el motivo de un estado, que puede ser una lesión, y el texto libre de una ausencia o de una clase cancelada quedan para siempre en la auditoría. La pantalla no los muestra. El equipo recomienda dejar de guardarlos ahí.
 - **Abierto:** cuánto tiempo se guarda, esos motivos, y descargarlo.
+
+## L100 — 2027-01-01 — Los comprobantes vencidos se borran
+
+El equipo le contó al dueño el orden de lo que falta por construir, con la tarea que borra los comprobantes vencidos después del visor de auditoría. El dueño respondió:
+
+> Sí, sigue en ese orden
+
+- Queda en los ADR-0014 y ADR-0028. Construye el borrado decidido en L15, con los meses que el admin elige desde L94.
+- **No está en palabras del dueño, lo decidió el equipo:** se ejecuta cada hora; un comprobante "Por confirmar" espera al admin, aunque ya pasara su fecha; uno rechazado y reemplazado se borra en su propia fecha; la deportista también lee que se borró; el borrado queda en el historial del pago y en "Auditoría".
+- **No depende de los avisos del celular:** la app conecta la tarea cuando se envía un comprobante.
+- **Encontrado de paso:** la página del admin decía "eliminado por antigüedad" también cuando el archivo no se podía abrir por otra razón. Ahora solo lo dice cuando se borró.
+- **Abierto:** los comprobantes subidos pero nunca enviados.

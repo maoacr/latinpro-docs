@@ -60,7 +60,7 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 
 - El aviso se escribe en la misma transacción que el cambio: sin cambio no hay aviso, y al revés.
 - Una tarea de pg_cron, cada minuto, escribe los recordatorios que ya tocan y, solo cuando algo espera, llama a la app (`/api/avisos`) con el secreto compartido (ADR-0028). La app los envía con el estándar Web Push y devuelve el resultado.
-- La app le da a la base de datos su dirección y el secreto cuando se activa un dispositivo, y Supabase Vault los guarda cifrados. Nadie los copia a mano.
+- La app le da a la base de datos su dirección y el secreto cuando se activa un dispositivo o se envía un comprobante (ADR-0028), y Supabase Vault los guarda cifrados. Nadie los copia a mano.
 - Si el servicio está ocupado se intenta de nuevo, hasta tres veces. Un dispositivo que ya no existe se olvida. Un aviso de más de 12 horas ya no se envía al celular, y un recordatorio de clase nunca llega después de que la clase empieza.
 - La app envía solo a los servicios push de los navegadores (Google, Apple, Mozilla y Microsoft). El texto viaja cifrado hasta el dispositivo.
 

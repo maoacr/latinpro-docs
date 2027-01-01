@@ -54,6 +54,7 @@ Production works and stays closed until these are settled (L62).
 - [ ] Whether the admin may write health data at registration, as the design drew it; today nobody does before the terms are accepted (ADR-0021, ADR-0022, L92).
 - [ ] Whether the admin can add or remove the photo of an athlete; today only she does (ADR-0035, L66).
 - [ ] Whether coaches see the photos of their athletes; the design draws them in the attendance list, and today they do not (ADR-0036, L66).
+- [ ] A receipt uploaded but never sent, because the browser closed halfway: nobody uses it, it has no date, and no job deletes it. The team recommends deleting it after a day, like the unfinished documents (ADR-0014, L100).
 - [ ] The photo of a retired athlete: delete it at once, like her documents, or keep it; today it is kept (ADR-0014, L66).
 - [ ] Days a coach has to mark or correct a class; today 7, and the admin has no limit (ADR-0013, L67).
 - [ ] Whether a class nobody marked counts in "Asistencias del mes"; today it does not (ADR-0013, L67).
