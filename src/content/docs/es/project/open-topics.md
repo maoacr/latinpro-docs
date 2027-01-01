@@ -47,7 +47,9 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa que un grupo cambia de entrenador, y cuánto tiempo se guardan (ADR-0039).
 - [ ] Si las deportistas reciben un aviso cuando un precio cambia lo que pagan; hoy "Mi plan" lo muestra y el admin ve a quiénes les cambia (ADR-0037, ADR-0039, L93).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
-- [ ] Corregir el documento de un admin: nadie puede hacerlo en la app, y también es su contraseña. Va con la gestión de cuentas de admin (ADR-0006, ADR-0036, L86).
+- [ ] Si se puede eliminar la cuenta de un admin. Hoy solo se da de baja, y la auditoría conserva su nombre. El equipo recomienda dejarlo así (ADR-0036, L97).
+- [ ] Niveles de admin, por ejemplo uno sin pagos. Hoy todos los admins ven y cambian todo. El equipo recomienda dejarlo así hasta que alguien necesite menos (ADR-0036, L97).
+- [ ] Un entrenador que también es admin: un documento tiene una sola cuenta y una cuenta un solo rol, así que hoy no puede ser las dos cosas (ADR-0006, L97).
 - [ ] Cómo pasa otra persona a ser el acudiente principal de una menor. Hoy nadie puede cambiar el nombre ni el parentesco de quien aceptó los términos, solo el celular. El equipo recomienda que el nuevo acudiente acepte otra vez los términos (ADR-0021, ADR-0035, L89).
 - [ ] Si a la deportista le llega un aviso cuando el admin corrige su contacto, sus acudientes o su contacto de emergencia; hoy lo ve en "Mi cuenta". El equipo recomienda que sí: la protege si alguien le pide a la academia un cambio en su nombre (ADR-0036, ADR-0039, L96).
 - [ ] Si el admin puede escribir datos de salud en el alta, como lo dibujó el diseño; hoy nadie lo hace antes de aceptar los términos (ADR-0021, ADR-0022, L92).

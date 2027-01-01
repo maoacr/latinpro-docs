@@ -6,7 +6,7 @@ description: The password is the user's ID document number; risk accepted by the
 - **Status**: Accepted (risk accepted by the owner)
 - **Date**: 2026-12-26
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L5, L6, L48, L85, L86
+- **Log**: L5, L6, L48, L85, L86, L97
 
 ## Context
 
@@ -25,7 +25,7 @@ Mandatory mitigations:
 
 ## Correcting the document (log L86)
 
-Only the admin does it, from the page of the athlete or the coach, and confirms it after reading what changes:
+Only the admin does it, from the page of the athlete, the coach or another admin (log L97), and confirms it after reading what changes:
 
 | | New number | Only the type (RC to TI) |
 | --- | --- | --- |
@@ -42,6 +42,23 @@ Only the admin does it, from the page of the athlete or the coach, and confirms 
 - The audit log keeps who, when, the types and whether the number changed. No number, old or new, is in the audit log or in the server logs.
 - The app asks Supabase Auth in every request, so an open session ends with the next tap. A token taken out of the app would still read its own data through the API until it expires, one hour at most.
 
+## Unlocking an account (log L97)
+
+An admin opens the account of an athlete, a coach or another admin without changing anything else.
+
+| | The account is locked | The network is locked |
+| --- | --- | --- |
+| Why | 5 failures with one username | 30 failures from one IP |
+| What the admin sees | Until when, how many failures and "Desbloquear" | Until when, and that signing in from another network works, like the data of the phone |
+| Can she open it | Yes, and confirms it | No: it protects every account, and it opens on its own |
+
+- **Where:** on the page of each person, in "Configuración › Cuentas bloqueadas", and in a note of "Inicio" when something is locked. An active account that is not locked says "Sin bloqueos".
+- **The hour shown is the one the login obeys.** Both use the same count: trying while locked also counts, so the hour can move.
+- Unlocking marks the failures of that username and keeps them, so the audit stays whole. They stop counting for the account and **keep counting for the network**. Since L97 the same happens when a document is corrected: before, it also lowered the count of the network.
+- The address of the network is never shown, not even to the admin.
+- It neither shows the password nor changes it.
+- The audit log keeps who unlocked whom and how many failures there were.
+
 ## Own passwords (log L85)
 
 The team proposed that each person creates her own password the first time she signs in, and that the admin gives a temporary one to whoever
@@ -50,5 +67,5 @@ forgets it. The owner answered "Todavía no". Nothing changes for now, and it is
 ## Consequences
 
 - Account takeover by someone who knows the document is an accepted, documented risk.
-- An account locked by failed attempts opens again on its own after 15 minutes. Correcting the number also opens it (log L86). The admin screen to unlock it without changing anything (ADR-0036) is not built yet.
+- An account locked by failed attempts opens again on its own after 15 minutes. Correcting the number also opens it (log L86). An admin can also unlock it without changing anything (log L97). When the only admin is the one locked out, she waits those 15 minutes.
 - Revisit this ADR before adding sensitive self-service features (payments by the athlete, editable personal data).

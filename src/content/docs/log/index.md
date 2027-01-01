@@ -905,3 +905,14 @@ With the whole record in production, the team asked "¿Añado que el admin pueda
 - **Not in the owner's words, decided by the team:** it includes the mobile phone of the main guardian and the second guardian, the most common change, without touching who accepted the terms; the admin uses the forms of "Mi cuenta", because no artboard draws them; inactive and retired athletes can be corrected too; while she fills in her first login the admin only reads; the contact and the guardians have a card each in "Datos", with "Corregir" in its title.
 - **Nobody overwrites without knowing:** if the athlete and the admin change the same data at the same time, the second one is told, nothing is written, and the form offers to load the current data.
 - **Left open:** whether the athlete gets a notice of the correction.
+
+## L97 — 2026-12-31 — Admin accounts and unlocking an account
+
+The team told the owner the order of what is left to build, with the accounts ("other admins, unlock") after the settings. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0036, ADR-0007, ADR-0006 and ADR-0015. It builds what L45 added to phase 1 and was missing.
+- **Not in the owner's words, decided by the team:** the academy always has an active admin; nobody deactivates herself; an admin is deactivated with a reason, as L56 says, and can come back; every admin can do everything; an admin account is not deleted; a lock of the network is explained and never opened by hand, and unlocking an account does not lower its count; both screens are in "Configuración", and each person's page says whether her account is locked.
+- **Another admin corrects the document of an admin.** It was open since L86, and the team recommended it: without it, a mistake when registering an admin left her with a wrong password for good. Nobody corrects her own.
+- **Open:** deleting an admin account, levels of admin, and a coach who is also an admin.

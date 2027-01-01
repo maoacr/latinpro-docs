@@ -905,3 +905,14 @@ Con la ficha completa en producción, el equipo preguntó "¿Añado que el admin
 - **No está en palabras del dueño, lo decidió el equipo:** incluye el celular del acudiente principal y el segundo acudiente, que es el cambio más común, sin tocar quién aceptó los términos; el admin usa los formularios de "Mi cuenta", porque ningún artboard los dibuja; también se corrige a deportistas inactivas y retiradas; mientras ella llena su primer ingreso el admin solo lee; el contacto y los acudientes tienen cada uno su tarjeta en "Datos", con "Corregir" en el título.
 - **Nadie sobrescribe sin saberlo:** si la deportista y el admin cambian lo mismo a la vez, al segundo se le avisa, no se escribe nada y el formulario ofrece cargar los datos actuales.
 - **Queda abierto:** si a la deportista le llega un aviso de la corrección.
+
+## L97 — 2026-12-31 — Cuentas de admin y desbloquear una cuenta
+
+El equipo le contó al dueño el orden de lo que falta por construir, con las cuentas ("otros admins, desbloquear") después de la configuración. El dueño respondió:
+
+> Sí, sigue en ese orden
+
+- Queda en los ADR-0036, ADR-0007, ADR-0006 y ADR-0015. Construye lo que L45 agregó a la fase 1 y faltaba.
+- **No está en palabras del dueño, lo decidió el equipo:** la academia siempre tiene un admin activo; nadie se da de baja a sí mismo; un admin se da de baja con un motivo, como dice L56, y puede volver; todos los admins pueden hacer todo; la cuenta de un admin no se elimina; el bloqueo de la red se explica y nunca se abre a mano, y desbloquear una cuenta no baja su conteo; las dos pantallas están en "Configuración", y la página de cada persona dice si su cuenta está bloqueada.
+- **Otro admin corrige el documento de un admin.** Estaba abierto desde L86, y el equipo lo recomendó: sin eso, un error al registrar a un admin lo dejaba para siempre con una contraseña equivocada. Nadie corrige el suyo.
+- **Abierto:** eliminar la cuenta de un admin, los niveles de admin y un entrenador que también es admin.

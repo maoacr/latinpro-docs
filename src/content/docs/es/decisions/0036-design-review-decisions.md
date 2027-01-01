@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97
 
 ## Contexto
 
@@ -31,7 +31,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - Antes de su primer ingreso es lo que registró la academia, así que la dirección puede faltar, y ella lo revisa todo. Desde que acepta los términos hasta que termina el formulario, el admin solo lee.
   - Cada corrección queda en la auditoría con el admin y los campos, sin los valores. A ella no le llega un aviso: si debe llegarle es un [tema abierto](/es/project/open-topics/).
 - **Recordatorio de clase 1 hora antes** (ADR-0010).
-- **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista. Todavía sin construir: el visor de auditoría, la gestión de cuentas de admin y desbloquear una cuenta.
+- **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista. Todavía sin construir: el visor de auditoría.
 - **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Todos son configuraciones en la base de datos, y lo que el admin puede cambiar está en "Configuración", con los límites y desde cuándo cuenta cada uno (log L94, abajo), y el precio de la clase personalizada en "Paquetes" (log L93). Como mínimo:
   - ventana de pago (días 1–5);
   - frecuencia y hora de los recordatorios después de la ventana de pago;
@@ -41,6 +41,18 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - llaves Bre-B;
   - días que tiene un entrenador para marcar una clase (por defecto 7, log L67);
   - duración de una clase personalizada (60 minutos por defecto) y anticipación de los cambios de la deportista (24 horas por defecto) (ADR-0038).
+
+## Resuelto (log L97)
+
+- **Las cuentas de admin** están en "Configuración › Cuentas de admin": lista, cuenta nueva con su tarjeta de credenciales, dar de baja con un motivo (log L56) y reactivar.
+- **La academia siempre tiene un admin activo.** La base de datos se niega a dejarla sin ninguno, también cuando dos admins se dan de baja el uno al otro en el mismo instante: uno lo logra y el otro lee qué pasó.
+- **Nadie se da de baja a sí mismo** ni corrige su propio documento. Su propia fila abre "Mi cuenta".
+- **Un admin dado de baja** pierde el acceso de inmediato, se cierran sus sesiones abiertas y sus dispositivos dejan de recibir avisos. Lo que hizo queda en la auditoría con su nombre. Si vuelve, mantiene su usuario y su contraseña.
+- **Otro admin corrige el documento de un admin,** con la misma pantalla y las mismas reglas que para un entrenador (ADR-0007). El nombre, el celular y la foto los cambia solo esa persona (ADR-0035).
+- **No hay "Eliminar" ni niveles de admin:** todos los admins ven y cambian todo, y el formulario de una cuenta nueva lo dice. Los dos son [temas abiertos](/es/project/open-topics/).
+- **Desbloquear una cuenta** está en el ADR-0007.
+- **Diferencias con los artboards:** el diseño no dibuja cómo llegar a ninguna de las dos pantallas y pone "Cuentas bloqueadas" en "Deportistas"; las dos van en "Configuración", porque las cuentas bloqueadas son de los tres roles. Dar de baja es una página y no una ventana, porque pide un motivo, como con un entrenador. La lista lleva la foto, como "Entrenadores".
+- Cada uno de estos cambios queda en la auditoría con el admin que lo hizo. Ningún número de documento queda en la auditoría.
 
 ## Resuelto (log L56)
 

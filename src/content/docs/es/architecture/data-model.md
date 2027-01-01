@@ -21,7 +21,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `image_question_postponed` | Las deportistas que dejaron esa pregunta para después, y para cuál texto | Solo el servidor | 0040 |
 | `requested_documents` | Lo que la academia pide a las deportistas y a los entrenadores, y si todavía lo pide | Quien haya ingresado | 0033 |
 | `documents` | Archivo, tamaño y fecha de lo que entregó una persona para cada documento solicitado, y quién lo subió | Ella y los admins; los de una deportista, también los entrenadores de sus grupos. Retirar a una deportista los borra | 0033 |
-| `login_attempts` | Intentos de ingreso, para el bloqueo; los fallos de antes de corregir un documento quedan marcados y dejan de contar | Solo el servidor | 0007 |
+| `login_attempts` | Intentos de ingreso, para el bloqueo; los fallos de antes de corregir un documento o desbloquear una cuenta quedan marcados y dejan de contar para esa cuenta, no para su red | Solo el servidor; los admins, con funciones que dicen quién está bloqueado y hasta cuándo | 0007 |
 
 ## Entrenamiento
 
@@ -66,7 +66,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 
 ## Cómo se escriben
 
-- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos, la baja de un entrenador, lo que la academia registra de una deportista con su cuenta (`register_athlete_data()`, log L92), y su contacto, acudientes y contacto de emergencia cuando los cambia ella o un admin (`save_athlete_contact()`, log L96).
+- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos, la baja de un entrenador o un admin, desbloquear una cuenta, lo que la academia registra de una deportista con su cuenta (`register_athlete_data()`, log L92), y su contacto, acudientes y contacto de emergencia cuando los cambia ella o un admin (`save_athlete_contact()`, log L96).
 - **Por su dueña o un admin**, con RLS: paquetes, inscripciones, llaves Bre-B y configuraciones. El formulario del primer ingreso, la salud y las aceptaciones, solo ella; las pantallas del admin los leen.
 - **Con una guarda además de RLS:** unos triggers dejan a cada persona solo en los campos que puede editar según su rol: nombres, datos personales y acudiente principal (ADR-0035, log L89).
 - **Por la misma base:** los avisos y casi toda la auditoría los escriben triggers, en la misma transacción del cambio.
@@ -75,6 +75,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 ## Reglas que hacen cumplir las tablas
 
 - Una cuenta por tipo y número de documento, y una por usuario (ADR-0006). RC solo para deportistas (log L83). El documento cambia solo junto con su contraseña (log L86).
+- Siempre hay al menos un admin activo. Un candado hace que dos admins que se dan de baja el uno al otro esperen su turno (log L97).
 - Un paquete activo por disciplina, modalidad, nivel y cantidad de clases.
 - Una personalizada nunca se cruza con otra del mismo entrenador ni de la misma deportista, aunque dos personas agenden en el mismo segundo (ADR-0038).
 - Una marca por deportista y clase (ADR-0013), y un aviso por persona y suceso (ADR-0039).

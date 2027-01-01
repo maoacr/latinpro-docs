@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97
 
 ## Context
 
@@ -31,7 +31,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - Before her first login it is what the academy registered, so the address can be missing, and she reviews it all. From the moment she accepts the terms until she finishes the form, the admin only reads.
   - Every correction is audited with the admin and the fields, without the values. She gets no notice: whether she should is an [open topic](/project/open-topics/).
 - **Class reminder 1 hour before** (ADR-0010).
-- **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view. Not built yet: the audit log viewer, the management of admin accounts and unlocking an account.
+- **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view. Not built yet: the audit log viewer.
 - **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database, and what the admin can change is in "Configuración", with the limits and the starting date of each one (log L94, below), and the price of a personalized class in "Paquetes" (log L93). At least:
   - payment due window (days 1–5);
   - reminder frequency and hour after the due window;
@@ -41,6 +41,18 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - Bre-B keys;
   - days a coach has to mark a class (default 7, log L67);
   - length of a personalized class (default 60 minutes) and notice for the changes of an athlete (default 24 hours) (ADR-0038).
+
+## Resolved (log L97)
+
+- **Admin accounts** are in "Configuración › Cuentas de admin": list, new account with its credentials card, deactivating with a reason (log L56) and bringing back.
+- **The academy always has an active admin.** The database refuses to leave it without one, also when two admins deactivate each other at the same moment: one of the two succeeds and the other reads what happened.
+- **Nobody deactivates herself,** nor corrects her own document. Her own row opens "Mi cuenta".
+- **A deactivated admin** loses the access at once, her open sessions end and her devices stop receiving notices. What she did stays in the audit log with her name. Brought back, she keeps her username and her password.
+- **Another admin corrects the document of an admin,** with the same screen and the same rules as for a coach (ADR-0007). Names, mobile phone and photo are changed only by herself (ADR-0035).
+- **There is no "Eliminar" and there are no levels of admin:** every admin sees and changes everything, and the form of a new account says so. Both are [open topics](/project/open-topics/).
+- **Unlocking an account** is in ADR-0007.
+- **Departures from the artboards:** the design has no way in to either screen and draws "Cuentas bloqueadas" under "Deportistas"; both go in "Configuración", because the locked accounts are of the three roles. Deactivating is a page and not a window, because it asks for a reason, as with a coach. The list has the photo, like "Entrenadores".
+- Every one of these changes is audited with the admin who made it. No document number is in the audit log.
 
 ## Resolved (log L56)
 
