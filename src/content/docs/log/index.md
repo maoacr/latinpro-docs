@@ -977,3 +977,16 @@ Asked where it happened, the owner answered:
 - **Sending a step twice changes nothing.** A session that ended takes her to sign in, she continues where she was, and the log says why, without personal data.
 - **Athletes who accepted before this:** the main guardian the academy registered can be missing, or the second one can be twice. "Auditoría" shows "Acudiente principal" removed by the athlete. The values are not kept there, so the admin writes them again in "Datos".
 - **Open:** how another person becomes the main guardian after the first login, and athletes with more than two guardians.
+
+## L102 — 2027-01-01 — Another person becomes the main guardian, and accepts the terms
+
+The team gave the owner a list of what was left. Its second point was changing the main guardian, which could not be done after the first login; the new guardian would accept the terms again. The fourth was reading the app without a connection. The owner answered:
+
+> Vamos con la 2 y luego la 4
+
+- Recorded in ADR-0021, with ADR-0035, ADR-0036, ADR-0039 and ADR-0040. It closes the open topic of L89 and L101.
+- **Told to the owner with the list:** the one of now stays as the main guardian until the new one accepts.
+- **Not in the owner's words, decided by the team:** the admin starts it from "Datos" and says who stays as the second one; the new guardian accepts in the account of the athlete, with her ID document; she can leave it for later, and it never blocks the athlete; the admin can cancel it until then; the athlete gets a notice that names nobody; while it waits, only the phones of the guardians can change.
+- **The safest option until the owner decides:** only an admin starts it, not the family; the permission for photos is asked again, and the earlier yes stops counting; the emergency contact stays as it is, and the screens warn when it is the person who leaves; the pending change does not expire; the admins get no notice when it is accepted.
+- **Nothing is lost:** the earlier acceptances and answers stay as they were, and the change happens whole or not at all, also when the admin cancels it at the same second in which the new guardian accepts.
+- **Open:** the points above that the owner can change, and a minor without a main guardian.

@@ -6,7 +6,7 @@ description: A yes or a no apart from the terms, signed by the guardian of a min
 - **Status**: Accepted, built
 - **Date**: 2026-12-31
 - **Engram**: latinpro/image-use
-- **Log**: L95
+- **Log**: L95, L102
 
 ## Context
 
@@ -30,6 +30,7 @@ silence is never a yes (art. 7).
 
 - **When it is asked:** in the first login, right after the terms; and on the next visit, to whoever already uses the app or answered an older version.
 - **"Responder después"** and "Firmar después" go on without an answer, because the guardian may not be there. It is not asked again for the same text: from then on it is one more pending item in "Documentos", and it also counts in "Inicio", in "Mi cuenta" and in what the admin sees of her documents. It belongs to the app, so nobody edits it or takes it off the list.
+- **Another main guardian (log L102):** the answer of the one before stops counting when the new one accepts the terms, although the text is the same, and the new one is asked. Until she answers it is a no: the profile says "Fotos: sin permiso". The earlier answers stay.
 - **Turning 18:** the yes of the guardian stops counting on that day, by her birth date. She answers when the admin changes her mark of minor. Until then nobody can say yes, because she writes her own birth date and it must not let a minor decide.
 - **A minor whose terms were accepted without a guardian** (she was registered as an adult by mistake) cannot get a yes until a guardian accepts them.
 - **The admin sees it** as "Fotos: con permiso" or "Fotos: sin permiso" in the header of every profile, with each answer in "Términos"; and the list of athletes has a filter, where "Sin permiso" also has whoever has not answered. **"Permiso retirado"** marks a no after a yes, because there may be something to take down.

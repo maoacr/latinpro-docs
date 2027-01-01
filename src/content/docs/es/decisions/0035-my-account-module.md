@@ -6,7 +6,7 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L43, L66, L77, L89, L90, L92, L96
+- **Log**: L43, L66, L77, L89, L90, L92, L96, L102
 
 ## Decisión
 
@@ -37,6 +37,7 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 - **El entrenador tiene lo mismo que la deportista (log L90):** su foto, sus documentos con cuántos le faltan, la disciplina que dirige debajo de su nombre y los avisos de su celular. Las filas con "—" son la única diferencia: nada en la app usa esos datos de un entrenador o un admin.
 - **El admin lee lo que escribieron los demás (log L92):** los datos, la salud y las aceptaciones de una deportista en su ficha, y el celular de un entrenador en "Editar entrenador". La salud, la fecha de nacimiento y las aceptaciones son solo de lectura.
 - **El admin corrige una parte (log L96):** el contacto, la dirección, el contacto de emergencia, el celular del acudiente principal y el segundo acudiente, con los mismos formularios (ADR-0036). La deportista los sigue cambiando, y "Mi cuenta" muestra lo corregido.
+- **Aquí no se elige otro acudiente principal (log L102):** la familia se lo pide a la academia, y el admin inicia el cambio (ADR-0021). Mientras el nuevo acudiente no haya aceptado, "Mi cuenta" tiene una fila que lo abre, y el formulario de los acudientes solo cambia sus celulares.
 - **Nadie sobrescribe sin saberlo:** un formulario de esos datos solo se guarda si siguen como estaban al abrirlo. Si alguien los guardó mientras tanto, no se escribe nada, el formulario lo dice y ofrece cargar los datos actuales. Vale para la deportista y para el admin, en `save_athlete_contact()`.
 - Un admin no tiene "Mis documentos": la academia solo pide documentos a deportistas y entrenadores (ADR-0033).
 - La tabla la hace cumplir la base de datos, no solo las pantallas: también se rechaza una petición hecha por fuera de la app.

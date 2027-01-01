@@ -16,6 +16,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | `profiles` | Name in four fields, role, ID document, username, status with its reason and "adult" mark | Herself, admins, and the coaches of her groups | 0006, 0036 |
 | `personal_data`, `health_data` | Birth date, contact, address by parts, emergency contact, photo; health apart | Herself, admins, and the coaches of her groups | 0022, 0036 |
 | `guardians` | The guardians of an athlete | Herself and admins | 0022 |
+| `guardian_changes` | Another main guardian that an admin asked for, until she accepts or it is cancelled; then only when and how it ended (log L102) | Herself and admins | 0021 |
 | `legal_documents`, `consents` | Versions of the terms and the policy, and each acceptance as evidence | The published version, everyone signed in; the acceptances, herself and admins | 0021 |
 | `image_authorizations` | Each answer about publishing the photos and videos of an athlete; the last one counts; a yes keeps who signed, how, and its code | Herself and admins | 0040 |
 | `image_question_postponed` | Athletes who left that question for later, and for which text | Only the server | 0040 |
@@ -66,7 +67,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 
 ## How they are written
 
-- **Through a function**, which checks the role and the rule and saves everything or nothing: plans, charges, payments, credits, groups with their timetable, hours, closures, personalized classes, attendance, documents, the leaving of a coach or an admin, unlocking an account, what the academy registers of an athlete with her account (`register_athlete_data()`, log L92), her contact, guardians and emergency contact when she or an admin changes them (`save_athlete_contact()`, log L96), and the acceptance of the terms with its guardian (`accept_terms()`, log L101).
+- **Through a function**, which checks the role and the rule and saves everything or nothing: plans, charges, payments, credits, groups with their timetable, hours, closures, personalized classes, attendance, documents, the leaving of a coach or an admin, unlocking an account, what the academy registers of an athlete with her account (`register_athlete_data()`, log L92), her contact, guardians and emergency contact when she or an admin changes them (`save_athlete_contact()`, log L96), the acceptance of the terms with its guardian (`accept_terms()`, log L101), and another main guardian: asking for it, cancelling it, leaving it for later and accepting it (`accept_guardian_change()`, log L102).
 - **By its owner or an admin**, with RLS: packages, enrollments, Bre-B keys and settings. The first-login form, health and acceptances, only by her; the screens of the admin read them.
 - **With a guard on top of RLS:** triggers keep each person to her own editable fields, by role: names, personal data and the main guardian (ADR-0035, log L89).
 - **By the database itself:** the notices and most of the audit log are written by triggers, in the same transaction as the change.
@@ -81,6 +82,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 - One mark per athlete and class (ADR-0013), and one notice per person and event (ADR-0039).
 - One file per person and requested document, and no repeated name in a list (ADR-0033).
 - At least one active Bre-B key (ADR-0034).
+- One pending change of the main guardian per athlete. While it waits, a trigger keeps the guardians as they are, except their phones (ADR-0021, log L102).
 - The acceptances, the answers about photos and videos, the payment events, the credit ledger, the corrections of a charge and the audit log only grow.
 
 ## Not in the database yet

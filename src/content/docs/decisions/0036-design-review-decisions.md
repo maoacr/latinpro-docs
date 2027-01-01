@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99, L102
 
 ## Context
 
@@ -28,6 +28,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **The admin sees, of every athlete:** contact, guardians, address, emergency contact and date of birth in "Datos"; health in "Salud"; and each accepted version in "Términos", with the date and who accepted. The athlete changes it in "Mi cuenta" (ADR-0035, log L92).
 - **The admin corrects, from "Datos" (log L96):** the mobile phone and the address, the emergency contact, the mobile phone of the main guardian, and the second guardian, who can be added, changed and removed. Also of an inactive or retired athlete, who cannot sign in to do it.
   - Never the name or relationship of the guardian who accepted the terms (ADR-0021), the date of birth, health or the acceptances.
+  - Another main guardian is a change that she has to accept: "Cambiar acudiente principal", in "Datos" (ADR-0021, log L102). It has no artboard: it uses the form of "Corregir" and the options of "elegir plan". "Auditoría" says who asked for it, who cancelled it and when it happened, without names.
   - Before her first login it is what the academy registered, so the address can be missing, and she reviews it all. From the moment she accepts the terms until she finishes the form, the admin only reads.
   - Every correction is audited with the admin and the fields, without the values. She gets no notice: whether she should is an [open topic](/project/open-topics/).
 - **Class reminder 1 hour before** (ADR-0010).

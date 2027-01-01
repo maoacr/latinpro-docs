@@ -16,6 +16,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `profiles` | Nombre en cuatro campos, rol, documento, usuario, estado con su motivo y marca de adulta | Ella, los admins y los entrenadores de sus grupos | 0006, 0036 |
 | `personal_data`, `health_data` | Fecha de nacimiento, contacto, dirección por partes, contacto de emergencia, foto; la salud aparte | Ella, los admins y los entrenadores de sus grupos | 0022, 0036 |
 | `guardians` | Los acudientes de una deportista | Ella y los admins | 0022 |
+| `guardian_changes` | Otro acudiente principal que pidió un admin, hasta que acepte o se cancele; después, solo cuándo y cómo terminó (log L102) | Ella y los admins | 0021 |
 | `legal_documents`, `consents` | Versiones de los términos y la política, y cada aceptación como evidencia | La versión publicada, quien haya ingresado; las aceptaciones, ella y los admins | 0021 |
 | `image_authorizations` | Cada respuesta sobre publicar las fotos y videos de una deportista; cuenta la última; un sí guarda quién firmó, cómo, y su código | Ella y los admins | 0040 |
 | `image_question_postponed` | Las deportistas que dejaron esa pregunta para después, y para cuál texto | Solo el servidor | 0040 |
@@ -66,7 +67,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 
 ## Cómo se escriben
 
-- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos, la baja de un entrenador o un admin, desbloquear una cuenta, lo que la academia registra de una deportista con su cuenta (`register_athlete_data()`, log L92), su contacto, acudientes y contacto de emergencia cuando los cambia ella o un admin (`save_athlete_contact()`, log L96), y la aceptación de los términos con su acudiente (`accept_terms()`, log L101).
+- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos, la baja de un entrenador o un admin, desbloquear una cuenta, lo que la academia registra de una deportista con su cuenta (`register_athlete_data()`, log L92), su contacto, acudientes y contacto de emergencia cuando los cambia ella o un admin (`save_athlete_contact()`, log L96), la aceptación de los términos con su acudiente (`accept_terms()`, log L101), y otro acudiente principal: pedirlo, cancelarlo, dejarlo para después y aceptarlo (`accept_guardian_change()`, log L102).
 - **Por su dueña o un admin**, con RLS: paquetes, inscripciones, llaves Bre-B y configuraciones. El formulario del primer ingreso, la salud y las aceptaciones, solo ella; las pantallas del admin los leen.
 - **Con una guarda además de RLS:** unos triggers dejan a cada persona solo en los campos que puede editar según su rol: nombres, datos personales y acudiente principal (ADR-0035, log L89).
 - **Por la misma base:** los avisos y casi toda la auditoría los escriben triggers, en la misma transacción del cambio.
@@ -81,6 +82,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 - Una marca por deportista y clase (ADR-0013), y un aviso por persona y suceso (ADR-0039).
 - Un archivo por persona y documento solicitado, y ningún nombre repetido en una lista (ADR-0033).
 - Al menos una llave Bre-B activa (ADR-0034).
+- Un solo cambio pendiente de acudiente principal por deportista. Mientras espera, un trigger deja a los acudientes como están, menos sus celulares (ADR-0021, log L102).
 - Las aceptaciones, las respuestas sobre fotos y videos, los sucesos de un pago, el libro de créditos, las correcciones de un cobro y la auditoría solo crecen.
 
 ## Todavía fuera de la base
