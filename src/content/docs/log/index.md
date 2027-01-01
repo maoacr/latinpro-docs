@@ -916,3 +916,16 @@ The team told the owner the order of what is left to build, with the accounts ("
 - **Not in the owner's words, decided by the team:** the academy always has an active admin; nobody deactivates herself; an admin is deactivated with a reason, as L56 says, and can come back; every admin can do everything; an admin account is not deleted; a lock of the network is explained and never opened by hand, and unlocking an account does not lower its count; both screens are in "Configuración", and each person's page says whether her account is locked.
 - **Another admin corrects the document of an admin.** It was open since L86, and the team recommended it: without it, a mistake when registering an admin left her with a wrong password for good. Nobody corrects her own.
 - **Open:** deleting an admin account, levels of admin, and a coach who is also an admin.
+
+## L98 — 2026-12-31 — A notice when a new price changes what an athlete pays
+
+After publishing the prices of L93, the team asked the owner, recommending a yes:
+
+> ¿Quieres que a la deportista le llegue un aviso cuando un precio nuevo cambie lo que paga? Te lo recomiendo, sin mostrar el valor en el celular.
+
+The owner answered:
+
+> Sí, avísales
+
+- Recorded in ADR-0039, with ADR-0009 and ADR-0037. It closes the open topic of L93.
+- **Not in the owner's words, decided by the team:** it also covers the monthly packages, whose price the admin changes too; what counts is the total of her month and not each price; it waits 5 minutes and joins the changes, as the ones of L91; the phone says from which day and not whether it goes up or down; the amounts, new and old, are in "Notificaciones"; it goes out at any hour, as every notice of a change.

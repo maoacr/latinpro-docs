@@ -6,7 +6,7 @@ description: La base de datos escribe un aviso por cada cambio y recordatorio; c
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/notices-web-push
-- **Log**: L77, L78, L79, L91
+- **Log**: L77, L78, L79, L91, L98
 
 ## Contexto
 
@@ -28,12 +28,14 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 | Comprobante nuevo | Los admins | De inmediato |
 | Se pide un documento (ADR-0033) | Las deportistas, o los entrenadores, a quienes les falta entregarlo | 5 minutos después del último cambio |
 | Días u horas nuevas de un grupo | Quien está en el grupo o entra después, y su entrenador | 5 minutos después del último cambio |
+| Un precio nuevo cambia lo que paga (ADR-0009) | Las deportistas a las que les cambia el próximo total | 5 minutos después del último cambio |
 
 - A nadie se le avisa de lo que hizo ella misma.
 - Un cierre de varios días es un solo aviso con todas sus clases, no uno por clase.
-- **Los dos últimos esperan 5 minutos** antes de salir al celular, porque un admin casi nunca cambia una sola cosa (L91). Lo que cambie mientras tanto va en el mismo aviso, y lo que se deshace sale de él. El centro de notificaciones lo tiene de inmediato.
+- **Los tres últimos esperan 5 minutos** antes de salir al celular, porque un admin casi nunca cambia una sola cosa (L91, L98). Lo que cambie mientras tanto va en el mismo aviso, y lo que se deshace sale de él. El centro de notificaciones lo tiene de inmediato.
 - **Un documento solicitado:** corregir su nombre no le avisa a nadie y corrige el aviso ya escrito. "Volver a pedir" solo le avisa a quien no lo ha entregado, y a nadie que ya recibió ese aviso en el último día. Quien se registra o vuelve después no recibe avisos viejos.
 - **Un horario:** no cuentan el nombre, los niveles ni el entrenador del grupo, y tampoco un grupo nuevo.
+- **Un precio nuevo (L98):** compara el total del mes, antes y después, con su plan del próximo mes, sin importar qué lo movió: su paquete mensual, el precio por clase personalizada o un paquete de personalizadas. Con el mismo total no hay aviso, y si vuelve al precio de antes sin haber salido, tampoco. Si ella cambia su plan mientras tanto, el aviso se quita, porque "Mi plan" le muestra el total nuevo apenas lo guarda. A quien ya tiene un cobro del próximo mes se le dice el mes siguiente a ese. A una deportista que no está activa no se le avisa, tampoco cuando vuelve.
 - El admin elige los tres tiempos de los recordatorios en "Configuración".
 
 ### Qué dice cada lugar
@@ -41,6 +43,7 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 - **Celular:** lo necesario para saber de qué se trata sin abrir la app (L78). Una clase de grupo lleva su grupo, día, hora, motivo y si se repone; un cierre de varios días, sus fechas y grupos; una personalizada, su día y hora, su motivo cuando la cancela la academia y, para la deportista, el entrenador; un pago, su mes.
 - **Motivos en el celular:** solo los de la lista del ADR-0038, el nombre de un festivo y los que escribe la app misma. De un motivo escrito a mano, el aviso dice que está en la app (L79).
 - **Un horario nuevo** lleva el grupo, sus días y horas, y los de antes (L91).
+- **Un precio nuevo** lleva desde qué día, y que el valor está en "Mi plan" (L98). "Notificaciones" tiene el total nuevo y el de antes, y abre "Mi plan".
 - **Nunca en el celular:** el nombre de un documento solicitado, que el admin escribe a mano (dice cuántos son, L91), el nombre de una deportista, un valor, ni el motivo de un comprobante rechazado.
 - Los días van con su fecha, porque el aviso se puede leer al día siguiente. Solo el recordatorio de una clase del mismo día dice "hoy".
 - **Centro de notificaciones:** todo, solo para ella. La base de datos le entrega a cada persona únicamente sus avisos.

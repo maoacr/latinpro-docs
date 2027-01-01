@@ -6,7 +6,7 @@ description: Modalidades competitiva y recreativa, Prenivel y niveles 1-5, paque
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L9, L10, L52, L57, L65, L84, L93
+- **Log**: L9, L10, L52, L57, L65, L84, L93, L98
 
 ## Decisión
 
@@ -38,7 +38,7 @@ con objetivos muy específicos, que se cobran aparte del paquete base mensual.
 - El admin puede hacer CRUD de paquetes de personalizados; los paquetes más grandes pueden tener mejor precio por clase. Una cantidad sin un paquete de ese mismo tamaño cuesta el precio unitario × la cantidad (ADR-0037, log L57).
 - **"Paquetes" tiene los dos (log L93):** los paquetes mensuales y, debajo, el precio por clase y sus paquetes. El admin cambia el precio y crea, edita, activa y desactiva paquetes; ninguno se borra, igual que los mensuales.
 - **Un paquete activo siempre cuesta menos que sus clases sueltas (L93).** Un precio que rompe esto se rechaza, en el paquete y en el precio por clase. Un paquete tiene de 2 a 99 clases, que es lo que puede elegir una deportista, y una clase cuesta hasta 1.000.000.
-- **Desde cuándo cuenta un precio nuevo (L93):** en los cobros que se crean después de guardarlo. Los siguientes mensuales se crean el día 1 (ADR-0037).
+- **Desde cuándo cuenta un precio nuevo (L93):** en los cobros que se crean después de guardarlo. Los siguientes mensuales se crean el día 1 (ADR-0037). A las deportistas que van a pagar otro total se les avisa (ADR-0039, L98).
 
 **Precios.** El precio se congela en el cobro al momento de la compra. Editar un paquete o un precio nunca cambia cobros pasados.
 

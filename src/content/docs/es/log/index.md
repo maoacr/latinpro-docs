@@ -916,3 +916,16 @@ El equipo le contó al dueño el orden de lo que falta por construir, con las cu
 - **No está en palabras del dueño, lo decidió el equipo:** la academia siempre tiene un admin activo; nadie se da de baja a sí mismo; un admin se da de baja con un motivo, como dice L56, y puede volver; todos los admins pueden hacer todo; la cuenta de un admin no se elimina; el bloqueo de la red se explica y nunca se abre a mano, y desbloquear una cuenta no baja su conteo; las dos pantallas están en "Configuración", y la página de cada persona dice si su cuenta está bloqueada.
 - **Otro admin corrige el documento de un admin.** Estaba abierto desde L86, y el equipo lo recomendó: sin eso, un error al registrar a un admin lo dejaba para siempre con una contraseña equivocada. Nadie corrige el suyo.
 - **Abierto:** eliminar la cuenta de un admin, los niveles de admin y un entrenador que también es admin.
+
+## L98 — 2026-12-31 — Un aviso cuando un precio nuevo cambia lo que paga una deportista
+
+Después de publicar los precios de L93, el equipo le preguntó al dueño y le recomendó que sí:
+
+> ¿Quieres que a la deportista le llegue un aviso cuando un precio nuevo cambie lo que paga? Te lo recomiendo, sin mostrar el valor en el celular.
+
+El dueño respondió:
+
+> Sí, avísales
+
+- Queda en el ADR-0039, con ADR-0009 y ADR-0037. Cierra el tema abierto de L93.
+- **No está en palabras del dueño, lo decidió el equipo:** también cubre los paquetes mensuales, cuyo precio también cambia el admin; lo que cuenta es el total de su mes y no cada precio; espera 5 minutos y junta los cambios, como los de L91; el celular dice desde qué día y no si sube o baja; los valores, el nuevo y el de antes, están en "Notificaciones"; sale a cualquier hora, como todo aviso de un cambio.

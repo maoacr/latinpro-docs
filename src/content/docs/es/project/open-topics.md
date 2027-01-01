@@ -45,7 +45,6 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Meses entre el ingreso y la elección del plan: la app no los cobra, ni el mes en curso si ella elige después de los días de pago; hoy el admin solo puede cobrar a mano el mes en curso (ADR-0037, L64).
 - [ ] Los cierres y el cobro del primer mes: los días cerrados no se restan de sus clases, así que el admin lo ajusta (ADR-0037, ADR-0038, L64).
 - [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa que un grupo cambia de entrenador, y cuánto tiempo se guardan (ADR-0039).
-- [ ] Si las deportistas reciben un aviso cuando un precio cambia lo que pagan; hoy "Mi plan" lo muestra y el admin ve a quiénes les cambia (ADR-0037, ADR-0039, L93).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
 - [ ] Si se puede eliminar la cuenta de un admin. Hoy solo se da de baja, y la auditoría conserva su nombre. El equipo recomienda dejarlo así (ADR-0036, L97).
 - [ ] Niveles de admin, por ejemplo uno sin pagos. Hoy todos los admins ven y cambian todo. El equipo recomienda dejarlo así hasta que alguien necesite menos (ADR-0036, L97).

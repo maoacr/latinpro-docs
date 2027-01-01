@@ -6,7 +6,7 @@ description: El admin puede confirmar un pago sin comprobante con advertencia y 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93, L94
+- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93, L94, L98
 
 ## Decisión
 
@@ -39,7 +39,7 @@ una advertencia visible de que no se recibió el comprobante de la deportista, y
 
 ## Resuelto (log L57)
 
-- Precio de personalizados: precio unitario × cantidad, salvo que exista un paquete activo con exactamente esa cantidad (entonces, el precio del paquete). Antes de guardar un precio que cambia lo que alguien paga, el admin ve a cuántas deportistas y de cuánto a cuánto, y confirma (log L93).
+- Precio de personalizados: precio unitario × cantidad, salvo que exista un paquete activo con exactamente esa cantidad (entonces, el precio del paquete). Antes de guardar un precio que cambia lo que alguien paga, el admin ve a cuántas deportistas y de cuánto a cuánto, y confirma (log L93). La app les avisa a esas deportistas (ADR-0039, L98).
 - Primer plan elegido a mitad de mes: el paquete rige, y se cobra, desde el día 1 del mes siguiente. L58 y L59 agregaron el cobro del mes en que ingresa (arriba).
 - Las deportistas inactivas o retiradas no reciben cobro el día 1.
 - Los créditos de personalizados comprados quedan disponibles solo cuando el pago está Confirmado.

@@ -6,7 +6,7 @@ description: Admin may confirm a payment without a receipt with a warning and au
 - **Status**: Accepted
 - **Date**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93, L94
+- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93, L94, L98
 
 ## Decision
 
@@ -39,7 +39,7 @@ visible warning that no receipt was received from the athlete, and the audit log
 
 ## Resolved (log L57)
 
-- Personalized price: unit price × quantity, unless an active bundle exists for exactly that quantity (then the bundle price). Before saving a price that changes what somebody pays, the admin sees how many athletes and from how much to how much, and confirms (log L93).
+- Personalized price: unit price × quantity, unless an active bundle exists for exactly that quantity (then the bundle price). Before saving a price that changes what somebody pays, the admin sees how many athletes and from how much to how much, and confirms (log L93). The app tells those athletes (ADR-0039, L98).
 - First plan chosen mid-month: the package applies, and is charged, from day 1 of the next month. L58 and L59 added the charge of the month she joins (above).
 - Inactive or retired athletes get no charge on day 1.
 - Bought personalized credits become available only when the payment is Confirmed.
