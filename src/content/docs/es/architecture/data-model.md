@@ -59,6 +59,7 @@ Las 32 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `notices` | Una fila por persona y suceso, con si la leyó y hasta dónde llegó el push | Solo los propios; un admin ve los recordatorios enviados con una función | 0039 |
 | `push_subscriptions` | Los celulares que reciben avisos | Solo el servidor | 0039 |
 | `settings` | Valores de negocio | Los públicos, quien haya ingresado; todos, los admins | 0036 |
+| `payment_due_days` | Último día para pagar desde cada mes; antes de la primera fila, la configuración | Quien tenga sesión | 0036 |
 | `audit_log` | Quién cambió qué y cuándo; solo crece | Los admins | 0036 |
 
 ## Cómo se escriben

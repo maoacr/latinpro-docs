@@ -863,3 +863,13 @@ The team listed what was left for the launch, with "Precios de personalizadas: l
 - **Not in the owner's words, decided by the team:** the prices are in "Paquetes", as the design brief says, with the look of the monthly packages because no artboard draws them; an active bundle always costs less than its classes one by one, from the owner's words in L14 ("para que a la deportista le haga ir más económico"); bundles are deactivated, never deleted; the admin confirms after seeing who pays another price; the athlete sees the bundles and their saving when she chooses, and her next total in "Mi plan".
 - **The database refuses a plan of more than 99 personalized classes.** The app never offered more, but a request made by hand could ask for any number, and the total of one athlete could stop the monthly charge of all.
 - **Left open:** whether the athletes get a notice when a price changes what they pay.
+
+## L94 — 2026-12-31 — The rules of the academy in "Configuración"
+
+The team proposed the order of what is left, with the settings that only the database had after the prices of the personalized classes. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0036, with ADR-0012, ADR-0013, ADR-0014, ADR-0037 and ADR-0038.
+- **Not in the owner's words, decided by the team:** which four rules have a field, the limits of each one, that the last day to pay starts next month, that a booked class keeps its notice and a receipt its date, and that the length of a personalized class, the file sizes and the login lockout stay out of the screen.
+- **Corrected on the way:** a new last day to pay changed at once the due date of the charges already created, and the price of the first month of who had joined before the change. Now each month has its own.

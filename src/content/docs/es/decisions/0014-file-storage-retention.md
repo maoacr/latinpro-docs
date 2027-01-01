@@ -6,7 +6,7 @@ description: Los archivos viven en un bucket privado de Supabase Storage, se com
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66, L87, L88
+- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94
 
 ## Contexto
 
@@ -42,7 +42,7 @@ privado `document-inbox`, donde nadie lee. El servidor lo toma de ahí, revisa s
 
 | Archivo | Retención |
 | --- | --- |
-| Imagen de comprobante de pago | Se borra automáticamente tras un periodo configurable por el admin (por defecto 12 meses). |
+| Imagen de comprobante de pago | Se borra automáticamente tras un periodo configurable por el admin (de 6 a 60 meses, 12 por defecto). Un cambio cuenta para los comprobantes que se suban desde entonces (log L94). |
 | Documentos PDF de la deportista | No vencen (log L45). Se conservan mientras esté activa o "Inactiva"; se borran de inmediato cuando pasa a "Retirada" (ADR-0036, log L46). |
 | Documentos de un entrenador | No vencen. Se conservan después de "Dar de baja", solo para los admins; se borran con la cuenta (ADR-0033, log L88). |
 | Foto de perfil (log L66) | Se borra de inmediato al reemplazarla o quitarla. |

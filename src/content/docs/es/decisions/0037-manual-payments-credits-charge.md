@@ -6,7 +6,7 @@ description: El admin puede confirmar un pago sin comprobante con advertencia y 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-28
 - **Engram**: latinpro/payments
-- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93
+- **Log**: L51, L52, L57, L58, L59, L61, L64, L70, L75, L93, L94
 
 ## Decisión
 
@@ -34,7 +34,7 @@ una advertencia visible de que no se recibió el comprobante de la deportista, y
   - **Primer ingreso a la app en un mes posterior (L64, dueño):** el mes en que ingresó se cobra igual: el paquete completo si ingresó en los días de pago; si no, las clases que quedaban. Es un cobro aparte y no reemplaza la regla del mes en curso (L58). Solo se cobra ese mes; los meses completos entre el ingreso y la elección del plan no se cobran. Si ella ya tiene algún cobro, no se agrega nada.
   - **Fecha límite (L64, dueño):** el cobro del primer mes vence 5 días después de crearse, contados en Bogotá, aunque esa fecha caiga en el mes siguiente. Desde ahí aparece como Vencido.
   - **Sin cobro automático (L64):** si no tiene grupo o si no quedaban clases. El admin puede crear a mano el cobro del primer mes (L58) desde la pestaña Pagos de ella, para el mes en curso.
-- **Ingreso del día 1 al 5 (L58):** paga el paquete completo de ese mes (el día final es la configuración `payment_due_end_day`, por defecto 5). Su primer plan aplica al mes en curso y el cobro se genera en el momento.
+- **Ingreso del día 1 al 5 (L58):** paga el paquete completo de ese mes (el día final es 5 por defecto y el admin lo cambia para los meses que vienen, ADR-0036; cada mes se juzga con el suyo, también si ella ingresa después). Su primer plan aplica al mes en curso y el cobro se genera en el momento.
 - **Cobro escrito por el admin (L58):** clases que le quedan, grupo y valor, a mano. Desde L59 es solo para los casos sin cobro automático. La deportista lo ve como pendiente. Desde el mes siguiente todo sigue el flujo normal.
 
 ## Resuelto (log L57)

@@ -6,7 +6,7 @@ description: Athletes pay by bank transfer and upload the receipt; the admin con
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/payments
-- **Log**: L12, L13, L51, L60, L61
+- **Log**: L12, L13, L51, L60, L61, L94
 
 ## Decision
 
@@ -15,7 +15,7 @@ description: Athletes pay by bank transfer and upload the receipt; the admin con
 - Payment status flow:
   - **Pending** → the athlete uploads the receipt → **To confirm** → the admin verifies → **Confirmed**.
   - The admin can **Reject** a receipt with a mandatory reason; the payment goes back to **Pending**, the athlete sees the reason, and reminders resume.
-- Payments are due in the first 5 days of each month. From day 6, pending-payment reminders are sent (Web Push, ADR-0010)
+- Payments are due in the first 5 days of each month; the admin can change the last day for the months to come (ADR-0036). From the day after, pending-payment reminders are sent (Web Push, ADR-0010)
   with an admin-configurable frequency in days and hour, until a receipt is uploaded (status **To confirm**).
 - Non-payment has no other consequence (no class blocking, no late fee); the admin sees overdue payments in the panel.
 - The system stores the date the athlete registered the payment and all related data:
