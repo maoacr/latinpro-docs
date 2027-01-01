@@ -49,7 +49,7 @@ Production works and stays closed until these are settled (L62).
 - [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
 - [ ] Correcting the document of an admin: nobody can in the app, and it is also the password. It belongs with the management of admin accounts (ADR-0006, ADR-0036, L86).
 - [ ] How another person becomes the main guardian of a minor. Today nobody can change the name or relationship of the one who accepted the terms, only the mobile phone. The team recommends that the new guardian accepts the terms again (ADR-0021, ADR-0035, L89).
-- [ ] Whether the admin may correct the contact, address, guardian's phone or emergency contact of an athlete once she has filled in her data; today only she does. The team recommends yes for contact and emergency, and no for health and for who accepted the terms (ADR-0035, ADR-0036, L92).
+- [ ] Whether the athlete gets a notice when the admin corrects her contact, her guardians or her emergency contact; today she sees it in "Mi cuenta". The team recommends yes: it protects her if somebody asks the academy for a change in her name (ADR-0036, ADR-0039, L96).
 - [ ] Whether the admin may write health data at registration, as the design drew it; today nobody does before the terms are accepted (ADR-0021, ADR-0022, L92).
 - [ ] Whether the admin can add or remove the photo of an athlete; today only she does (ADR-0035, L66).
 - [ ] Whether coaches see the photos of their athletes; the design draws them in the attendance list, and today they do not (ADR-0036, L66).

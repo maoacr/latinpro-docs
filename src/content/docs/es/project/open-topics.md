@@ -49,7 +49,7 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
 - [ ] Corregir el documento de un admin: nadie puede hacerlo en la app, y también es su contraseña. Va con la gestión de cuentas de admin (ADR-0006, ADR-0036, L86).
 - [ ] Cómo pasa otra persona a ser el acudiente principal de una menor. Hoy nadie puede cambiar el nombre ni el parentesco de quien aceptó los términos, solo el celular. El equipo recomienda que el nuevo acudiente acepte otra vez los términos (ADR-0021, ADR-0035, L89).
-- [ ] Si el admin puede corregir el contacto, la dirección, el celular del acudiente o el contacto de emergencia de una deportista cuando ella ya llenó sus datos; hoy solo lo hace ella. El equipo recomienda que sí para contacto y emergencia, y que no para la salud ni para quien aceptó los términos (ADR-0035, ADR-0036, L92).
+- [ ] Si a la deportista le llega un aviso cuando el admin corrige su contacto, sus acudientes o su contacto de emergencia; hoy lo ve en "Mi cuenta". El equipo recomienda que sí: la protege si alguien le pide a la academia un cambio en su nombre (ADR-0036, ADR-0039, L96).
 - [ ] Si el admin puede escribir datos de salud en el alta, como lo dibujó el diseño; hoy nadie lo hace antes de aceptar los términos (ADR-0021, ADR-0022, L92).
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
 - [ ] Si las entrenadoras ven las fotos de sus deportistas; el diseño las dibuja en la lista de asistencia, y hoy no las ven (ADR-0036, L66).

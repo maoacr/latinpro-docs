@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96
 
 ## Contexto
 
@@ -25,7 +25,11 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - **La subida del comprobante** es la imagen o el PDF, con dos campos opcionales desde L60: la fecha del pago y la referencia de la transferencia (ADR-0034). Nunca pide el monto.
 - **Dos estados de la deportista además de activa:** "Retirada" e "Inactiva", cada uno con un motivo; el admin puede reactivarla. Esto precisa ADR-0014: los documentos se eliminan de inmediato solo en "Retirada", y se conservan en "Inactiva" (L46, abajo).
 - **La entrenadora ve, de sus deportistas:** datos de contacto y de emergencia, salud, documentos y asistencia. No ve pagos. Sus deportistas son las que están ese día en uno de sus grupos, con la cuenta activa; compartir el nivel no basta (log L69).
-- **El admin ve, de cada deportista:** contacto, acudientes, dirección, contacto de emergencia y fecha de nacimiento en "Datos"; la salud en "Salud"; y cada versión aceptada en "Términos", con la fecha y quién aceptó. Solo los lee: la deportista los cambia en "Mi cuenta" (ADR-0035, log L92).
+- **El admin ve, de cada deportista:** contacto, acudientes, dirección, contacto de emergencia y fecha de nacimiento en "Datos"; la salud en "Salud"; y cada versión aceptada en "Términos", con la fecha y quién aceptó. La deportista los cambia en "Mi cuenta" (ADR-0035, log L92).
+- **El admin corrige, desde "Datos" (log L96):** el celular y la dirección, el contacto de emergencia, el celular del acudiente principal y el segundo acudiente, que puede agregar, cambiar y quitar. También de una deportista inactiva o retirada, que no puede entrar a hacerlo.
+  - Nunca el nombre ni el parentesco del acudiente que aceptó los términos (ADR-0021), la fecha de nacimiento, la salud ni las aceptaciones.
+  - Antes de su primer ingreso es lo que registró la academia, así que la dirección puede faltar, y ella lo revisa todo. Desde que acepta los términos hasta que termina el formulario, el admin solo lee.
+  - Cada corrección queda en la auditoría con el admin y los campos, sin los valores. A ella no le llega un aviso: si debe llegarle es un [tema abierto](/es/project/open-topics/).
 - **Recordatorio de clase 1 hora antes** (ADR-0010).
 - **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista. Todavía sin construir: el visor de auditoría, la gestión de cuentas de admin y desbloquear una cuenta.
 - **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Todos son configuraciones en la base de datos, y lo que el admin puede cambiar está en "Configuración", con los límites y desde cuándo cuenta cada uno (log L94, abajo), y el precio de la clase personalizada en "Paquetes" (log L93). Como mínimo:

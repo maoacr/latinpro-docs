@@ -6,7 +6,7 @@ description: On first login the athlete accepts the terms and then must complete
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96
 
 ## Decision
 
@@ -42,7 +42,7 @@ First login of an athlete follows this mandatory order:
 - When the admin registers an athlete, "Datos adicionales" takes her date of birth, her mobile phone, her address, one or two guardians and her emergency contact. All of it is optional; a group that is started must be complete.
 - **Health is never registered there:** it is sensitive data and nobody has authorized it yet. She, or her guardian, writes it after accepting the terms.
 - On her first login the form opens on its first step with that data written, so she reviews and corrects it. The form is complete only when she finishes it.
-- The admin registers it once, with the account, and never after she has accepted the terms or saved a step.
+- The admin registers it with the account, and can correct the contact, the phone of the guardian and the emergency contact until she accepts the terms (log L96). While she fills in the form, the admin only reads; after she finishes it, the admin can correct them again (ADR-0036).
 
 ## Consequences
 

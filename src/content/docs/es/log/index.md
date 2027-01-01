@@ -894,3 +894,14 @@ Después el dueño añadió la firma:
 - Al dueño se le dijo que sin firma el admin la ve como sin permiso para publicar, y que "No autorizo" también se puede responder en "Documentos" para que deje de estar pendiente.
 - **No está en palabras del dueño, lo decidió el equipo:** la constancia en PDF; qué se guarda con la firma; que un trazo muy corto se rechaza; los documentos pendientes también en "Inicio", para todo documento solicitado; y que las firmas se conservan mientras exista la cuenta.
 - **Abierto:** cuánto tiempo se conserva una firma (abogado).
+
+## L96 — 2026-12-31 — El admin corrige el contacto y la emergencia de una deportista
+
+Con la ficha completa en producción, el equipo preguntó "¿Añado que el admin pueda corregir el contacto y la emergencia de una deportista? Te lo recomiendo, por si una familia avisa de un cambio por WhatsApp." El dueño respondió:
+
+> Sí, añádelo
+
+- Queda en los ADR-0036, ADR-0035 y ADR-0022. Cierra ese tema abierto de L92.
+- **No está en palabras del dueño, lo decidió el equipo:** incluye el celular del acudiente principal y el segundo acudiente, que es el cambio más común, sin tocar quién aceptó los términos; el admin usa los formularios de "Mi cuenta", porque ningún artboard los dibuja; también se corrige a deportistas inactivas y retiradas; mientras ella llena su primer ingreso el admin solo lee; el contacto y los acudientes tienen cada uno su tarjeta en "Datos", con "Corregir" en el título.
+- **Nadie sobrescribe sin saberlo:** si la deportista y el admin cambian lo mismo a la vez, al segundo se le avisa, no se escribe nada y el formulario ofrece cargar los datos actuales.
+- **Queda abierto:** si a la deportista le llega un aviso de la corrección.

@@ -894,3 +894,14 @@ Then the owner added the signature:
 - The owner was told that without a signature the admin sees her as without permission to publish, and that "No autorizo" can also be answered in "Documentos" so it stops being pending.
 - **Not in the owner's words, decided by the team:** the record as a PDF; what is kept with the signature; that a very short stroke is refused; the pending documents also in "Inicio", for every requested document; and that signatures stay while the account exists.
 - **Open:** how long a signature is kept (lawyer).
+
+## L96 — 2026-12-31 — The admin corrects the contact and the emergency contact of an athlete
+
+With the whole record in production, the team asked "¿Añado que el admin pueda corregir el contacto y la emergencia de una deportista? Te lo recomiendo, por si una familia avisa de un cambio por WhatsApp." The owner answered:
+
+> Sí, añádelo
+
+- Recorded in ADR-0036, ADR-0035 and ADR-0022. It closes that open topic of L92.
+- **Not in the owner's words, decided by the team:** it includes the mobile phone of the main guardian and the second guardian, the most common change, without touching who accepted the terms; the admin uses the forms of "Mi cuenta", because no artboard draws them; inactive and retired athletes can be corrected too; while she fills in her first login the admin only reads; the contact and the guardians have a card each in "Datos", with "Corregir" in its title.
+- **Nobody overwrites without knowing:** if the athlete and the admin change the same data at the same time, the second one is told, nothing is written, and the form offers to load the current data.
+- **Left open:** whether the athlete gets a notice of the correction.
