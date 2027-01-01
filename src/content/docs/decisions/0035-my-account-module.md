@@ -6,7 +6,7 @@ description: Athletes, coaches and admins manage their own personal information 
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L43, L66, L77, L89, L90, L92, L96, L102
+- **Log**: L43, L66, L77, L89, L90, L92, L96, L102, L104
 
 ## Decision
 
@@ -31,7 +31,7 @@ description: Athletes, coaches and admins manage their own personal information 
 | Mobile phone | Changes it, optional | Changes it, optional | Changes it, optional |
 | Main guardian, the one who accepted the terms | Changes only the mobile phone | — | — |
 | Second guardian | Adds, changes and removes | — | — |
-| Health | Changes and empties it, always optional | — | — |
+| Health | Changes and empties it, always optional. Adds a new injury whenever it happens (log L104) | — | — |
 | Photo and notices of her phone | Changes them | Changes them | Changes them |
 
 - **The coach has the same as the athlete (log L90):** her photo, her documents with how many are missing, the discipline she leads under her name, and the notices of her phone. The rows with "—" are the only difference: nothing in the app uses that data of a coach or an admin.

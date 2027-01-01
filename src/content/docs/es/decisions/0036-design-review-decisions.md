@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99, L102
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99, L102, L104
 
 ## Contexto
 
@@ -109,7 +109,8 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 ## Resuelto (log L82)
 
 - **"Deportistas" del entrenador** está pensada para un accidente: desde la lista, un toque llama al contacto de emergencia y una marca dice que hay una alerta de salud. La lista nunca dice cuál; la ficha sí.
-- **Una alerta** es una alergia, una condición o una medicación que diga algo distinto de "ninguna" o parecido. Ante la duda, alerta. De una deportista que dejó vacío el paso de salud se dice que no respondió, no que no tiene nada.
+- **Una alerta** es cualquier lesión (log L104), o una alergia, una condición o una medicación que diga algo distinto de "ninguna" o parecido. Ante la duda, alerta. De una deportista que dejó vacío el paso de salud se dice que no respondió, no que no tiene nada.
+- **Cada lesión** muestra su nombre, su fecha y hace cuánto fue, la más reciente primero, para el entrenador y el admin: "octubre de 2026 · hace unos 3 meses". Nunca es más exacta que lo que la deportista recuerda (log L104).
 - **La ficha** tiene primero el contacto de emergencia, luego la salud (con la EPS y el tipo de sangre), sus grupos con ese entrenador, la asistencia del mes y sus datos de contacto.
 - **Asistencia**: un entrenador lee solo las clases de los grupos que tiene a cargo, y nunca cuántas clases paga la deportista. Las corrige en "Asistencia", dentro de su plazo (ADR-0013).
 - **La deportista de otro entrenador** muestra la misma "Página no encontrada" que una que no existe. El artboard "salud restringida", con "Solicitar acceso", no se usa: un entrenador sin permiso no es su entrenador.

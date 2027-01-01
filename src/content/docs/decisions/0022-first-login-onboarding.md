@@ -6,7 +6,7 @@ description: On first login the athlete accepts the terms and then must complete
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96, L101
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96, L101, L104
 
 ## Decision
 
@@ -29,7 +29,8 @@ First login of an athlete follows this mandatory order:
 | Guardian | Guardian's mobile phone | Yes for minors |
 | Guardian | Second guardian (name in four fields, relationship, mobile phone) | No |
 | Health | Emergency contact (name in four fields and mobile phone) | Yes |
-| Health (sensitive) | EPS (health insurer), blood type (RH), allergies, medical conditions or injuries, medications | No — sensitive data |
+| Health (sensitive) | EPS (health insurer), blood type (RH), allergies, medications | No — sensitive data |
+| Health (sensitive) | Injuries, each one with its name and date, and medical conditions (log L104) | No — sensitive data |
 
 ## Names and address (log L71, L72)
 
@@ -50,6 +51,14 @@ First login of an athlete follows this mandatory order:
 - Each finished step leaves the history of the browser, so the back button never shows it again. If an old copy of it is sent anyway, from another tab or after losing the connection, it writes nothing and opens the step she is in.
 - A step is saved only if its data is still as it was shown, like in "Mi cuenta". Otherwise it says so and offers the current data.
 - When the session ended, she signs in again and continues where she was. What she had saved stays.
+
+## Injuries and medical conditions (log L104)
+
+- They are two questions, each with a switch: whether she has or had an injury, and whether she has a medical condition. They replace one open text, "Condiciones o lesiones".
+- **Each switch starts off, and the step goes on without touching it.** A switch that is off is not kept as a "no", because nobody may have touched it: who reads it sees "Ninguna reportada".
+- **Only a switch that is on asks for the details.** Each injury has a name, a month and a year; the day is optional, and she can say that she does not remember the month. Up to 20, with one or many. No date is in the future nor before she was born.
+- **The text she wrote before is never sorted for her.** It stays, and her coach and the admin keep reading it, until she says in the form whether it is an injury or a medical condition, or removes it.
+- Turning a switch off over something already written says, before saving, that it will be deleted.
 
 ## Consequences
 

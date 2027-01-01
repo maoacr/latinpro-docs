@@ -56,6 +56,7 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Deportistas con más de dos acudientes. Hoy el límite es dos (ADR-0021, ADR-0022, L101).
 - [ ] Si a la deportista le llega un aviso cuando el admin corrige su contacto, sus acudientes o su contacto de emergencia; hoy lo ve en "Mi cuenta". El equipo recomienda que sí: la protege si alguien le pide a la academia un cambio en su nombre (ADR-0036, ADR-0039, L96).
 - [ ] Si el admin puede escribir datos de salud en el alta, como lo dibujó el diseño; hoy nadie lo hace antes de aceptar los términos (ADR-0021, ADR-0022, L92).
+- [ ] Si una lesión que sanó hace mucho sigue contando como alerta de salud en la lista del entrenador; hoy cuenta cualquiera. El equipo recomienda dejarlo así: lo evalúa con la deportista, y la ficha dice hace cuánto fue (ADR-0036, L104).
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
 - [ ] Si las entrenadoras ven las fotos de sus deportistas; el diseño las dibuja en la lista de asistencia, y hoy no las ven (ADR-0036, L66).
 - [ ] Un comprobante subido pero nunca enviado, porque el navegador se cerró a mitad: nadie lo usa, no tiene fecha y ninguna tarea lo borra. El equipo recomienda borrarlo después de un día, como los documentos sin terminar (ADR-0014, L100).
