@@ -45,6 +45,7 @@ Production works and stays closed until these are settled (L62).
 - [ ] Months between the one she joined and the one she chooses her plan: the app does not charge them, nor the current month if she chooses after the due days; today the admin can only charge the current month by hand (ADR-0037, L64).
 - [ ] Closures and the first-month charge: closed days are not subtracted from its classes, so the admin adjusts it (ADR-0037, ADR-0038, L64).
 - [ ] Notices: whether the coach also gets class reminders, whether another coach for a group is told, and how long notices are kept (ADR-0039).
+- [ ] Whether the athletes get a notice when a price changes what they pay; today "Mi plan" shows it and the admin sees who it reaches (ADR-0037, ADR-0039, L93).
 - [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
 - [ ] Correcting the document of an admin: nobody can in the app, and it is also the password. It belongs with the management of admin accounts (ADR-0006, ADR-0036, L86).
 - [ ] How another person becomes the main guardian of a minor. Today nobody can change the name or relationship of the one who accepted the terms, only the mobile phone. The team recommends that the new guardian accepts the terms again (ADR-0021, ADR-0035, L89).

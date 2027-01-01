@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93
 
 ## Contexto
 
@@ -28,7 +28,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - **El admin ve, de cada deportista:** contacto, acudientes, dirección, contacto de emergencia y fecha de nacimiento en "Datos"; la salud en "Salud"; y cada versión aceptada en "Términos", con la fecha y quién aceptó. Solo los lee: la deportista los cambia en "Mi cuenta" (ADR-0035, log L92).
 - **Recordatorio de clase 1 hora antes** (ADR-0010).
 - **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista. Todavía sin construir: el visor de auditoría, la gestión de cuentas de admin y desbloquear una cuenta.
-- **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Todos son configuraciones en la base de datos; hoy "Configuración" tiene campo solo para los recordatorios y las llaves Bre-B. Como mínimo:
+- **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Todos son configuraciones en la base de datos; hoy "Configuración" tiene campo solo para los recordatorios y las llaves Bre-B, y "Paquetes" para el precio de la clase personalizada (log L93). Como mínimo:
   - ventana de pago (días 1–5);
   - frecuencia y hora de los recordatorios después de la ventana de pago;
   - anticipación del recordatorio de clase (por defecto 1 hora);

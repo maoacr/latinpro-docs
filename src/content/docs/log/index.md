@@ -852,3 +852,14 @@ The team told the owner the order of what is left to build, starting with the wh
 - Recorded in ADR-0036, ADR-0021, ADR-0022 and ADR-0035. It builds what was decided in ADR-0036 and missing: the admin sees the contact, guardians, address, emergency contact, health and accepted terms of each athlete, and registers with the account what the academy already has.
 - **Not in the owner's words, decided by the team:** health has its own tab and is never registered by the admin, because nobody has authorized it yet, although the design listed it; what the academy registers is reviewed by the athlete from the first step of her first login; whoever accepts the terms is the main guardian, even if the academy had registered another; after that the admin only reads; the mobile phone of a coach shows in "Editar entrenador", read-only.
 - **Open:** whether the admin may correct the contact and emergency data of an athlete, and whether health may be written at registration.
+
+## L93 — 2026-12-31 — The admin changes the price of a personalized class and its bundles
+
+The team listed what was left for the launch, with "Precios de personalizadas: los cambias desde la app, con sus paquetes" in second place, and asked whether to go on in that order. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0009, ADR-0013, ADR-0036 and ADR-0037.
+- **Not in the owner's words, decided by the team:** the prices are in "Paquetes", as the design brief says, with the look of the monthly packages because no artboard draws them; an active bundle always costs less than its classes one by one, from the owner's words in L14 ("para que a la deportista le haga ir más económico"); bundles are deactivated, never deleted; the admin confirms after seeing who pays another price; the athlete sees the bundles and their saving when she chooses, and her next total in "Mi plan".
+- **The database refuses a plan of more than 99 personalized classes.** The app never offered more, but a request made by hand could ask for any number, and the total of one athlete could stop the monthly charge of all.
+- **Left open:** whether the athletes get a notice when a price changes what they pay.
