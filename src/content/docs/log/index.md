@@ -1002,3 +1002,20 @@ The team gave the owner the list of what was left to choose from. Number 2 was c
 - **The artboards** draw a screen without signal that promises saved data in general. They do not draw what it holds, so it uses the cards of "Inicio" and the notice of "Asistencia".
 - **Found on the way:** when the server failed halfway, the error page took the place of the good copy of "Asistencia". Now the earlier copy stays.
 - **Open:** whether seven days is right, and whether the names of the athletes may stay on the devices of coaches and admins. The team recommends both as they are.
+
+## L104 — 2027-01-01 — Each injury with its name and its date
+
+The owner, about the health step of the first login:
+
+> Otra cosa que me pareció por mejorar es que hay un campo en el primer ingreso dentro del formulario que dice condiciones o lesiones y es un campo completamente abierto. Me gustaría más bien que fuera como un tipo checkbox en donde si yo, o más bien un toggle de sí y no, donde si yo activo que sí tengo o tuve alguna lesión, pueda registrar la fecha de la lesión y el nombre de la lesión, para que el profesor tenga conocimiento por lo menos de hace cuánto fue provocada la lesión y a partir de ahí pueda evaluar el estado actual con la deportista.
+
+The first version had two boxes, "Sí" and "No". The owner, the same day:
+
+> Dos inputs de tipo check. Me gustaría que fuera un toggle más como al estilo Apple que se usan normalmente para los themes, que es como un slider.
+
+- Recorded in ADR-0022, ADR-0035 and ADR-0036.
+- **Not in the owner's words, decided by the team:** a switch that is off is not kept as a "no", because nobody may have touched it, so the coach reads "Ninguna reportada"; several injuries; the month and the year, with the day optional and "No lo recuerdo" for the month, so nobody makes up a date; medical conditions have a question of their own; the same form is in "Mi cuenta"; the admin reads the same as the coach; any injury counts as a health alert.
+- **What was already written** in the open text stays as it was until the athlete says what it is. The app does not guess.
+- **No artboard:** the design draws the open text. The questions use the switch that the app already has.
+- **Found on the way:** in the first login, correcting a field with an error took the focus to the summary after the first letter, which closes the keyboard of a phone. Fixed here in the personal data, and with L102 in the sheet of the terms and in the form where the admin creates an athlete.
+- **Open:** whether an injury that healed long ago still counts as an alert.

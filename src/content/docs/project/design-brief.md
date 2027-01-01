@@ -88,7 +88,7 @@ Brief to paste into Claude Design. Source: phase 1 ADRs (ADR-0023). It describes
 2. **Contact:** athlete's mobile (optional), address by parts (L71; ADR-0022), neighborhood, city.
 3. **Guardian:** mobile (required if a minor); "Agregar segundo acudiente" (Add second guardian) (name in four fields, relationship, mobile).
 4. **Emergency:** name in four fields and mobile (required).
-5. **Health (optional, sensitive data):** EPS, blood type (select), allergies, conditions or injuries, medications. Note: "Es opcional. Solo lo ven la administración y tus entrenadoras." (It's optional. Only the administration and your coaches see it.)
+5. **Health (optional, sensitive data):** EPS, blood type (select), allergies, medications; injuries, with a switch and the name and date of each one; medical conditions, with a switch and which (L104). Note: "Es opcional. Solo lo ven la administración y tus entrenadoras." (It's optional. Only the administration and your coaches see it.)
 6. **Summary:** all data with "Editar" (Edit) per section and "Confirmar" (Confirm).
 
 Cases: invalid or future date; mobile with invalid format; photo too large or unsupported format; photo upload error with "Reintentar" (Retry); **date of birth indicating adulthood on an account marked as a minor** (informational notice: "La academia revisará tus datos" — The academy will review your data); success → choose plan.

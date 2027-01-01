@@ -1002,3 +1002,20 @@ El equipo le dio al dueño la lista de lo que faltaba para escoger. La número 2
 - **Los diseños** dibujan una pantalla sin señal que promete datos guardados en general. No dibujan qué tiene, así que usa las tarjetas de "Inicio" y el aviso de "Asistencia".
 - **Encontrado en el camino:** cuando el servidor fallaba a mitad de camino, la página de error tomaba el lugar de la copia buena de "Asistencia". Ahora queda la copia anterior.
 - **Abierto:** si siete días está bien, y si los nombres de las deportistas pueden quedar en los dispositivos de entrenadores y admins. El equipo recomienda dejar las dos como están.
+
+## L104 — 2027-01-01 — Cada lesión con su nombre y su fecha
+
+El dueño, sobre el paso de salud del primer ingreso:
+
+> Otra cosa que me pareció por mejorar es que hay un campo en el primer ingreso dentro del formulario que dice condiciones o lesiones y es un campo completamente abierto. Me gustaría más bien que fuera como un tipo checkbox en donde si yo, o más bien un toggle de sí y no, donde si yo activo que sí tengo o tuve alguna lesión, pueda registrar la fecha de la lesión y el nombre de la lesión, para que el profesor tenga conocimiento por lo menos de hace cuánto fue provocada la lesión y a partir de ahí pueda evaluar el estado actual con la deportista.
+
+La primera versión tenía dos cajas, "Sí" y "No". El dueño, el mismo día:
+
+> Dos inputs de tipo check. Me gustaría que fuera un toggle más como al estilo Apple que se usan normalmente para los themes, que es como un slider.
+
+- Queda en los ADR-0022, ADR-0035 y ADR-0036.
+- **No está en palabras del dueño, lo decidió el equipo:** un interruptor apagado no se guarda como un "no", porque puede que nadie lo haya tocado, así que el entrenador lee "Ninguna reportada"; varias lesiones; el mes y el año, con el día opcional y "No lo recuerdo" para el mes, así nadie inventa una fecha; las condiciones médicas tienen su propia pregunta; el mismo formulario está en "Mi cuenta"; el admin lee lo mismo que el entrenador; cualquier lesión cuenta como alerta de salud.
+- **Lo que ya estaba escrito** en el texto abierto se queda como estaba hasta que la deportista diga qué es. La app no adivina.
+- **Sin artboard:** el diseño dibuja el texto abierto. Las preguntas usan el interruptor que la app ya tiene.
+- **Encontrado de paso:** en el primer ingreso, al corregir un campo con error la primera letra llevaba el foco al resumen, y eso cierra el teclado del celular. Quedó arreglado aquí en los datos personales, y con L102 en la hoja de los términos y en el formulario donde el admin crea una deportista.
+- **Abierto:** si una lesión que sanó hace mucho sigue contando como alerta.

@@ -87,7 +87,7 @@ Indicador "Paso 2 de 5", botones "Atrás" y "Siguiente", progreso guardado al av
 2. **Contacto:** celular de la deportista (opcional), dirección por partes (L71; ADR-0022), barrio, ciudad.
 3. **Acudiente:** celular (obligatorio si es menor); "Agregar segundo acudiente" (nombre en cuatro campos, parentesco, celular).
 4. **Emergencia:** nombre en cuatro campos y celular (obligatorios).
-5. **Salud (opcional, datos sensibles):** EPS, tipo de sangre (select), alergias, condiciones o lesiones, medicamentos. Nota: "Es opcional. Solo lo ven la administración y tus entrenadoras."
+5. **Salud (opcional, datos sensibles):** EPS, tipo de sangre (select), alergias, medicamentos; lesiones, con un interruptor y el nombre y la fecha de cada una; condiciones médicas, con un interruptor y cuál (L104). Nota: "Es opcional. Solo lo ven la administración y tus entrenadoras."
 6. **Resumen:** todos los datos con "Editar" por sección y "Confirmar".
 
 Casos: fecha inválida o futura; celular con formato inválido; foto muy pesada o formato no soportado; error al subir la foto con "Reintentar"; **fecha de nacimiento que indica mayoría de edad en una cuenta marcada como menor** (aviso informativo: "La academia revisará tus datos"); éxito → elegir plan.

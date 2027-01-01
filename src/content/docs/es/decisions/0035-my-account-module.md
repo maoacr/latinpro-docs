@@ -6,7 +6,7 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L43, L66, L77, L89, L90, L92, L96, L102
+- **Log**: L43, L66, L77, L89, L90, L92, L96, L102, L104
 
 ## Decisión
 
@@ -31,7 +31,7 @@ description: Deportistas, entrenadores y admins gestionan su propia información
 | Celular | Lo cambia, opcional | Lo cambia, opcional | Lo cambia, opcional |
 | Acudiente principal, quien aceptó los términos | Cambia solo el celular | — | — |
 | Segundo acudiente | Lo agrega, lo cambia y lo quita | — | — |
-| Salud | La cambia y la vacía, siempre opcional | — | — |
+| Salud | La cambia y la vacía, siempre opcional. Agrega una lesión nueva cuando ocurra (log L104) | — | — |
 | Foto y avisos de su celular | Los cambia | Los cambia | Los cambia |
 
 - **El entrenador tiene lo mismo que la deportista (log L90):** su foto, sus documentos con cuántos le faltan, la disciplina que dirige debajo de su nombre y los avisos de su celular. Las filas con "—" son la única diferencia: nada en la app usa esos datos de un entrenador o un admin.

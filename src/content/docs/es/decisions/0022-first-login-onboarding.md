@@ -6,7 +6,7 @@ description: En el primer login la deportista acepta los términos y luego debe 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96, L101
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96, L101, L104
 
 ## Decisión
 
@@ -29,7 +29,8 @@ El primer login de una deportista sigue este orden obligatorio:
 | Acudiente | Celular del acudiente | Sí para menores |
 | Acudiente | Segundo acudiente (nombre en cuatro campos, parentesco, celular) | No |
 | Salud | Contacto de emergencia (nombre en cuatro campos y celular) | Sí |
-| Salud (sensible) | EPS, tipo de sangre (RH), alergias, condiciones médicas o lesiones, medicamentos | No — dato sensible |
+| Salud (sensible) | EPS, tipo de sangre (RH), alergias, medicamentos | No — dato sensible |
+| Salud (sensible) | Lesiones, cada una con su nombre y su fecha, y condiciones médicas (log L104) | No — dato sensible |
 
 ## Nombres y dirección (log L71, L72)
 
@@ -50,6 +51,14 @@ El primer login de una deportista sigue este orden obligatorio:
 - Cada paso terminado sale del historial del navegador, así que el botón de atrás no lo muestra más. Si de todos modos se envía una copia vieja, desde otra pestaña o después de perder la conexión, no escribe nada y abre el paso en el que ella va.
 - Un paso se guarda solo si sus datos siguen como se mostraron, igual que en "Mi cuenta". Si no, lo dice y ofrece los datos actuales.
 - Si la sesión terminó, ella ingresa de nuevo y sigue donde iba. Lo que había guardado queda.
+
+## Lesiones y condiciones médicas (log L104)
+
+- Son dos preguntas, cada una con un interruptor: si tiene o tuvo una lesión, y si tiene una condición médica. Reemplazan un solo texto abierto, "Condiciones o lesiones".
+- **Cada interruptor empieza apagado, y el paso sigue sin tocarlo.** Uno apagado no se guarda como un "no", porque puede que nadie lo haya tocado: quien lo lee ve "Ninguna reportada".
+- **Solo un interruptor encendido pide los detalles.** Cada lesión tiene nombre, mes y año; el día es opcional, y puede decir que no recuerda el mes. Puede ser una o varias, hasta 20. Ninguna fecha es futura ni anterior a su nacimiento.
+- **Lo que escribió antes nunca se clasifica por ella.** Se queda, y su entrenador y el admin lo siguen leyendo, hasta que ella diga en el formulario si es una lesión o una condición médica, o lo quite.
+- Apagar un interruptor sobre algo ya escrito avisa, antes de guardar, que se va a borrar.
 
 ## Consecuencias
 

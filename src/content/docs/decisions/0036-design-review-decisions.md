@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99, L102
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99, L102, L104
 
 ## Context
 
@@ -109,7 +109,8 @@ The owner's Claude Design export for the management system (187 artboards) was r
 ## Resolved (log L82)
 
 - **"Deportistas" of the coach** is made for an accident: from the list, one tap calls the emergency contact, and a mark says that there is a health alert. The list never says which one; the profile does.
-- **An alert** is an allergy, a condition or a medication that says something other than "ninguna" or similar. In doubt, it alerts. An athlete who left the health step empty shows that she did not answer, not that she has nothing.
+- **An alert** is any injury (log L104), or an allergy, a condition or a medication that says something other than "ninguna" or similar. In doubt, it alerts. An athlete who left the health step empty shows that she did not answer, not that she has nothing.
+- **Each injury** shows its name, its date and how long ago it was, the most recent first, for the coach and the admin: "octubre de 2026 · hace unos 3 meses". It is never more exact than what the athlete remembers (log L104).
 - **The profile** has the emergency contact first, then health (with the insurer and the blood type), her groups with that coach, the attendance of the month and her contact data.
 - **Attendance**: a coach reads only the classes of the groups she leads, and never how many classes the athlete pays. She corrects them in "Asistencia", within her days (ADR-0013).
 - **Another coach's athlete** gives the same "Página no encontrada" as one that does not exist. The artboard "salud restringida", with "Solicitar acceso", is not used: a coach without permission is not her coach.

@@ -56,6 +56,7 @@ Production works and stays closed until these are settled (L62).
 - [ ] Athletes with more than two guardians. Today the limit is two (ADR-0021, ADR-0022, L101).
 - [ ] Whether the athlete gets a notice when the admin corrects her contact, her guardians or her emergency contact; today she sees it in "Mi cuenta". The team recommends yes: it protects her if somebody asks the academy for a change in her name (ADR-0036, ADR-0039, L96).
 - [ ] Whether the admin may write health data at registration, as the design drew it; today nobody does before the terms are accepted (ADR-0021, ADR-0022, L92).
+- [ ] Whether an injury that healed long ago still counts as a health alert in the list of the coach; today any injury does. The team recommends keeping it: she decides with the athlete, and the profile says how long ago it was (ADR-0036, L104).
 - [ ] Whether the admin can add or remove the photo of an athlete; today only she does (ADR-0035, L66).
 - [ ] Whether coaches see the photos of their athletes; the design draws them in the attendance list, and today they do not (ADR-0036, L66).
 - [ ] A receipt uploaded but never sent, because the browser closed halfway: nobody uses it, it has no date, and no job deletes it. The team recommends deleting it after a day, like the unfinished documents (ADR-0014, L100).
