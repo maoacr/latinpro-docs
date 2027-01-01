@@ -929,3 +929,15 @@ The owner answered:
 
 - Recorded in ADR-0039, with ADR-0009 and ADR-0037. It closes the open topic of L93.
 - **Not in the owner's words, decided by the team:** it also covers the monthly packages, whose price the admin changes too; what counts is the total of her month and not each price; it waits 5 minutes and joins the changes, as the ones of L91; the phone says from which day and not whether it goes up or down; the amounts, new and old, are in "Notificaciones"; it goes out at any hour, as every notice of a change.
+
+## L99 — 2026-12-31 — The admin sees the record of changes
+
+The team told the owner the order of what is left to build, with the audit viewer after the accounts. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0036. It builds the viewer that L45 added to phase 1. Nothing new is kept: the screen reads the audit log that already existed.
+- **Not in the owner's words, decided by the team:** only admins see it; it opens from "Configuración"; the rows of one step are read together; all the sections of the menu and the dates, which the artboards do not draw; contact, guardians and health only say which fields changed; the reasons of a status, an absence and a cancelled class are not shown.
+- **The safest option until the owner decides:** it is kept without an expiry date, nobody can edit or delete it, and it cannot be downloaded.
+- **Found on the way:** the reason of a status, which can be an injury, and the free text of an absence or a cancelled class stay in the audit log for good. The screen does not show them. The team recommends to stop keeping them there.
+- **Open:** how long it is kept, those reasons, and downloading it.

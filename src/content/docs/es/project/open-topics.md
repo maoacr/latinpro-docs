@@ -58,6 +58,9 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Días que tiene un entrenador para marcar o corregir una clase; hoy son 7, y el admin no tiene límite (ADR-0013, L67).
 - [ ] Si una clase que nadie marcó cuenta en "Asistencias del mes"; hoy no cuenta (ADR-0013, L67).
 - [ ] Si las deportistas ven su asistencia clase por clase; hoy ven solo los totales de su mes en "Inicio" (ADR-0013, L67, L68).
+- [ ] Cuánto tiempo se guarda el registro de cambios: hoy, siempre. Lo debe decir quien revise los textos legales, junto con la política (ADR-0021, ADR-0036, L99).
+- [ ] El motivo de un estado queda para siempre en la auditoría, y puede ser una lesión o un texto libre. También los motivos de una ausencia y de una clase cancelada. "Auditoría" no los muestra. El equipo recomienda que la auditoría deje de guardarlos: la ficha ya tiene el actual (ADR-0036, L99).
+- [ ] Si el registro de cambios se puede descargar; hoy no. El equipo recomienda dejarlo así hasta que alguien lo necesite (ADR-0036, L99).
 - [ ] Si los entrenadores pueden leer el número de documento de las deportistas de sus grupos; hoy la base de datos lo permite, ninguna pantalla lo muestra y también es la contraseña (ADR-0007, ADR-0036, L69).
 - [ ] Si los entrenadores ven qué deportistas de sus grupos no tienen permiso de fotos; hoy no. El equipo recomienda que sí, porque son quienes graban (ADR-0040, L95).
 - [ ] Si a los entrenadores también se les pide permiso por su propia imagen; hoy no. El equipo recomienda que sí, con el texto para adultos (ADR-0040, L95).

@@ -58,6 +58,9 @@ Production works and stays closed until these are settled (L62).
 - [ ] Days a coach has to mark or correct a class; today 7, and the admin has no limit (ADR-0013, L67).
 - [ ] Whether a class nobody marked counts in "Asistencias del mes"; today it does not (ADR-0013, L67).
 - [ ] Whether athletes see their attendance class by class; today they see only the totals of their month in "Inicio" (ADR-0013, L67, L68).
+- [ ] How long the record of changes is kept: today, always. The lawyer should say it, with the policy (ADR-0021, ADR-0036, L99).
+- [ ] The reason of a status stays in the audit log for good, and it can be an injury or free text. So do the reasons of an absence and of a cancelled class. "Auditoría" does not show them. The team recommends that the log stops keeping them: the profile already has the current one (ADR-0036, L99).
+- [ ] Whether the record of changes can be downloaded; today it cannot. The team recommends leaving it so until somebody needs it (ADR-0036, L99).
 - [ ] Whether coaches may read the document number of the athletes of their groups; today the database allows it, no screen shows it, and it is also the password (ADR-0007, ADR-0036, L69).
 - [ ] Whether coaches see which athletes of their groups have no permission for photos; today they do not. The team recommends yes, because they are the ones who film (ADR-0040, L95).
 - [ ] Whether coaches are also asked for permission for their own image; today they are not. The team recommends yes, with the text for adults (ADR-0040, L95).

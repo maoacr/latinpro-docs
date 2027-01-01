@@ -6,7 +6,7 @@ description: El diseño del sistema de gestión es la guía visual; las reglas d
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99
 
 ## Contexto
 
@@ -31,7 +31,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - Antes de su primer ingreso es lo que registró la academia, así que la dirección puede faltar, y ella lo revisa todo. Desde que acepta los términos hasta que termina el formulario, el admin solo lee.
   - Cada corrección queda en la auditoría con el admin y los campos, sin los valores. A ella no le llega un aviso: si debe llegarle es un [tema abierto](/es/project/open-topics/).
 - **Recordatorio de clase 1 hora antes** (ADR-0010).
-- **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista. Todavía sin construir: el visor de auditoría.
+- **Se agrega al alcance de la fase 1:** centro de notificaciones, visor del registro de auditoría para el admin, gestión de cuentas de admin, historial de recordatorios enviados, desbloquear una cuenta bloqueada por intentos fallidos (ADR-0007), reactivar deportista y la vista de créditos de clases personalizadas de la deportista.
 - **Parámetros configurables por el admin** (comentario del dueño): los valores de negocio deben ser configuraciones, no código. Todos son configuraciones en la base de datos, y lo que el admin puede cambiar está en "Configuración", con los límites y desde cuándo cuenta cada uno (log L94, abajo), y el precio de la clase personalizada en "Paquetes" (log L93). Como mínimo:
   - ventana de pago (días 1–5);
   - frecuencia y hora de los recordatorios después de la ventana de pago;
@@ -53,6 +53,18 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 - **Desbloquear una cuenta** está en el ADR-0007.
 - **Diferencias con los artboards:** el diseño no dibuja cómo llegar a ninguna de las dos pantallas y pone "Cuentas bloqueadas" en "Deportistas"; las dos van en "Configuración", porque las cuentas bloqueadas son de los tres roles. Dar de baja es una página y no una ventana, porque pide un motivo, como con un entrenador. La lista lleva la foto, como "Entrenadores".
 - Cada uno de estos cambios queda en la auditoría con el admin que lo hizo. Ningún número de documento queda en la auditoría.
+
+## Resuelto (log L99)
+
+- **El registro de cambios** es "Auditoría", y se abre desde "Configuración" ("Ver los cambios"). Lee la auditoría que la app guarda desde el primer día, así que también muestra lo que pasó antes de que existiera la pantalla.
+- **Solo lo ven los admins.** Entrenadores y deportistas no tienen cómo entrar, y la base de datos también se lo niega.
+- **Cada paso de una persona es una línea** que dice quién, qué, sobre quién y cuándo, y debajo el valor de antes y el de después: "Precio: $180.000 → $195.000". Lo que la app guarda de una vez en varias filas se lee junto; las marcas de una clase, por día. Guardar otra vez sin cambiar nada no aparece.
+- **Filtros:** persona (quien lo hizo o de quien se trata, por nombre o usuario), sección del menú, y desde y hasta un día de Bogotá.
+- **Nunca muestra más de lo que el admin ya ve.** Del contacto, los acudientes, la emergencia y la salud dice qué campos cambiaron, nunca lo que dicen; de un documento, que el número cambió. Ninguna contraseña ni ningún número de documento queda en la auditoría.
+- **Motivos que se muestran:** los de un pago o un cobro (ADR-0037) y los de un cierre de la academia. **No se muestran:** el de un estado, porque puede ser una lesión; el de una ausencia de un entrenador; ni el de una clase personalizada cancelada.
+- **Lo que la pantalla no sabe nombrar** dice "hizo un cambio", sin sus valores, para que una tabla nueva nunca muestre algo por accidente.
+- **Nadie lo edita ni lo borra, y no tiene fecha de vencimiento.** No se puede descargar: una copia por fuera de la app quedaría sin su control. Cuánto tiempo guardarlo es un [tema abierto](/es/project/open-topics/).
+- **Diferencias con los artboards:** el diseño no dibuja cómo llegar, tiene tres secciones y no tiene fechas, aunque su "Sin resultados" habla de una fecha. Aquí están todas las secciones, y las fechas que pide el brief de diseño.
 
 ## Resuelto (log L56)
 

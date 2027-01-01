@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96, L97, L99
 
 ## Context
 
@@ -31,7 +31,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - Before her first login it is what the academy registered, so the address can be missing, and she reviews it all. From the moment she accepts the terms until she finishes the form, the admin only reads.
   - Every correction is audited with the admin and the fields, without the values. She gets no notice: whether she should is an [open topic](/project/open-topics/).
 - **Class reminder 1 hour before** (ADR-0010).
-- **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view. Not built yet: the audit log viewer.
+- **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view.
 - **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database, and what the admin can change is in "Configuración", with the limits and the starting date of each one (log L94, below), and the price of a personalized class in "Paquetes" (log L93). At least:
   - payment due window (days 1–5);
   - reminder frequency and hour after the due window;
@@ -53,6 +53,18 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **Unlocking an account** is in ADR-0007.
 - **Departures from the artboards:** the design has no way in to either screen and draws "Cuentas bloqueadas" under "Deportistas"; both go in "Configuración", because the locked accounts are of the three roles. Deactivating is a page and not a window, because it asks for a reason, as with a coach. The list has the photo, like "Entrenadores".
 - Every one of these changes is audited with the admin who made it. No document number is in the audit log.
+
+## Resolved (log L99)
+
+- **The record of changes** is "Auditoría", and opens from "Configuración" ("Ver los cambios"). It reads the audit log that the app keeps since the first day, so it also shows what happened before the screen existed.
+- **Only admins see it.** Coaches and athletes have no way in, and the database refuses them too.
+- **Each step of a person is one line** that says who, what, about whom and when, and under it the value before and after: "Precio: $180.000 → $195.000". What the app saves in several rows at once is read together; the marks of a class, per day. Saving again without changing anything does not show.
+- **Filters:** person (who did it or whom it is about, by name or username), section of the menu, and from and to a day of Bogotá.
+- **It never shows more than the admin already sees.** Of contact, guardians, emergency and health it says which fields changed, never what they say; of a document, that the number changed. No password and no document number are in the audit log.
+- **Reasons shown:** the ones of a payment or a charge (ADR-0037) and of a closure of the academy. **Not shown:** the one of a status, because it can be an injury; the one of an absence of a coach; and the one of a cancelled personalized class.
+- **What the screen does not know how to name** says "hizo un cambio", without its values, so that a new table never shows something by accident.
+- **Nobody edits or deletes it, and it has no expiry date.** It cannot be downloaded: a copy outside the app would be out of its control. How long to keep it is an [open topic](/project/open-topics/).
+- **Departures from the artboards:** the design has no way in, three sections and no dates, although its "Sin resultados" speaks of a date. Here are all the sections, and the dates that the design brief asks for.
 
 ## Resolved (log L56)
 

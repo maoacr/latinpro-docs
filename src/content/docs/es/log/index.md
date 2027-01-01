@@ -929,3 +929,15 @@ El dueño respondió:
 
 - Queda en el ADR-0039, con ADR-0009 y ADR-0037. Cierra el tema abierto de L93.
 - **No está en palabras del dueño, lo decidió el equipo:** también cubre los paquetes mensuales, cuyo precio también cambia el admin; lo que cuenta es el total de su mes y no cada precio; espera 5 minutos y junta los cambios, como los de L91; el celular dice desde qué día y no si sube o baja; los valores, el nuevo y el de antes, están en "Notificaciones"; sale a cualquier hora, como todo aviso de un cambio.
+
+## L99 — 2026-12-31 — El admin ve el registro de cambios
+
+El equipo le contó al dueño el orden de lo que falta por construir, con el visor de auditoría después de las cuentas. El dueño respondió:
+
+> Sí, sigue en ese orden
+
+- Queda en el ADR-0036. Construye el visor que L45 agregó a la fase 1. No se guarda nada nuevo: la pantalla lee la auditoría que ya existía.
+- **No está en palabras del dueño, lo decidió el equipo:** solo lo ven los admins; se abre desde "Configuración"; las filas de un mismo paso se leen juntas; todas las secciones del menú y las fechas, que los artboards no dibujan; del contacto, los acudientes y la salud solo dice qué campos cambiaron; los motivos de un estado, una ausencia y una clase cancelada no se muestran.
+- **La opción más segura hasta que el dueño decida:** se guarda sin fecha de vencimiento, nadie lo puede editar ni borrar, y no se puede descargar.
+- **Encontrado de paso:** el motivo de un estado, que puede ser una lesión, y el texto libre de una ausencia o de una clase cancelada quedan para siempre en la auditoría. La pantalla no los muestra. El equipo recomienda dejar de guardarlos ahí.
+- **Abierto:** cuánto tiempo se guarda, esos motivos, y descargarlo.
