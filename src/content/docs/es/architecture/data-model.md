@@ -66,7 +66,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 
 ## Cómo se escriben
 
-- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos, la baja de un entrenador o un admin, desbloquear una cuenta, lo que la academia registra de una deportista con su cuenta (`register_athlete_data()`, log L92), y su contacto, acudientes y contacto de emergencia cuando los cambia ella o un admin (`save_athlete_contact()`, log L96).
+- **Con una función**, que revisa el rol y la regla, y guarda todo o nada: planes, cobros, pagos, créditos, grupos con su horario, horas, cierres, personalizadas, asistencia, documentos, la baja de un entrenador o un admin, desbloquear una cuenta, lo que la academia registra de una deportista con su cuenta (`register_athlete_data()`, log L92), su contacto, acudientes y contacto de emergencia cuando los cambia ella o un admin (`save_athlete_contact()`, log L96), y la aceptación de los términos con su acudiente (`accept_terms()`, log L101).
 - **Por su dueña o un admin**, con RLS: paquetes, inscripciones, llaves Bre-B y configuraciones. El formulario del primer ingreso, la salud y las aceptaciones, solo ella; las pantallas del admin los leen.
 - **Con una guarda además de RLS:** unos triggers dejan a cada persona solo en los campos que puede editar según su rol: nombres, datos personales y acudiente principal (ADR-0035, log L89).
 - **Por la misma base:** los avisos y casi toda la auditoría los escriben triggers, en la misma transacción del cambio.

@@ -49,7 +49,8 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Si se puede eliminar la cuenta de un admin. Hoy solo se da de baja, y la auditoría conserva su nombre. El equipo recomienda dejarlo así (ADR-0036, L97).
 - [ ] Niveles de admin, por ejemplo uno sin pagos. Hoy todos los admins ven y cambian todo. El equipo recomienda dejarlo así hasta que alguien necesite menos (ADR-0036, L97).
 - [ ] Un entrenador que también es admin: un documento tiene una sola cuenta y una cuenta un solo rol, así que hoy no puede ser las dos cosas (ADR-0006, L97).
-- [ ] Cómo pasa otra persona a ser el acudiente principal de una menor. Hoy nadie puede cambiar el nombre ni el parentesco de quien aceptó los términos, solo el celular. El equipo recomienda que el nuevo acudiente acepte otra vez los términos (ADR-0021, ADR-0035, L89).
+- [ ] Cómo pasa otra persona a ser el acudiente principal de una menor. Hoy nadie puede cambiar el nombre ni el parentesco de quien aceptó los términos, solo el celular. En el primer ingreso ya está resuelto: quien acepta es el principal (L101). Después, el equipo recomienda que el nuevo acudiente acepte otra vez los términos (ADR-0021, ADR-0035, L89).
+- [ ] Deportistas con más de dos acudientes. Hoy el límite es dos (ADR-0021, ADR-0022, L101).
 - [ ] Si a la deportista le llega un aviso cuando el admin corrige su contacto, sus acudientes o su contacto de emergencia; hoy lo ve en "Mi cuenta". El equipo recomienda que sí: la protege si alguien le pide a la academia un cambio en su nombre (ADR-0036, ADR-0039, L96).
 - [ ] Si el admin puede escribir datos de salud en el alta, como lo dibujó el diseño; hoy nadie lo hace antes de aceptar los términos (ADR-0021, ADR-0022, L92).
 - [ ] Si el admin puede agregar o quitar la foto de una deportista; hoy solo lo hace ella (ADR-0035, L66).
