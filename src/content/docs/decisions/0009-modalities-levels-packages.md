@@ -6,7 +6,7 @@ description: Competitive and recreational modalities, Prelevel and levels 1-5, m
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/domain-training-packages
-- **Log**: L9, L10, L52, L57, L65, L84, L93
+- **Log**: L9, L10, L52, L57, L65, L84, L93, L98
 
 ## Decision
 
@@ -38,7 +38,7 @@ with very specific goals, charged on top of the monthly base package.
 - The admin can CRUD personalized-class bundles; larger bundles may have a better unit price. A quantity with no bundle of exactly that size costs the unit price × quantity (ADR-0037, log L57).
 - **"Paquetes" has both (log L93):** the monthly packages and, below, the price of a class and its bundles. The admin changes the price and creates, edits, activates and deactivates bundles; none is deleted, as with the monthly ones.
 - **An active bundle always costs less than its classes one by one (L93).** A price that breaks this is refused, on the bundle and on the price of a class. A bundle has 2 to 99 classes, which is what an athlete can choose, and a class costs up to 1,000,000.
-- **From when a new price counts (L93):** the charges created after saving it. The next monthly ones are created on day 1 (ADR-0037).
+- **From when a new price counts (L93):** the charges created after saving it. The next monthly ones are created on day 1 (ADR-0037). The athletes who will pay another total are told (ADR-0039, L98).
 
 **Prices.** The price is frozen on the charge at purchase time. Editing a package or price never changes past charges.
 
