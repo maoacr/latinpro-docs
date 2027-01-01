@@ -20,7 +20,7 @@ Una aplicación Next.js y un proyecto de Supabase por entorno. Esta página es e
 
 ## Cómo funciona una petición
 
-1. El proxy de Next.js renueva la sesión y lleva a cada persona a donde le corresponde: login, primer ingreso (términos, datos personales, plan) o el área de su rol (ADR-0022, ADR-0036).
+1. El proxy de Next.js renueva la sesión y lleva a cada persona a donde le corresponde: login, primer ingreso (términos, permiso de fotos y videos, datos personales, plan) o el área de su rol (ADR-0022, ADR-0036).
 2. Las páginas se arman en el servidor y leen con la sesión de quien ingresó, así que **RLS decide qué ve**, no la pantalla.
 3. Un cambio que toca varias tablas, dinero o la agenda pasa por una función de la base de datos, que vuelve a revisar el rol y la regla, y guarda todo o nada.
 4. La clave service role vive solo en el servidor. Crea cuentas, revisa el bloqueo del login, guarda las fotos de perfil, los documentos y los comprobantes más livianos, y envía los avisos.
@@ -43,7 +43,7 @@ Corren en la base de datos con pg_cron (ADR-0028). Las horas son de Bogotá.
 | `apply-scheduled-level-changes` | Cada día a las 00:01 | Aplica los cambios de nivel de ese día |
 | `create-monthly-charges` | El día 1 a las 00:05 | Genera los cobros del mes |
 | `run-notices` | Cada minuto | Escribe los recordatorios que tocan y, si algo espera, llama a `/api/avisos` |
-| `document-cleanup` | Cada hora, en el minuto 23 | Llama a `/api/documentos/limpieza`, que borra los archivos que ningún documento usa |
+| `document-cleanup` | Cada hora, en el minuto 23 | Llama a `/api/documentos/limpieza`, que borra los archivos que ningún documento ni permiso usa |
 | `trim-run-notices-log` | Cada día a las 00:20 | Borra el registro de la tarea anterior con más de 7 días |
 
 ## Entornos

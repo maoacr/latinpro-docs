@@ -15,7 +15,7 @@ Each topic moves out of this list once it has an accepted ADR.
 - [x] **Notices**: ADR-0010, 0039.
 - [x] **Files**: ADR-0014, 0033.
 - [x] **Backend, framework, deploys, environments**: ADR-0016, 0017, 0018, 0019, 0020, 0032.
-- [x] **Privacy and consent**: ADR-0011, 0021, 0022.
+- [x] **Privacy and consent**: ADR-0011, 0021, 0022, 0040.
 - [x] **UI library and design system**: ADR-0024, 0030, 0031, 0036.
 - [x] **Quality**: ADR-0025.
 - [x] **Accessibility**: ADR-0026.
@@ -27,9 +27,9 @@ Each topic moves out of this list once it has an accepted ADR.
 
 Production works and stays closed until these are settled (L62).
 
-- [ ] **Legal texts:** a lawyer reviews them, and the app shows the real ones instead of the placeholder (ADR-0021).
+- [ ] **Legal texts:** a lawyer reviews them, and the app shows the real ones instead of the placeholder, also in the permission for photos and videos (ADR-0021, ADR-0040).
 - [ ] **Own passwords:** the owner answered "Todavía no" (L85). Until then the password is the ID document (ADR-0007).
-- [ ] **Guardian:** nothing checks that the person who accepts the terms is the guardian; she only declares it (ADR-0021).
+- [ ] **Guardian:** nothing checks that the person who accepts the terms is the guardian; she only declares it (ADR-0021). The lawyer says whether the signature of the permission for photos and videos is enough, and how long it is kept (ADR-0040, L95).
 - [ ] **Vercel plan:** the app needs a plan for commercial use before opening (ADR-0017).
 - [ ] **Real data of the academy:** the owner will say when to load it (L85).
 
@@ -58,6 +58,9 @@ Production works and stays closed until these are settled (L62).
 - [ ] Whether a class nobody marked counts in "Asistencias del mes"; today it does not (ADR-0013, L67).
 - [ ] Whether athletes see their attendance class by class; today they see only the totals of their month in "Inicio" (ADR-0013, L67, L68).
 - [ ] Whether coaches may read the document number of the athletes of their groups; today the database allows it, no screen shows it, and it is also the password (ADR-0007, ADR-0036, L69).
+- [ ] Whether coaches see which athletes of their groups have no permission for photos; today they do not. The team recommends yes, because they are the ones who film (ADR-0040, L95).
+- [ ] Whether coaches are also asked for permission for their own image; today they are not. The team recommends yes, with the text for adults (ADR-0040, L95).
+- [ ] Whether the academy gets a notice when a permission for photos is withdrawn, and how soon it takes down what is published; today it sees it in the list of athletes. The team recommends the notice (ADR-0039, ADR-0040, L95).
 
 ## Phase 2
 

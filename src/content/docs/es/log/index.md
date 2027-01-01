@@ -873,3 +873,24 @@ El equipo propuso el orden de lo que falta, con las configuraciones que solo ten
 - Registrado en el ADR-0036, con ADR-0012, ADR-0013, ADR-0014, ADR-0037 y ADR-0038.
 - **No está en palabras del dueño, lo decidió el equipo:** cuáles cuatro reglas tienen campo, los límites de cada una, que el último día para pagar empieza el mes siguiente, que una clase agendada conserva su aviso y un comprobante su fecha, y que la duración de una personalizada, el peso de los archivos y el bloqueo del ingreso quedan fuera de la pantalla.
 - **Corregido de paso:** un nuevo último día para pagar cambiaba de una vez el vencimiento de los cobros ya creados, y el precio del primer mes de quien había entrado antes del cambio. Ahora cada mes tiene el suyo.
+
+## L95 — 2026-12-31 — Un permiso firmado para publicar fotos y videos
+
+El dueño pidió:
+
+> Hay algo muy importante que quiero que me aclares o de pronto que lo añadas y que a mí se me olvidó mencionarte y es que claro, como la mayoría de deportistas son menores de edad y para redes sociales se toma mucho contenido durante los entrenamientos y torneos y demás, debe estar la autorización con todo relacionado a la imagen de los menores de edad, tanto en fotografías como en videos, y publicación y uso de la misma. Ojalá que entendiendo que el aceptar esos términos y condiciones dentro de la aplicación legalmente nos cubre o nos protege por el uso de estas más adelante en redes sociales o en algún contenido audiovisual para la academia.
+
+- Queda en el ADR-0040, con el ADR-0021. Al dueño se le dijo que aceptar los términos no lo cubre, y que la app ayuda a probar el permiso pero no comprueba que quien acepta sea de verdad el acudiente.
+- **Se le dijo al dueño como supuestos:** va aparte de los términos, con registro de quién y cuándo; si dicen que no, ella entrena igual y la academia ve a quién no puede publicar; y se puede retirar después.
+- **No está en palabras del dueño, lo decidió el equipo:** un sí y un no en vez de una sola casilla, y sin respuesta es un no; "Responder después"; el acudiente dice que escuchó a la deportista; un texto nuevo y cumplir 18 vuelven a preguntar; el admin nunca responde por nadie; las palabras son las del borrador para el abogado, marcadas como provisionales.
+- **Abierto:** si los entrenadores ven quién no tiene permiso, si se les pregunta por su propia imagen, y si la academia recibe un aviso cuando retiran un permiso.
+
+Después el dueño añadió la firma:
+
+- Dueño (5:04 p. m.): "Entonces que aparezca una especie de Canva, ¿cierto? O de espacio con fondo blanco y algún tipo de Placeholder de la firma para que la persona entienda que allí, en este espacio blanco que ocupe en celular el ancho máximo del teléfono y luego se adapte hasta cierto tamaño suficiente con un max width para que la persona pueda firmar con su dedo desde el teléfono, o que haya un campo abajo chiquito que diga algo como o si prefieres y un botón adjuntar o cargar firma y lo adjunte desde una imagen."
+- Dueño (5:08 p. m.): "la firma no es bloqueante ni obligatoria, sino que la persona igual podrá continuar al sistema y la firma quedaría en el módulo de documentos o donde mejor deba estar como algo pendiente."
+- Dueño (5:07 p. m.), a la pregunta de enviar un código al correo del acudiente antes de firmar: "No".
+- También queda en el ADR-0040. La pregunta se hace una vez por cada texto, y después espera en "Documentos", donde también se cambia la respuesta.
+- Al dueño se le dijo que sin firma el admin la ve como sin permiso para publicar, y que "No autorizo" también se puede responder en "Documentos" para que deje de estar pendiente.
+- **No está en palabras del dueño, lo decidió el equipo:** la constancia en PDF; qué se guarda con la firma; que un trazo muy corto se rechaza; los documentos pendientes también en "Inicio", para todo documento solicitado; y que las firmas se conservan mientras exista la cuenta.
+- **Abierto:** cuánto tiempo se conserva una firma (abogado).

@@ -6,7 +6,7 @@ description: The admin decides which documents the academy asks of the athletes 
 - **Status**: Accepted, built
 - **Date**: 2026-12-27
 - **Engram**: latinpro/file-storage
-- **Log**: L39, L45, L46, L69, L87, L88, L90, L91
+- **Log**: L39, L45, L46, L69, L87, L88, L90, L91, L95
 
 ## Decision
 
@@ -27,6 +27,8 @@ description: The admin decides which documents the academy asks of the athletes 
 ## How it was built (logs L87 and L88)
 
 - **Where:** the athlete and the coach enter from "Documentos" in the main menu in every size, and from "Mis documentos" in the user menu and in "Mi cuenta", which says how many are missing (log L90); the admin, from the profile of the person, or from "Documentos" in the menu, which has the two lists and every delivered file, with a search by person, document and date; the coach reads the ones of her athlete in "Resumen".
+- **The permission for photos and videos** is first in the list of an athlete, pending until it is signed or refused. It counts with the rest, belongs to the app and cannot be edited, deleted or taken off (ADR-0040, log L95).
+- **"Inicio" of the athlete** says how many are missing, only while there are some (log L95).
 - **One file per document is a rule of the database** (`documents_one_per_request`), so two uploads at the same time cannot leave two. The second one asks whether to replace.
 - **Replacing never loses the previous file:** it is deleted only after the new one is saved.
 - **A name is not repeated** in a list, without looking at capitals. Correcting it changes it for everybody.

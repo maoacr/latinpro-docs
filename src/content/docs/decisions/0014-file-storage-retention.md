@@ -6,7 +6,7 @@ description: Files live in a private Supabase Storage bucket, are compressed bef
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94
+- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94, L95
 
 ## Context
 
@@ -46,6 +46,7 @@ bucket `document-inbox`, where nobody reads. The server takes it from there, che
 | Athlete PDF documents | They do not expire (log L45). Kept while the athlete is active or "Inactiva"; deleted immediately when she becomes "Retirada" (ADR-0036, log L46). |
 | Documents of a coach | They do not expire. Kept after "Dar de baja", only for the admins; deleted with the account (ADR-0033, log L88). |
 | Profile photo (log L66) | Deleted at once when it is replaced or removed. |
+| Signature of the permission for photos and videos (ADR-0040, log L95) | Kept while the account exists, also after the permission is withdrawn; deleted with the account. |
 
 **Profile photos (log L66).** Their bucket is separate and nobody writes to it from the browser: the server checks the real content,
 rebuilds the file without metadata and uploads it. Only the owner and active admins can open a photo, with links of 5 minutes.
@@ -56,5 +57,5 @@ Deleting a receipt file never deletes the payment record (amount, period, status
 
 - A scheduled job deletes expired files and records each deletion. It is **not built yet**: the app already saves when each receipt expires, and the first ones do so 12 months after they were uploaded.
 - A retired athlete who returns must upload her documents again (ADR-0033).
-- The hourly job `document-cleanup` deletes the files that no document uses: an upload left halfway, or a deletion that did not reach the file (ADR-0028).
+- The hourly job `document-cleanup` deletes the files that no document and no permission uses: an upload left halfway, or a deletion that did not reach the file (ADR-0028).
 - Size limits: receipts 5 MB and documents 10 MB (settings, log L57). They count before the optimization, because the file has to travel.

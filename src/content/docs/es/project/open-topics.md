@@ -15,7 +15,7 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [x] **Avisos**: ADR-0010, 0039.
 - [x] **Archivos**: ADR-0014, 0033.
 - [x] **Backend, framework, deploys, entornos**: ADR-0016, 0017, 0018, 0019, 0020, 0032.
-- [x] **Privacidad y autorización**: ADR-0011, 0021, 0022.
+- [x] **Privacidad y autorización**: ADR-0011, 0021, 0022, 0040.
 - [x] **Librería de UI y sistema de diseño**: ADR-0024, 0030, 0031, 0036.
 - [x] **Calidad**: ADR-0025.
 - [x] **Accesibilidad**: ADR-0026.
@@ -27,9 +27,9 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 
 Producción funciona y sigue cerrada hasta resolver esto (L62).
 
-- [ ] **Textos legales:** los revisa un abogado, y la app muestra los definitivos en vez del provisional (ADR-0021).
+- [ ] **Textos legales:** los revisa un abogado, y la app muestra los definitivos en vez del provisional, también en el permiso de fotos y videos (ADR-0021, ADR-0040).
 - [ ] **Contraseñas propias:** el dueño respondió "Todavía no" (L85). Hasta entonces la contraseña es el documento (ADR-0007).
-- [ ] **Acudiente:** nada comprueba que quien acepta los términos sea el acudiente; solo lo declara (ADR-0021).
+- [ ] **Acudiente:** nada comprueba que quien acepta los términos sea el acudiente; solo lo declara (ADR-0021). El abogado dice si basta la firma del permiso de fotos y videos, y cuánto tiempo se conserva (ADR-0040, L95).
 - [ ] **Plan de Vercel:** la app necesita un plan para uso comercial antes de abrir (ADR-0017).
 - [ ] **Datos reales de la academia:** el dueño dirá cuándo cargarlos (L85).
 
@@ -58,6 +58,9 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Si una clase que nadie marcó cuenta en "Asistencias del mes"; hoy no cuenta (ADR-0013, L67).
 - [ ] Si las deportistas ven su asistencia clase por clase; hoy ven solo los totales de su mes en "Inicio" (ADR-0013, L67, L68).
 - [ ] Si los entrenadores pueden leer el número de documento de las deportistas de sus grupos; hoy la base de datos lo permite, ninguna pantalla lo muestra y también es la contraseña (ADR-0007, ADR-0036, L69).
+- [ ] Si los entrenadores ven qué deportistas de sus grupos no tienen permiso de fotos; hoy no. El equipo recomienda que sí, porque son quienes graban (ADR-0040, L95).
+- [ ] Si a los entrenadores también se les pide permiso por su propia imagen; hoy no. El equipo recomienda que sí, con el texto para adultos (ADR-0040, L95).
+- [ ] Si la academia recibe un aviso cuando retiran un permiso de fotos, y en cuánto tiempo quita lo publicado; hoy lo ve en la lista de deportistas. El equipo recomienda el aviso (ADR-0039, ADR-0040, L95).
 
 ## Fase 2
 
