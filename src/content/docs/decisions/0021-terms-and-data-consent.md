@@ -6,7 +6,7 @@ description: A blocking modal collects versioned consent, given by the guardian 
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L22, L23, L24, L72, L83, L89, L92, L95
+- **Log**: L22, L23, L24, L72, L83, L89, L92, L95, L101
 
 ## Context
 
@@ -30,7 +30,10 @@ that authorization must come from their legal representative. Guardians have no 
 - **Minor by default (L24):** every athlete account is created as a minor unless the admin marks it as an adult at registration.
   The date of birth is asked later, in the personal data form (ADR-0022); the admin may write it at registration if the academy has it (log L92). Coach accounts are adults.
 - **The guardian who accepted stays as accepted (log L89):** her name and relationship do not change in "Mi cuenta", only the mobile phone. How another guardian takes her place is an [open topic](/project/open-topics/).
-- **Whoever accepts is the main guardian (log L92):** a guardian the academy registered before is only a contact, and is never written for whoever accepts. When another person accepts, that person becomes the main guardian and takes the place of the registered one.
+- **Who accepts says who she is (log L101):** the sheet lists the guardians the academy registered, and "Otra persona". A registered one only writes her ID document, and can correct her name or relationship. Nobody is chosen and no box is ticked beforehand, and choosing another person clears the boxes. Without registered guardians the sheet asks for everything.
+- **Whoever accepts is the main guardian (log L92, L101):** the registered one who was first stays as second, so nobody is lost or repeated. An athlete has at most two guardians: with two registered and another person accepting, she says which of the two stays. The person is known by her record and never by how her name is written.
+- **Only what is on the screen is accepted (log L101):** if the documents, the guardians or the mark of minor changed while the sheet was open, nothing is recorded and she reads it again. Accepting twice records it once.
+- **A new version after the first login (log L101):** whoever accepts is the evidence, and the registered guardians do not change.
 - **The admin reads the acceptances and never accepts for anyone (log L92):** the profile of the athlete shows each document with its version, the date and who accepted, or that it is pending.
 - Age-based tournament categories, if needed, are decided with the tournaments topic.
 - The legal texts must be reviewed by a lawyer; this ADR defines the mechanism, not the legal content. The app still holds a placeholder text, and production stays closed to the public until the reviewed one is published (log L62).

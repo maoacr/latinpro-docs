@@ -953,3 +953,27 @@ El equipo le contó al dueño el orden de lo que falta por construir, con la tar
 - **No depende de los avisos del celular:** la app conecta la tarea cuando se envía un comprobante.
 - **Encontrado de paso:** la página del admin decía "eliminado por antigüedad" también cuando el archivo no se podía abrir por otra razón. Ahora solo lo dice cuando se borró.
 - **Abierto:** los comprobantes subidos pero nunca enviados.
+
+## L101 — 2027-01-01 — Aceptan los acudientes registrados, y volver atrás nunca la deja atascada
+
+El dueño registró en producción una deportista con dos acudientes y abrió su primer ingreso:
+
+> Te voy a contar un caso de uso. Acabo de crear un perfil de deportista desde el perfil administrador claramente, donde registré los datos completos de la deportista. Adicionalmente, registré los datos completos de 2 acudientes. Posterior a esto, cuando abrí por primera vez el formulario de la deportista, ya habiendo registrado los datos de 2 acudientes, el formulario de la deportista me continuaba pidiendo los datos de los acudientes sin detectar que ya habían 2 acudientes registrados para este mismo usuario. Eso quiere decir que los datos no se están consumiendo desde la misma fuente de información, por lo que necesito que revises eso porque tiene que estar 100% sincronizado y actualizado todo el tiempo.
+
+Y dos minutos después:
+
+> El otro problema que tuve fue que cuando estaba haciendo o llenando los formularios de la deportista en el ingreso por primera vez, y dentro de ese flujo de información intenté instalar la aplicación de manera nativa en el teléfono con las instrucciones que hay. Por error quité el menú contextual o le di al botón de atrás y regresé al formulario en vez de pasar a la vista que tenía. Pero el problema fue que luego al volverle a dar continuar para tratar de avanzar nuevamente, entonces estaba recibiendo un error que decía que los datos no podían ser registrados por algún error y no me permitió volver a avanzar. Así que esto también puede ser un problema para los usuarios.
+
+Cuando le preguntaron dónde pasó, el dueño respondió:
+
+> En somoslatinpro.com
+
+- Queda en los ADR-0021 y ADR-0022.
+- **La causa de lo primero:** la hoja de los términos solo leía aceptaciones anteriores, nunca los acudientes que la academia había registrado. Era peor que volver a preguntar: si el nombre no se escribía exactamente igual, el acudiente principal se borraba con su celular, y un segundo acudiente que aceptaba podía quedar dos veces.
+- **La causa de lo segundo, reproducida con los pasos del dueño:** el botón de atrás mostraba un paso que ya estaba terminado, y el control del primer ingreso devolvía su "Continuar" antes de que llegara, así que siempre fallaba y no quedaba nada en el registro del servidor. Lo mismo pasaba con una sesión que ya había terminado, y en las fotos, los datos y el plan.
+- **Encontrado por las pruebas en navegador:** el botón de atrás también podía terminar en una página de error del navegador, porque guardaba a dónde la había mandado la app en un paso anterior. El navegador ya no lo guarda.
+- **No está en palabras del dueño, lo decidió el equipo:** quien acepta dice quién es, entre los registrados u "Otra persona", y un registrado solo escribe su documento; no aparece nadie elegido ni ninguna casilla marcada, y elegir a otra persona las limpia; quien acepta es el acudiente principal y el otro queda como segundo; con dos registrados y otra persona que acepta, ella dice cuál de los dos queda; si la academia cambió algo mientras la hoja estaba abierta, no se acepta nada hasta que lo lea de nuevo.
+- **En todas las pantallas que guardan sus datos,** una copia vieja de un formulario nunca reemplaza datos más nuevos, ahora también en el primer ingreso, en la fecha de nacimiento y en la salud.
+- **Enviar un paso dos veces no cambia nada.** Una sesión que terminó la lleva a ingresar de nuevo, sigue donde iba, y el registro del servidor dice por qué, sin datos personales.
+- **Deportistas que aceptaron antes de esto:** puede faltar el acudiente principal que registró la academia, o el segundo puede estar dos veces. "Auditoría" muestra que la deportista quitó el "Acudiente principal". Los valores no se guardan ahí, así que el admin los escribe otra vez en "Datos".
+- **Abierto:** cómo pasa otra persona a ser el acudiente principal después del primer ingreso, y las deportistas con más de dos acudientes.

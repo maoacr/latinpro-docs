@@ -953,3 +953,27 @@ The team told the owner the order of what is left to build, with the job that de
 - **It does not depend on the phone notices:** the app connects the job when a receipt is submitted.
 - **Found on the way:** the page of the admin said "eliminado por antigüedad" also when the file could not be opened for another reason. Now it only says so when it was deleted.
 - **Open:** the receipts uploaded but never sent.
+
+## L101 — 2027-01-01 — The registered guardians are the ones who accept, and going back never leaves her stuck
+
+The owner registered an athlete with two guardians in production and opened her first login:
+
+> Te voy a contar un caso de uso. Acabo de crear un perfil de deportista desde el perfil administrador claramente, donde registré los datos completos de la deportista. Adicionalmente, registré los datos completos de 2 acudientes. Posterior a esto, cuando abrí por primera vez el formulario de la deportista, ya habiendo registrado los datos de 2 acudientes, el formulario de la deportista me continuaba pidiendo los datos de los acudientes sin detectar que ya habían 2 acudientes registrados para este mismo usuario. Eso quiere decir que los datos no se están consumiendo desde la misma fuente de información, por lo que necesito que revises eso porque tiene que estar 100% sincronizado y actualizado todo el tiempo.
+
+And two minutes later:
+
+> El otro problema que tuve fue que cuando estaba haciendo o llenando los formularios de la deportista en el ingreso por primera vez, y dentro de ese flujo de información intenté instalar la aplicación de manera nativa en el teléfono con las instrucciones que hay. Por error quité el menú contextual o le di al botón de atrás y regresé al formulario en vez de pasar a la vista que tenía. Pero el problema fue que luego al volverle a dar continuar para tratar de avanzar nuevamente, entonces estaba recibiendo un error que decía que los datos no podían ser registrados por algún error y no me permitió volver a avanzar. Así que esto también puede ser un problema para los usuarios.
+
+Asked where it happened, the owner answered:
+
+> En somoslatinpro.com
+
+- Recorded in ADR-0021 and ADR-0022.
+- **The cause of the first:** the sheet of the terms only read earlier acceptances, never the guardians the academy had registered. It was worse than asking again: when the name was not written exactly the same, the main guardian was deleted with her phone, and a second guardian who accepted could end up twice.
+- **The cause of the second, reproduced with the owner's steps:** the back button showed a step that was already finished, and the gate of the first login turned its "Continuar" away before it arrived, so it always failed and nothing was logged. The same happened with a session that had ended, and in the photos, the data and the plan.
+- **Found by the browser tests:** the back button could also end in an error page of the browser, because it kept where the app had sent her at an earlier step. The browser no longer keeps it.
+- **Not in the owner's words, decided by the team:** who accepts says who she is, among the registered ones or "Otra persona", and a registered one only writes her document; nobody is chosen and no box is ticked for her, and choosing another person clears them; who accepts is the main guardian and the other one stays as second; with two registered and another person accepting, she says which of the two stays; if the academy changed something while the sheet was open, nothing is accepted until she reads it again.
+- **Everywhere her data is saved,** an old copy of a form never replaces newer data, now also in the first login, in the date of birth and in health.
+- **Sending a step twice changes nothing.** A session that ended takes her to sign in, she continues where she was, and the log says why, without personal data.
+- **Athletes who accepted before this:** the main guardian the academy registered can be missing, or the second one can be twice. "Auditoría" shows "Acudiente principal" removed by the athlete. The values are not kept there, so the admin writes them again in "Datos".
+- **Open:** how another person becomes the main guardian after the first login, and athletes with more than two guardians.

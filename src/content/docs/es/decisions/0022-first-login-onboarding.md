@@ -6,7 +6,7 @@ description: En el primer login la deportista acepta los términos y luego debe 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96, L101
 
 ## Decisión
 
@@ -42,7 +42,14 @@ El primer login de una deportista sigue este orden obligatorio:
 - Al dar de alta a una deportista, "Datos adicionales" recibe su fecha de nacimiento, su celular, su dirección, uno o dos acudientes y su contacto de emergencia. Todo es opcional; un grupo que se empieza debe quedar completo.
 - **La salud nunca se registra ahí:** es un dato sensible y todavía nadie lo autorizó. La escribe ella, o su acudiente, después de aceptar los términos.
 - En su primer ingreso el formulario abre en el primer paso con esos datos escritos, para que los revise y los corrija. El formulario queda completo solo cuando ella lo termina.
+- Los acudientes son los mismos en todas partes: los términos, este formulario, "Mi cuenta" y la ficha que lee el admin usan un solo registro. Aquí, quien aceptó es de solo lectura y solo se pide su celular, si falta (log L101).
 - El admin los registra con la cuenta, y puede corregir el contacto, el celular del acudiente y el contacto de emergencia hasta que ella acepta los términos (log L96). Mientras ella llena el formulario, el admin solo lee; cuando lo termina, el admin los puede corregir de nuevo (ADR-0036).
+
+## Volver atrás y enviar un paso otra vez (log L101)
+
+- Cada paso terminado sale del historial del navegador, así que el botón de atrás no lo muestra más. Si de todos modos se envía una copia vieja, desde otra pestaña o después de perder la conexión, no escribe nada y abre el paso en el que ella va.
+- Un paso se guarda solo si sus datos siguen como se mostraron, igual que en "Mi cuenta". Si no, lo dice y ofrece los datos actuales.
+- Si la sesión terminó, ella ingresa de nuevo y sigue donde iba. Lo que había guardado queda.
 
 ## Consecuencias
 
