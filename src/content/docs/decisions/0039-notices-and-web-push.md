@@ -60,7 +60,7 @@ and anyone near a phone can read its locked screen.
 
 - The notice is written in the same transaction as the change: without the change there is no notice, and the other way around.
 - A pg_cron job of every minute writes the reminders that are due and, only when something waits, calls the app (`/api/avisos`) with the shared secret (ADR-0028). The app sends them with the Web Push standard and gives the outcome back.
-- The app gives the database its address and the secret when a device is turned on, and Supabase Vault keeps them encrypted. Nobody copies them by hand.
+- The app gives the database its address and the secret when a device is turned on or a receipt is submitted (ADR-0028), and Supabase Vault keeps them encrypted. Nobody copies them by hand.
 - A busy service is tried again, up to three times. A device that no longer exists is forgotten. A notice older than 12 hours is no longer sent to the phone, and a class reminder never arrives after the class starts.
 - The app sends only to the push services of the browsers (Google, Apple, Mozilla and Microsoft). The text travels encrypted to the device.
 

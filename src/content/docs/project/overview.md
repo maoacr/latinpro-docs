@@ -34,7 +34,7 @@ Tournaments come in phase 2 (ADR-0023).
 
 ## State of phase 1
 
-Reviewed on 2026-12-31, with the log at L99. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
+Reviewed on 2027-01-01, with the log at L100. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
 [Open topics](/project/open-topics/) are settled.
 
 | Area | In production | Not built yet |
@@ -42,7 +42,7 @@ Reviewed on 2026-12-31, with the log at L99. Production is <https://somoslatinpr
 | Entry | Landing, login with lockout, terms, signed permission for photos and videos, personal data, plan and notices on the first login | Final legal texts; publishing a new version from the app |
 | Athletes | Register, edit names, correct the document, level with history, group, status with reasons, photo, her whole record for the admin, who cannot be published in photos and videos, and what the academy already knows of her at registration; the admin corrects her contact, guardians and emergency contact | — |
 | Coaches | Register, edit, correct the document, photo, hours, taking out, bringing back and deleting; her "Deportistas" with emergency and health | Profile of the coach (no design) |
-| Plans and payments | Monthly packages, price and bundles of personalized classes, plan of the month and of the next one, monthly and first-month charges, Bre-B, receipts, confirming, rejecting, manual payment | Deleting expired receipts |
+| Plans and payments | Monthly packages, price and bundles of personalized classes, plan of the month and of the next one, monthly and first-month charges, Bre-B, receipts, confirming, rejecting, manual payment, deleting the expired receipts | — |
 | Schedules | Groups with one or more levels, hours of the academy, closures, make-ups, week of the three roles | — |
 | Personalized classes | Booking, moving, cancelling and attendance | — |
 | Attendance | Coach and admin, also without signal | Reading the other pages without signal |

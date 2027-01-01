@@ -941,3 +941,15 @@ The team told the owner the order of what is left to build, with the audit viewe
 - **The safest option until the owner decides:** it is kept without an expiry date, nobody can edit or delete it, and it cannot be downloaded.
 - **Found on the way:** the reason of a status, which can be an injury, and the free text of an absence or a cancelled class stay in the audit log for good. The screen does not show them. The team recommends to stop keeping them there.
 - **Open:** how long it is kept, those reasons, and downloading it.
+
+## L100 — 2027-01-01 — The expired receipts are deleted
+
+The team told the owner the order of what is left to build, with the job that deletes the expired receipts after the audit viewer. The owner answered:
+
+> Sí, sigue en ese orden
+
+- Recorded in ADR-0014 and ADR-0028. It builds the deletion decided in L15, with the months that the admin chooses since L94.
+- **Not in the owner's words, decided by the team:** it runs every hour; a receipt still "Por confirmar" waits for the admin, even past its date; a rejected and replaced one is deleted on its own date; the athlete also reads that it was deleted; the deletion is in the history of the payment and in "Auditoría".
+- **It does not depend on the phone notices:** the app connects the job when a receipt is submitted.
+- **Found on the way:** the page of the admin said "eliminado por antigüedad" also when the file could not be opened for another reason. Now it only says so when it was deleted.
+- **Open:** the receipts uploaded but never sent.
