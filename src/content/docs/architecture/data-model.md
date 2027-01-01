@@ -66,8 +66,8 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 
 ## How they are written
 
-- **Through a function**, which checks the role and the rule and saves everything or nothing: plans, charges, payments, credits, groups with their timetable, hours, closures, personalized classes, attendance, documents, the leaving of a coach, and what the academy registers of an athlete with her account (`register_athlete_data()`, log L92).
-- **By its owner or an admin**, with RLS: packages, enrollments, Bre-B keys and settings. Personal and health data, guardians and acceptances, only by her; the screens of the admin read them.
+- **Through a function**, which checks the role and the rule and saves everything or nothing: plans, charges, payments, credits, groups with their timetable, hours, closures, personalized classes, attendance, documents, the leaving of a coach, what the academy registers of an athlete with her account (`register_athlete_data()`, log L92), and her contact, guardians and emergency contact when she or an admin changes them (`save_athlete_contact()`, log L96).
+- **By its owner or an admin**, with RLS: packages, enrollments, Bre-B keys and settings. The first-login form, health and acceptances, only by her; the screens of the admin read them.
 - **With a guard on top of RLS:** triggers keep each person to her own editable fields, by role: names, personal data and the main guardian (ADR-0035, log L89).
 - **By the database itself:** the notices and most of the audit log are written by triggers, in the same transaction as the change.
 - Prices and names are copied where history matters: a charge keeps its price, and attendance keeps the name of a deleted group.

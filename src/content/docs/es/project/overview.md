@@ -40,7 +40,7 @@ Revisado el 2026-12-31, con el log en L95. Producción es <https://somoslatinpro
 | Área | En producción | Todavía sin construir |
 | --- | --- | --- |
 | Entrada | Landing, login con bloqueo, términos, permiso de fotos y videos firmado, datos personales, plan y avisos en el primer ingreso | Textos legales definitivos; publicar una versión nueva desde la app |
-| Deportistas | Alta, editar nombres, corregir el documento, nivel con historial, grupo, estado con motivos, foto, su ficha completa para el admin, a quién no se puede publicar en fotos y videos, y lo que la academia ya sabe de ella en el alta | Que el admin corrija su contacto |
+| Deportistas | Alta, editar nombres, corregir el documento, nivel con historial, grupo, estado con motivos, foto, su ficha completa para el admin, a quién no se puede publicar en fotos y videos, y lo que la academia ya sabe de ella en el alta; el admin corrige su contacto, sus acudientes y su contacto de emergencia | — |
 | Entrenadores | Alta, edición, corregir el documento, foto, horario, baja, reactivación y eliminación; sus "Deportistas" con emergencia y salud | Ficha del entrenador (sin diseño) |
 | Planes y pagos | Paquetes mensuales, precio y paquetes de personalizadas, plan del mes y del siguiente, cobro mensual y del primer mes, Bre-B, comprobantes, confirmar, rechazar, pago manual | Borrar los comprobantes vencidos |
 | Horarios | Grupos con uno o más niveles, horario de la academia, cierres, reposiciones, semana de los tres roles | — |

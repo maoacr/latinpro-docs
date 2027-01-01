@@ -6,7 +6,7 @@ description: Athletes, coaches and admins manage their own personal information 
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/auth-provisioning
-- **Log**: L43, L66, L77, L89, L90, L92
+- **Log**: L43, L66, L77, L89, L90, L92, L96
 
 ## Decision
 
@@ -35,7 +35,9 @@ description: Athletes, coaches and admins manage their own personal information 
 | Photo and notices of her phone | Changes them | Changes them | Changes them |
 
 - **The coach has the same as the athlete (log L90):** her photo, her documents with how many are missing, the discipline she leads under her name, and the notices of her phone. The rows with "—" are the only difference: nothing in the app uses that data of a coach or an admin.
-- **The admin reads what the others wrote (log L92):** the data, health and acceptances of an athlete in her profile, and the mobile phone of a coach in "Editar entrenador". She does not change them; whether she may correct a contact is an [open topic](/project/open-topics/).
+- **The admin reads what the others wrote (log L92):** the data, health and acceptances of an athlete in her profile, and the mobile phone of a coach in "Editar entrenador". Health, the date of birth and the acceptances are only to read.
+- **The admin corrects part of it (log L96):** the contact, the address, the emergency contact, the mobile phone of the main guardian and the second guardian, with the same forms (ADR-0036). The athlete keeps changing them, and "Mi cuenta" shows what was corrected.
+- **Nobody overwrites without knowing:** a form of that data is saved only if it is still as it was when the form opened. If somebody saved it in the meantime, nothing is written, the form says so and offers to load the current data. It holds for the athlete and for the admin, in `save_athlete_contact()`.
 - An admin has no "Mis documentos": the academy asks documents only of athletes and coaches (ADR-0033).
 - The database enforces the table, not only the screens: a request made outside the app is refused too.
 - **Audit:** it keeps who, when and which fields changed. It never keeps the values of contact, guardians or health. Of an own name it keeps the old and the new one.

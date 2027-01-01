@@ -6,7 +6,7 @@ description: En el primer login la deportista acepta los términos y luego debe 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92
+- **Log**: L25, L26, L66, L69, L71, L72, L77, L89, L92, L96
 
 ## Decisión
 
@@ -42,7 +42,7 @@ El primer login de una deportista sigue este orden obligatorio:
 - Al dar de alta a una deportista, "Datos adicionales" recibe su fecha de nacimiento, su celular, su dirección, uno o dos acudientes y su contacto de emergencia. Todo es opcional; un grupo que se empieza debe quedar completo.
 - **La salud nunca se registra ahí:** es un dato sensible y todavía nadie lo autorizó. La escribe ella, o su acudiente, después de aceptar los términos.
 - En su primer ingreso el formulario abre en el primer paso con esos datos escritos, para que los revise y los corrija. El formulario queda completo solo cuando ella lo termina.
-- El admin los registra una sola vez, con la cuenta, y nunca después de que ella aceptó los términos o guardó un paso.
+- El admin los registra con la cuenta, y puede corregir el contacto, el celular del acudiente y el contacto de emergencia hasta que ella acepta los términos (log L96). Mientras ella llena el formulario, el admin solo lee; cuando lo termina, el admin los puede corregir de nuevo (ADR-0036).
 
 ## Consecuencias
 

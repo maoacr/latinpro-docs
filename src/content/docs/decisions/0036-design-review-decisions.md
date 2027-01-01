@@ -6,7 +6,7 @@ description: The management system design is the visual guide; business rules co
 - **Status**: Accepted
 - **Date**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94
+- **Log**: L45, L46, L49, L50, L54, L56, L60, L65, L67, L69, L80, L82, L83, L86, L92, L93, L94, L96
 
 ## Context
 
@@ -25,7 +25,11 @@ The owner's Claude Design export for the management system (187 artboards) was r
 - **Receipt upload** is the image or PDF, with two optional fields since L60: the date of the payment and the reference of the transfer (ADR-0034). It never asks for the amount.
 - **Two athlete states besides active:** "Retirada" and "Inactiva", each with a reason; the admin can reactivate. This refines ADR-0014: documents are deleted immediately only on "Retirada", and kept on "Inactiva" (L46, below).
 - **The coach sees, for her athletes:** contact and emergency data, health, documents and attendance. Not payments. Her athletes are the ones who are in one of her groups that day, with an active account; sharing the level is not enough (log L69).
-- **The admin sees, of every athlete:** contact, guardians, address, emergency contact and date of birth in "Datos"; health in "Salud"; and each accepted version in "Términos", with the date and who accepted. She only reads it: the athlete changes it in "Mi cuenta" (ADR-0035, log L92).
+- **The admin sees, of every athlete:** contact, guardians, address, emergency contact and date of birth in "Datos"; health in "Salud"; and each accepted version in "Términos", with the date and who accepted. The athlete changes it in "Mi cuenta" (ADR-0035, log L92).
+- **The admin corrects, from "Datos" (log L96):** the mobile phone and the address, the emergency contact, the mobile phone of the main guardian, and the second guardian, who can be added, changed and removed. Also of an inactive or retired athlete, who cannot sign in to do it.
+  - Never the name or relationship of the guardian who accepted the terms (ADR-0021), the date of birth, health or the acceptances.
+  - Before her first login it is what the academy registered, so the address can be missing, and she reviews it all. From the moment she accepts the terms until she finishes the form, the admin only reads.
+  - Every correction is audited with the admin and the fields, without the values. She gets no notice: whether she should is an [open topic](/project/open-topics/).
 - **Class reminder 1 hour before** (ADR-0010).
 - **Added to phase 1 scope:** notifications center, admin audit log viewer, admin accounts management, sent reminders history, unlock an account locked by failed attempts (ADR-0007), reactivate athlete, and the athlete's personalized-class credits view. Not built yet: the audit log viewer, the management of admin accounts and unlocking an account.
 - **Admin-configurable parameters** (owner comment): business values must be settings, not code. All of them are settings in the database, and what the admin can change is in "Configuración", with the limits and the starting date of each one (log L94, below), and the price of a personalized class in "Paquetes" (log L93). At least:
