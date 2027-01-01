@@ -873,3 +873,24 @@ The team proposed the order of what is left, with the settings that only the dat
 - Recorded in ADR-0036, with ADR-0012, ADR-0013, ADR-0014, ADR-0037 and ADR-0038.
 - **Not in the owner's words, decided by the team:** which four rules have a field, the limits of each one, that the last day to pay starts next month, that a booked class keeps its notice and a receipt its date, and that the length of a personalized class, the file sizes and the login lockout stay out of the screen.
 - **Corrected on the way:** a new last day to pay changed at once the due date of the charges already created, and the price of the first month of who had joined before the change. Now each month has its own.
+
+## L95 — 2026-12-31 — A signed permission to publish photos and videos
+
+The owner asked:
+
+> Hay algo muy importante que quiero que me aclares o de pronto que lo añadas y que a mí se me olvidó mencionarte y es que claro, como la mayoría de deportistas son menores de edad y para redes sociales se toma mucho contenido durante los entrenamientos y torneos y demás, debe estar la autorización con todo relacionado a la imagen de los menores de edad, tanto en fotografías como en videos, y publicación y uso de la misma. Ojalá que entendiendo que el aceptar esos términos y condiciones dentro de la aplicación legalmente nos cubre o nos protege por el uso de estas más adelante en redes sociales o en algún contenido audiovisual para la academia.
+
+- Recorded in ADR-0040, with ADR-0021. The owner was told that accepting the terms does not cover it, and that the app helps to prove the permission but does not check that whoever accepts is really the guardian.
+- **Told to the owner as assumptions:** it is apart from the terms, with a record of who and when; with a no she trains the same and the academy sees whom it cannot publish; and it can be withdrawn later.
+- **Not in the owner's words, decided by the team:** a yes and a no instead of one checkbox, and no answer is a no; "Responder después"; the guardian says that she heard the athlete; a new text and turning 18 ask again; the admin never answers for anyone; the wording is the one of the draft for the lawyer, marked as provisional.
+- **Open:** whether coaches see who has no permission, whether they are asked for their own image, and whether the academy gets a notice when a permission is withdrawn.
+
+Then the owner added the signature:
+
+- Owner (5:04 PM): "Entonces que aparezca una especie de Canva, ¿cierto? O de espacio con fondo blanco y algún tipo de Placeholder de la firma para que la persona entienda que allí, en este espacio blanco que ocupe en celular el ancho máximo del teléfono y luego se adapte hasta cierto tamaño suficiente con un max width para que la persona pueda firmar con su dedo desde el teléfono, o que haya un campo abajo chiquito que diga algo como o si prefieres y un botón adjuntar o cargar firma y lo adjunte desde una imagen."
+- Owner (5:08 PM): "la firma no es bloqueante ni obligatoria, sino que la persona igual podrá continuar al sistema y la firma quedaría en el módulo de documentos o donde mejor deba estar como algo pendiente."
+- Owner (5:07 PM), asked whether to send a code to the guardian's email before signing: "No".
+- Also recorded in ADR-0040. The question is asked once for each text, and afterwards it waits in "Documentos", where the answer is also changed.
+- The owner was told that without a signature the admin sees her as without permission to publish, and that "No autorizo" can also be answered in "Documentos" so it stops being pending.
+- **Not in the owner's words, decided by the team:** the record as a PDF; what is kept with the signature; that a very short stroke is refused; the pending documents also in "Inicio", for every requested document; and that signatures stay while the account exists.
+- **Open:** how long a signature is kept (lawyer).

@@ -6,7 +6,7 @@ description: A blocking modal collects versioned consent, given by the guardian 
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L22, L23, L24, L72, L83, L89, L92
+- **Log**: L22, L23, L24, L72, L83, L89, L92, L95
 
 ## Context
 
@@ -34,4 +34,5 @@ that authorization must come from their legal representative. Guardians have no 
 - **The admin reads the acceptances and never accepts for anyone (log L92):** the profile of the athlete shows each document with its version, the date and who accepted, or that it is pending.
 - Age-based tournament categories, if needed, are decided with the tournaments topic.
 - The legal texts must be reviewed by a lawyer; this ADR defines the mechanism, not the legal content. The app still holds a placeholder text, and production stays closed to the public until the reviewed one is published (log L62).
+- **Photos and videos are not in the terms (log L95):** they have their own permission, with a yes and a no (ADR-0040).
 - Publishing a new version has no admin screen yet.

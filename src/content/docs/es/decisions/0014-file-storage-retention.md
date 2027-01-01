@@ -6,7 +6,7 @@ description: Los archivos viven en un bucket privado de Supabase Storage, se com
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/file-storage
-- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94
+- **Log**: L15, L16, L45, L46, L57, L66, L87, L88, L94, L95
 
 ## Contexto
 
@@ -46,6 +46,7 @@ privado `document-inbox`, donde nadie lee. El servidor lo toma de ahí, revisa s
 | Documentos PDF de la deportista | No vencen (log L45). Se conservan mientras esté activa o "Inactiva"; se borran de inmediato cuando pasa a "Retirada" (ADR-0036, log L46). |
 | Documentos de un entrenador | No vencen. Se conservan después de "Dar de baja", solo para los admins; se borran con la cuenta (ADR-0033, log L88). |
 | Foto de perfil (log L66) | Se borra de inmediato al reemplazarla o quitarla. |
+| Firma del permiso de fotos y videos (ADR-0040, log L95) | Se conserva mientras exista la cuenta, también después de retirar el permiso; se borra con la cuenta. |
 
 **Fotos de perfil (log L66).** Tienen su propio bucket y nadie escribe en él desde el navegador: el servidor revisa el contenido real,
 rehace el archivo sin metadatos y lo sube. Solo la dueña y los admins activos pueden abrir una foto, con enlaces de 5 minutos.
@@ -56,5 +57,5 @@ Borrar el archivo de un comprobante nunca borra el registro del pago (monto, per
 
 - Una tarea programada borra los archivos vencidos y registra cada borrado. **Todavía no está construida**: la app ya guarda cuándo vence cada comprobante, y los primeros vencen 12 meses después de subirlos.
 - Una deportista retirada que vuelve tiene que subir sus documentos de nuevo (ADR-0033).
-- La tarea de cada hora `document-cleanup` borra los archivos que ningún documento usa: una subida que quedó a medias, o un borrado que no alcanzó el archivo (ADR-0028).
+- La tarea de cada hora `document-cleanup` borra los archivos que ningún documento ni permiso usa: una subida que quedó a medias, o un borrado que no alcanzó el archivo (ADR-0028).
 - Límites de tamaño: comprobantes 5 MB y documentos 10 MB (configuraciones, log L57). Cuentan antes de la optimización, porque el archivo tiene que viajar.

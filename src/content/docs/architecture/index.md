@@ -20,7 +20,7 @@ One Next.js application and one Supabase project per environment. This page is t
 
 ## How a request works
 
-1. The proxy of Next.js refreshes the session and sends each person to where she belongs: login, first login (terms, personal data, plan) or the area of her role (ADR-0022, ADR-0036).
+1. The proxy of Next.js refreshes the session and sends each person to where she belongs: login, first login (terms, permission for photos and videos, personal data, plan) or the area of her role (ADR-0022, ADR-0036).
 2. The pages are rendered on the server and read with the session of the signed-in person, so **RLS decides what she sees**, not the screen.
 3. A change that touches several tables, money or the agenda goes through a function of the database, which checks the role and the rule again and saves everything or nothing.
 4. The service role key lives only on the server. It creates accounts, checks the lockout of the login, keeps profile photos, documents and lighter receipts, and sends notices.
@@ -43,7 +43,7 @@ They run in the database with pg_cron (ADR-0028). The hours are Bogotá time.
 | `apply-scheduled-level-changes` | Every day at 00:01 | Applies the level changes of that day |
 | `create-monthly-charges` | Day 1 at 00:05 | Creates the charges of the month |
 | `run-notices` | Every minute | Writes the reminders that are due and, if something waits, calls `/api/avisos` |
-| `document-cleanup` | Every hour at minute 23 | Calls `/api/documentos/limpieza`, which deletes the files that no document uses |
+| `document-cleanup` | Every hour at minute 23 | Calls `/api/documentos/limpieza`, which deletes the files that no document and no permission uses |
 | `trim-run-notices-log` | Every day at 00:20 | Deletes the log of the previous job older than 7 days |
 
 ## Environments

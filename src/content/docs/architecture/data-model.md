@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migrations/`) are the source; this page is the summary.
+The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migrations/`) are the source; this page is the summary.
 
 "Admins" means admins with an active account, and "the coaches of her groups" the ones who lead a group where the athlete is that day (log L69).
 
@@ -17,6 +17,8 @@ The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | `personal_data`, `health_data` | Birth date, contact, address by parts, emergency contact, photo; health apart | Herself, admins, and the coaches of her groups | 0022, 0036 |
 | `guardians` | The guardians of an athlete | Herself and admins | 0022 |
 | `legal_documents`, `consents` | Versions of the terms and the policy, and each acceptance as evidence | The published version, everyone signed in; the acceptances, herself and admins | 0021 |
+| `image_authorizations` | Each answer about publishing the photos and videos of an athlete; the last one counts; a yes keeps who signed, how, and its code | Herself and admins | 0040 |
+| `image_question_postponed` | Athletes who left that question for later, and for which text | Only the server | 0040 |
 | `requested_documents` | What the academy asks of the athletes and of the coaches, and whether it still asks it | Whoever is signed in | 0033 |
 | `documents` | File, size and date of what a person delivered for each requested document, and who uploaded it | Herself and admins; the ones of an athlete, also the coaches of her groups. Retiring an athlete deletes them | 0033 |
 | `login_attempts` | Attempts to sign in, for the lockout; the failures before a corrected document are marked and stop counting | Only the server | 0007 |
@@ -78,7 +80,7 @@ The 32 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 - One mark per athlete and class (ADR-0013), and one notice per person and event (ADR-0039).
 - One file per person and requested document, and no repeated name in a list (ADR-0033).
 - At least one active Bre-B key (ADR-0034).
-- The acceptances, the payment events, the credit ledger, the corrections of a charge and the audit log only grow.
+- The acceptances, the answers about photos and videos, the payment events, the credit ledger, the corrections of a charge and the audit log only grow.
 
 ## Not in the database yet
 

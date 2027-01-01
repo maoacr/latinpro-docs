@@ -6,7 +6,7 @@ description: Un modal bloqueante recoge la aceptación versionada, dada por el a
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/consent
-- **Log**: L22, L23, L24, L72, L83, L89, L92
+- **Log**: L22, L23, L24, L72, L83, L89, L92, L95
 
 ## Contexto
 
@@ -34,4 +34,5 @@ de menores, esa autorización la da su representante legal. Los acudientes no ti
 - **El admin lee las aceptaciones y nunca acepta por nadie (log L92):** la ficha de la deportista muestra cada documento con su versión, la fecha y quién aceptó, o que está pendiente.
 - Las categorías de torneo por edad, si hacen falta, se deciden con el tema de torneos.
 - Los textos legales los revisa un abogado; este ADR define el mecanismo, no el contenido legal. La app todavía tiene un texto provisional, y producción sigue cerrada al público hasta publicar el revisado (log L62).
+- **Las fotos y los videos no van en los términos (log L95):** tienen su propio permiso, con sí y no (ADR-0040).
 - Publicar una versión nueva todavía no tiene pantalla en el admin.
