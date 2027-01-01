@@ -15,7 +15,7 @@ Una aplicación Next.js y un proyecto de Supabase por entorno. Esta página es e
 | **Postgres de Supabase** | Todos los datos, las reglas de acceso (RLS), las funciones de negocio y las tareas programadas | 0016, 0028 |
 | **Supabase Auth** | Las cuentas. El usuario corresponde a un correo interno que nadie ve; el registro público está apagado | 0006, 0007, 0015 |
 | **Supabase Storage** | Buckets privados `receipts`, `profile-photos`, `documents` y `document-inbox`, que se abren con enlaces firmados de corta duración | 0014 |
-| **Service worker** | Abre "Asistencia" sin señal y muestra los avisos del celular | 0027, 0039 |
+| **Service worker** | Guarda "Sin conexión" y "Asistencia" para leerlas sin señal, y muestra los avisos del celular | 0027, 0039 |
 | **Servicios push** | Google, Apple, Mozilla y Microsoft llevan cada aviso cifrado hasta su celular | 0039 |
 
 ## Cómo funciona una petición

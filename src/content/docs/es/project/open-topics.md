@@ -70,6 +70,8 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Si los entrenadores ven qué deportistas de sus grupos no tienen permiso de fotos; hoy no. El equipo recomienda que sí, porque son quienes graban (ADR-0040, L95).
 - [ ] Si a los entrenadores también se les pide permiso por su propia imagen; hoy no. El equipo recomienda que sí, con el texto para adultos (ADR-0040, L95).
 - [ ] Si la academia recibe un aviso cuando retiran un permiso de fotos, y en cuánto tiempo quita lo publicado; hoy lo ve en la lista de deportistas. El equipo recomienda el aviso (ADR-0039, ADR-0040, L95).
+- [ ] Cuánto tiempo guarda un dispositivo lo que muestra sin señal. Hoy son 7 días; el equipo recomienda dejarlo así (ADR-0027, L103).
+- [ ] Si los nombres de las deportistas pueden quedar en los dispositivos de entrenadores y admins, en "Asistencia" y en las personalizadas, hasta cerrar sesión o hasta que pasen 7 días. El equipo recomienda que sí: sin ellos nadie puede pasar asistencia sin señal (ADR-0027, L103).
 
 ## Fase 2
 
