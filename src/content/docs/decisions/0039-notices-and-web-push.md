@@ -6,7 +6,7 @@ description: The database writes a notice for each change and reminder; everyone
 - **Status**: Accepted
 - **Date**: 2026-12-30
 - **Engram**: latinpro/notices-web-push
-- **Log**: L77, L78, L79, L91, L98, L102
+- **Log**: L77, L78, L79, L91, L98, L102, L108
 
 ## Context
 
@@ -67,7 +67,32 @@ and anyone near a phone can read its locked screen.
 - A busy service is tried again, up to three times. A device that no longer exists is forgotten. A notice older than 12 hours is no longer sent to the phone, and a class reminder never arrives after the class starts.
 - The app sends only to the push services of the browsers (Google, Apple, Mozilla and Microsoft). The text travels encrypted to the device.
 
+### With the app open (L108)
+
+- **At once, with the notices of the phone on or off.** When a notice is written, corrected or taken away, the database sends an empty signal to who it is for, and her open app reads the screen again: the bell, the state of the payment, the list. Before, it only did so when the phone showed a notice.
+- **A message over any screen** says the last one: the same words as the notification center. It does not go away by itself; it is opened or put away, and then it is read. A screen reader says it, and the focus does not move. With several, "Ver todas" opens the center. In the center there is no message, because the list has it.
+- **Coming back to the app**, after ten seconds or more away, always brings the screen again, also for what has no notice, like what another admin did.
+- **Opening the app** shows the message of what is unread from the last week, once per device. The reminder of a class that began does not count.
+- **One way for the three roles:** the admin when a receipt arrives, the coach when a class changes, and every other notice of the table.
+
+How: **Supabase Realtime, "Broadcast" from the database**, on a private channel per person.
+
+| Option | Why |
+| --- | --- |
+| **Broadcast, empty and private** (chosen) | Arrives in less than a second (measured with the local stack). It carries no data, so there is nothing to leak; RLS lets each active person listen only to her own channel, and nobody signed in can send. The screen reads the data as always |
+| Postgres Changes of Realtime | It sends the row itself and checks RLS for each connected person on each change; Supabase recommends Broadcast |
+| Asking every few seconds | Late or costly: each question wakes the radio of the phone, whether or not there is news |
+| Only when coming back | Who has the app open, as in the case of the owner, does not find out |
+| A connection held by the app on Vercel | It pays for a function during the whole visit |
+
+- **Battery and limits:** it is connected only while the app is in sight, and lets go ten seconds after. The free plan of Supabase has 200 connections at the same time and 2 million messages a month, shared with `latin-dev` if it is in the same organization. Two hundred is people with the app in sight at the same moment.
+- **If the connection fails** or the limit is reached, the app looks every minute, and when the phone shows a notice. Nothing depends on the signal: it only makes it faster.
+- **A signal never undoes a change.** If Realtime fails, the payment is confirmed all the same.
+
 ## Consequences
+
+- What changes without a notice, with the screen open and in sight, is not brought until she changes screen or comes back.
+- The app keeps on the device the id of the last person who used it and the moment of the last notice she was told of, so the message does not repeat.
 
 - "Enviado" means that the push service took the notice. No service tells whether the phone showed it or she read it.
 - The previews have no keys to send with, so the phone notices work only in production. The notification center works everywhere.

@@ -6,7 +6,7 @@ description: La base de datos escribe un aviso por cada cambio y recordatorio; c
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-30
 - **Engram**: latinpro/notices-web-push
-- **Log**: L77, L78, L79, L91, L98, L102
+- **Log**: L77, L78, L79, L91, L98, L102, L108
 
 ## Contexto
 
@@ -67,7 +67,32 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 - Si el servicio está ocupado se intenta de nuevo, hasta tres veces. Un dispositivo que ya no existe se olvida. Un aviso de más de 12 horas ya no se envía al celular, y un recordatorio de clase nunca llega después de que la clase empieza.
 - La app envía solo a los servicios push de los navegadores (Google, Apple, Mozilla y Microsoft). El texto viaja cifrado hasta el dispositivo.
 
+### Con la app abierta (L108)
+
+- **De inmediato, con los avisos del celular activados o no.** Cuando un aviso se escribe, se corrige o se quita, la base de datos le manda una señal vacía a quien le corresponde, y su app abierta vuelve a leer la pantalla: la campana, el estado del pago, la lista. Antes solo lo hacía cuando el celular mostraba un aviso.
+- **Un mensaje sobre cualquier pantalla** dice el último, con las mismas palabras del centro de notificaciones. No se va solo: se abre o se cierra, y entonces queda leído. Un lector de pantalla lo dice, y el foco no se mueve. Si hay varios, "Ver todas" abre el centro. En el centro no hay mensaje, porque la lista lo tiene.
+- **Al volver a la app**, después de diez segundos o más por fuera, la pantalla siempre se trae de nuevo, también para lo que no tiene aviso, como lo que hizo otro admin.
+- **Al abrir la app** sale el mensaje de lo que está sin leer de la última semana, una vez por dispositivo. El recordatorio de una clase que ya empezó no cuenta.
+- **Igual para los tres roles:** el admin cuando llega un comprobante, el entrenador cuando cambia una clase, y todos los demás avisos de la tabla.
+
+Cómo: **Supabase Realtime, "Broadcast" desde la base de datos**, en un canal privado por persona.
+
+| Opción | Por qué |
+| --- | --- |
+| **Broadcast vacío y privado** (elegida) | Llega en menos de un segundo (medido en el entorno local). No lleva datos, así que no hay nada que se filtre; RLS deja que cada persona activa escuche solo su canal, y nadie con sesión puede enviar. La pantalla lee los datos como siempre |
+| Postgres Changes de Realtime | Manda la fila y revisa RLS por cada persona conectada en cada cambio; Supabase recomienda Broadcast |
+| Preguntar cada pocos segundos | Tarde o costoso: cada pregunta despierta la antena del celular, haya novedades o no |
+| Solo al volver | Quien tiene la app abierta, como en el caso del dueño, no se entera |
+| Una conexión sostenida por la app en Vercel | Paga una función durante toda la visita |
+
+- **Batería y límites:** solo está conectada mientras la app está a la vista, y se suelta diez segundos después. El plan gratis de Supabase tiene 200 conexiones al mismo tiempo y 2 millones de mensajes al mes, compartidos con `latin-dev` si está en la misma organización. Doscientas son personas con la app a la vista en el mismo momento.
+- **Si la conexión falla** o se llega al límite, la app mira cada minuto, y cuando el celular muestra un aviso. Nada depende de la señal: solo lo hace más rápido.
+- **Una señal nunca deshace un cambio.** Si Realtime falla, el pago queda confirmado igual.
+
 ## Consecuencias
+
+- Lo que cambia sin aviso, con la pantalla abierta y a la vista, no se trae hasta que cambie de pantalla o vuelva.
+- La app guarda en el dispositivo el id de la última persona que la usó y el momento del último aviso que se le dijo, para no repetir el mensaje.
 
 - "Enviado" quiere decir que el servicio push recibió el aviso. Ningún servicio informa si el celular lo mostró o si ella lo leyó.
 - Las previews no tienen llaves para enviar, así que los avisos al celular funcionan solo en producción. El centro de notificaciones funciona en todas partes.

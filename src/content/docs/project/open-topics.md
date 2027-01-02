@@ -46,6 +46,7 @@ Production works and stays closed until these are settled (L62).
 - [ ] Months between the one she joined and the one she chooses her plan: the app does not charge them, nor the current month if she chooses after the due days; today the admin can only charge the current month by hand (ADR-0037, L64).
 - [ ] Closures and the first-month charge: closed days are not subtracted from its classes, so the admin adjusts it (ADR-0037, ADR-0038, L64).
 - [ ] Notices: whether the coach also gets class reminders, whether another coach for a group is told, and how long notices are kept (ADR-0039).
+- [ ] Whether the app also offers the notices of the phone right after she uploads a receipt, when she is waiting for an answer. Today it offers them at the first login and in "Inicio". The team recommends it (ADR-0039, L108).
 - [ ] Personalized classes in a prorated first month: today they start with the full plan, the next month (ADR-0037, L64).
 - [ ] Whether the account of an admin can be deleted. Today it is only deactivated, and the audit log keeps her name. The team recommends leaving it so (ADR-0036, L97).
 - [ ] Levels of admin, for example one without payments. Today every admin sees and changes everything. The team recommends leaving it so until somebody needs less (ADR-0036, L97).
