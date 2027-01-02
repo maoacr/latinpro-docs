@@ -6,7 +6,7 @@ description: Tokens tomados del sistema de Claude Design, con correcciones WCAG 
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-27
 - **Engram**: latinpro/design
-- **Log**: L33, L34, L90
+- **Log**: L33, L34, L90, L107
 
 ## Contexto
 
@@ -17,7 +17,7 @@ Tres usos de color no cumplen WCAG 2.2 AA (ADR-0026) y dos componentes contradic
 
 **Tokens** (solo tema oscuro): background `#05070D`, card `#0A0F1E`, secondary `#0A1F6B`, primary `#0066FF` (foreground `#FFFFFF`),
 accent y ring `#00E5FF` (foreground `#05070D`), award `#D9A441` (foreground `#05070D`), foreground `#F4F8FF`,
-muted y border `#1B2A4A`, muted-foreground `#9FB0CC`, destructive `#C42B3B` (foreground `#FFFFFF`), radius `1rem`.
+muted y border `#1B2A4A`, muted-foreground `#9FB0CC`, destructive `#C42B3B` (foreground `#FFFFFF`), radius `1rem` (las tarjetas y lo de adentro, según el [ADR-0042](/es/decisions/0042-compact-scale/)).
 
 **Ajustes de accesibilidad**:
 

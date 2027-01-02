@@ -1039,6 +1039,18 @@ And while it was being built:
 - **Found while publishing:** the server of the app and the database of production are in two different regions, Virginia and Oregon.
 - **Open:** which of the two moves, and the links of the photos. See Open topics.
 
+## L107 — 2027-01-02 — The app is more compact, with one scale for the three roles
+
+The owner:
+
+> Ademas de que creo que hay que optimizar el sistema por que los tamaños de todo siento qu eestan muy grandes , como que todo tiene demasiado padding y esa parte de diseño falta pulirla y tomar mejores desiciones sin atentarcontra el a11y , Yo instale 4 o 5 skills con conocimiento respeto a todo esto que me gustaria que revisaras como las puedes aplicar a este sistema en caso de que sean realmente utiles o necearias.
+
+- Recorded in ADR-0042, which replaces the measures of ADR-0030 and the radius of ADR-0031.
+- **Measured before and after** on 32 screens: on a phone the pages are 12 % shorter and 22 % more rows and cards are seen without scrolling; on a desktop, 16 % and 25 %.
+- **Not in the words of the owner, decided by the team:** the measures; the title in the same line as the bell and the avatar from 768 px; the landing stays as it was.
+- **Found on the way:** the filter of "Pagos" stuck out 15 px on a phone of 360 px, and several links and small buttons had less than 44 px to press. Both are fixed.
+- **Open:** three changes of structure. See Open topics.
+
 ## L108 — 2027-01-01 — The athlete finds out at once that her payment was confirmed
 
 The owner, after trying a whole payment as the admin and as the athlete:

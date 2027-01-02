@@ -80,6 +80,10 @@ Production works and stays closed until these are settled (L62).
 - [ ] The server of the app runs in Virginia and the database of production in Oregon, and ADR-0017 asks for nearby regions. Two ways: move the server to Oregon, one setting that can be undone; or make `latin-prod` again in Virginia, which is closer to Colombia, and is easiest before the real data is loaded. Simulated, both take about 50 ms from each view, and the second also opens the app sooner. The team recommends the server now (ADR-0017, ADR-0018, ADR-0041, L106).
 - [ ] Whether the address of a photo lasts longer, so it is not downloaded again on each visit. Whoever had it could open the photo for that time. The team recommends leaving it so until the photos weigh on the lists (ADR-0035, ADR-0041, L106).
 - [ ] Whether coming back to a view shows what was there while it is read again. It would feel immediate, and for about half a second it could show something old. The team recommends not doing it (ADR-0041, L106).
+- [x] **Sizes and spaces**: ADR-0042.
+- [ ] Whether the filters of "Deportistas" of the admin stay folded behind a button. The first athlete would start about 155 px higher on a phone. The team recommends doing it (ADR-0042, L107).
+- [ ] Whether the lists of the admin show each person in one line on a desktop, in columns (ADR-0042, L107).
+- [ ] Whether a wide screen shows the list and the detail side by side. The team recommends leaving it for after opening (ADR-0042, L107).
 
 ## Phase 2
 

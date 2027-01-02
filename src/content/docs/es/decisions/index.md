@@ -78,3 +78,4 @@ description: Resumen de una línea.
 | [0039](/es/decisions/0039-notices-and-web-push/) | Avisos y Web Push | Aceptado |
 | [0040](/es/decisions/0040-photos-and-videos/) | Permiso para publicar fotos y videos | Aceptado |
 | [0041](/es/decisions/0041-speed/) | Velocidad, esquemas de carga y lo que se guarda | Aceptado |
+| [0042](/es/decisions/0042-compact-scale/) | Escala compacta | Aceptado |

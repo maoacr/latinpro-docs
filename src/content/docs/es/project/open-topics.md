@@ -80,6 +80,10 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] El servidor de la app corre en Virginia y la base de datos de producción en Oregón, y el ADR-0017 pide regiones cercanas. Hay dos caminos: pasar el servidor a Oregón, un ajuste que se puede deshacer; o crear `latin-prod` de nuevo en Virginia, que está más cerca de Colombia y es más fácil antes de cargar los datos reales. Simulado, los dos le quitan unos 50 ms a cada vista, y el segundo además abre la app antes. El equipo recomienda el servidor por ahora (ADR-0017, ADR-0018, ADR-0041, L106).
 - [ ] Si la dirección de una foto dura más, para no descargarla otra vez en cada visita. Quien la tuviera podría abrir la foto durante ese tiempo. El equipo recomienda dejarlo así hasta que las fotos pesen en las listas (ADR-0035, ADR-0041, L106).
 - [ ] Si volver a una vista muestra lo que había mientras se lee de nuevo. Se sentiría inmediato, y durante medio segundo podría mostrar algo viejo. El equipo recomienda no hacerlo (ADR-0041, L106).
+- [x] **Tamaños y espacios**: ADR-0042.
+- [ ] Si los filtros de "Deportistas" del admin quedan plegados detrás de un botón. La primera deportista empezaría unos 155 px más arriba en un celular. El equipo recomienda hacerlo (ADR-0042, L107).
+- [ ] Si las listas del admin muestran cada persona en una línea en el computador, en columnas (ADR-0042, L107).
+- [ ] Si una pantalla ancha muestra la lista y el detalle lado a lado. El equipo recomienda dejarlo para después de abrir (ADR-0042, L107).
 
 ## Fase 2
 

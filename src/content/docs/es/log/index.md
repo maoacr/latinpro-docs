@@ -1039,6 +1039,18 @@ Y mientras se construía:
 - **Encontrado al publicar:** el servidor de la app y la base de datos de producción están en dos regiones distintas, Virginia y Oregón.
 - **Abierto:** cuál de las dos se mueve, y los enlaces de las fotos. Ver Temas abiertos.
 
+## L107 — 2027-01-02 — La app es más compacta, con una sola escala para los tres roles
+
+El dueño:
+
+> Ademas de que creo que hay que optimizar el sistema por que los tamaños de todo siento qu eestan muy grandes , como que todo tiene demasiado padding y esa parte de diseño falta pulirla y tomar mejores desiciones sin atentarcontra el a11y , Yo instale 4 o 5 skills con conocimiento respeto a todo esto que me gustaria que revisaras como las puedes aplicar a este sistema en caso de que sean realmente utiles o necearias.
+
+- Queda en el ADR-0042, que reemplaza las medidas del ADR-0030 y el radio del ADR-0031.
+- **Medido antes y después** en 32 pantallas: en un celular las páginas son 12 % más cortas y se ven 22 % más filas y tarjetas sin desplazarse; en un computador, 16 % y 25 %.
+- **No está en palabras del dueño, lo decidió el equipo:** las medidas; el título en la misma línea de la campana y el avatar desde 768 px; la landing se queda como estaba.
+- **Encontrado en el camino:** el filtro de "Pagos" se salía 15 px en un celular de 360 px, y varios enlaces y botones pequeños tenían menos de 44 px para tocar. Los dos quedaron corregidos.
+- **Abierto:** tres cambios de estructura. Ver Temas abiertos.
+
 ## L108 — 2027-01-01 — La deportista se entera al momento de que su pago fue confirmado
 
 El dueño, después de probar un pago completo como admin y como deportista:
