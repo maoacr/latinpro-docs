@@ -22,6 +22,9 @@ la app. Muchas deportistas son menores, y cualquiera que esté cerca de un celul
 | --- | --- | --- |
 | Clase cancelada, retomada o repuesta | Las deportistas del grupo y su entrenador | De inmediato |
 | Personalizada agendada, cambiada o cancelada | La deportista y el entrenador | De inmediato |
+| Entrenador de una personalizada asignado o cambiado (log L109) | La deportista, el nuevo entrenador y el que la tenía | De inmediato |
+| Personalizada sin entrenador, nueva o porque el suyo ya no puede (log L109) | Los admins | De inmediato, y otra vez un día antes si nadie fue asignado |
+| Personalizada movida a otra hora (log L109) | Los admins | De inmediato |
 | Recordatorio de clase | La deportista | 1 hora antes (ajuste `class_reminder_lead_minutes`) |
 | Pago pendiente, con todos los meses que debe | La deportista | Desde el día 6, cada 2 días a las 9:00, hasta que suba el comprobante (ajustes `payment_reminder_every_days` y `payment_reminder_hour`) |
 | Pago confirmado o comprobante rechazado | La deportista | De inmediato |

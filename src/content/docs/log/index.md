@@ -1050,3 +1050,20 @@ The owner, after trying a whole payment as the admin and as the athlete:
 - **Not in the owner's words, decided by the team:** a message over any screen that stays until she opens it or puts it away; putting it away marks that notice as read; only what is from the last week; coming back to the app always brings the screen again.
 - **Technique:** an empty signal on a private channel of Supabase Realtime, which the app had not used until now.
 - **Open:** offering the notices of the phone right after she uploads a receipt.
+
+## L109 — 2027-01-02 — The athlete books the date, the admin assigns the coach
+
+The owner, on the personalized classes:
+
+> Respecto a los personalizados hay una regla clara y es que el Deportista escoge la fecha y el Admin asigna el Entrenador. casi nunca se da el caso de que se compren mas de 2 o 3 personalizados al mes y la idea es que esta persona o deportista vea cuantos personalizados pago y vea que los debe Agendar en el calendario de la academia mirando en un calendario los slots de una hora disponibles dentro de los rangos de trabajo de la Academia,
+
+> Algo importante, la deportista podra ver que en ciertos espacios, en la academia hay clases de ciertos grpos de trabajo y niveles pero esto no es un bloqueante para agendar su personalizado en este slot y ya la academia de manera interna se encarga de asignarle el entrenador a la deportista.
+
+Asked how many can be at the same hour:
+
+> Quiero que si exista un limte pero que este valor pueda ser un parametro del Admin
+
+- Recorded in ADR-0038, with ADR-0010, ADR-0013, ADR-0036 and ADR-0039. It replaces the part of L74 where the athlete chose the coach.
+- **Not in the owner's words, decided by the team:** the limit starts at 3 and counts all the personalized classes of the academy; a lower limit cancels nothing; an admin can go over it after a warning; an hour is offered also when no coach is free; a coach with a group class, or who does not work then, can be assigned after a warning, and one with another personalized class cannot; a moved class keeps its coach if she is free; when a coach loses the hour or leaves, the class stays and waits for another one, and is not cancelled; the admins get a notice of each class to assign and again a day before; the calendar names the groups and their levels, never the athletes.
+- **What was already booked** keeps its coach.
+- **Open:** whether the admins want a notice when an athlete cancels her class. Today they see it in "Personalizados". The functions of the earlier version stay in the database until the new one is in production. See Open topics.

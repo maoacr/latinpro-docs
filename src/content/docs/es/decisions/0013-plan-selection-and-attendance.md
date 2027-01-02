@@ -26,7 +26,7 @@ description: La deportista elige su paquete mensual y sus clases personalizadas;
   > El administrador previamente va a configurar el valor de cada clase adicional de personalizados, además de crear los diferentes precios por X cantidades o llamados paquetes de clases, para que a la deportista le haga ir más económico.
 
   El admin define un precio unitario por clase personalizada adicional y tramos de precio por X cantidades (paquetes) más baratos por clase.
-- (c) Las personalizadas compradas quedan como crédito del mes cuando el pago está confirmado; la deportista las agenda (fecha, hora, entrenador), según ADR-0038. Hasta el log L74 las agendaba el admin.
+- (c) Las personalizadas compradas quedan como crédito del mes cuando el pago está confirmado; la deportista agenda su fecha y su hora, y el admin asigna el entrenador, según ADR-0038 (log L109). Hasta el log L74 las agendaba el admin.
 - (d) Una cantidad que no coincide con ningún paquete activo cuesta el precio unitario × la cantidad; el precio del paquete aplica solo a su cantidad exacta (log L57, ADR-0037).
 - (e) Al elegir, ve el precio por clase y los paquetes activos, cada uno con lo que ahorra, y escoge uno con un toque (log L93).
 - (f) Su plan guarda la cantidad, no el paquete. Si el paquete se desactiva o cambia de precio, su cantidad se mantiene y el cobro siguiente usa los precios de ese día. "Mi plan" y su ficha muestran el total nuevo apenas es distinto del mes ya cobrado (log L93).

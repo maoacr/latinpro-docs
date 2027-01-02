@@ -34,7 +34,7 @@ Tournaments come in phase 2 (ADR-0023).
 
 ## State of phase 1
 
-Reviewed on 2027-01-01, with the log at L106. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
+Reviewed on 2027-01-02, with the log at L109. Production is <https://somoslatinpro.com>. It is closed to the public until the points of
 [Open topics](/project/open-topics/) are settled.
 
 | Area | In production | Not built yet |
@@ -44,10 +44,10 @@ Reviewed on 2027-01-01, with the log at L106. Production is <https://somoslatinp
 | Coaches | Register, edit, correct the document, photo, hours, taking out, bringing back and deleting; her "Deportistas" with emergency and health | Profile of the coach (no design) |
 | Plans and payments | Monthly packages, price and bundles of personalized classes, plan of the month and of the next one, monthly and first-month charges, Bre-B, receipts, confirming, rejecting, manual payment, deleting the expired receipts | — |
 | Schedules | Groups with one or more levels, hours of the academy, closures, make-ups, week of the three roles | — |
-| Personalized classes | Booking, moving, cancelling and attendance | — |
+| Personalized classes | Booking by date in a calendar, assigning the coach, moving, cancelling and attendance | — |
 | Attendance | Coach and admin, also without signal | — |
 | Without signal | The classes until the Sunday of next week and the plan of the athlete, with the date of the data | — |
 | Notices | Classes, timetables, payments, new prices and requested documents, on the phone and in the notification center; reminders and their history | — |
 | Accounts | "Mi cuenta" of the three roles: own data, photo and notices of the phone; admin accounts; unlocking an account; changing the main guardian, who accepts the terms | — |
 | Documents | What the admin asks of athletes and coaches, with one PDF or photo for each: each person hers, the admin all, the coach reads the ones of her athletes | — |
-| Settings | Rules of the academy (last day to pay, days to mark a class, notice of a personalized class, months a receipt is kept), reminders and Bre-B keys; "Auditoría", who changed what and when | — |
+| Settings | Rules of the academy (last day to pay, days to mark a class, notice of a personalized class and how many fit at the same hour, months a receipt is kept), reminders and Bre-B keys; "Auditoría", who changed what and when | — |

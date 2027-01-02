@@ -52,7 +52,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 | `hours_exceptions` | Cierres y horas extra por fecha, de la academia o de un entrenador | Igual que la semana habitual | 0038 |
 | `coaches_without_personalized` | Entrenadores que no toman personalizadas | Él y los admins | 0038 |
 | `cancelled_group_classes` | Una clase de grupo que no se da, por qué y cuándo se repone | Los admins y su entrenador; las deportistas, con una función que trae solo las suyas | 0038 |
-| `personalized_classes` | Cada clase agendada, su estado y su asistencia | Su deportista, su entrenador y los admins | 0038 |
+| `personalized_classes` | Cada clase agendada, su estado y su asistencia; su entrenador está vacío hasta que un admin lo asigna | Su deportista, su entrenador y los admins | 0038 |
 | `attendance` | Quién fue a cada clase de grupo, quién la marcó y en qué mes cuenta | Los admins y el entrenador del grupo; la deportista, solo sus totales | 0013 |
 
 ## Avisos y control
@@ -79,6 +79,7 @@ Las 34 tablas de la base de datos, por área. La fuente son las migraciones de `
 - Siempre hay al menos un admin activo. Un candado hace que dos admins que se dan de baja el uno al otro esperen su turno (log L97).
 - Un paquete activo por disciplina, modalidad, nivel y cantidad de clases.
 - Una personalizada nunca se cruza con otra del mismo entrenador ni de la misma deportista, aunque dos personas agenden en el mismo segundo (ADR-0038).
+- Nunca hay más personalizadas a la misma hora que el máximo de la academia, salvo las que un admin agrega a propósito (`book_personalized_hour()`, bajo el candado de la agenda; ADR-0038).
 - Una marca por deportista y clase (ADR-0013), y un aviso por persona y suceso (ADR-0039).
 - Un archivo por persona y documento solicitado, y ningún nombre repetido en una lista (ADR-0033).
 - Al menos una llave Bre-B activa (ADR-0034).

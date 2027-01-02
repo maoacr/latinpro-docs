@@ -47,6 +47,8 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Los cierres y el cobro del primer mes: los días cerrados no se restan de sus clases, así que el admin lo ajusta (ADR-0037, ADR-0038, L64).
 - [ ] Avisos: si el entrenador también recibe recordatorios de clase, si se avisa que un grupo cambia de entrenador, y cuánto tiempo se guardan (ADR-0039).
 - [ ] Si la app también ofrece los avisos del celular justo después de subir un comprobante, cuando ella espera una respuesta. Hoy los ofrece en el primer ingreso y en "Inicio". El equipo lo recomienda (ADR-0039, L108).
+- [ ] Si los admins reciben un aviso cuando una deportista cancela su personalizada. Hoy la ven en "Personalizados", y al entrenador sí le llega. El equipo recomienda dejarlo así: no les queda nada por hacer (ADR-0038, ADR-0039, L109).
+- [ ] Borrar de la base de datos las funciones de cuando la deportista elegía el entrenador (`bookable_hours()`, `book_personalized_class()`, `move_personalized_class()`), cuando la versión que agenda por fecha lleve unos días en producción (ADR-0038, L109).
 - [ ] Clases personalizadas en un primer mes proporcional: hoy empiezan con el plan completo, el mes siguiente (ADR-0037, L64).
 - [ ] Si se puede eliminar la cuenta de un admin. Hoy solo se da de baja, y la auditoría conserva su nombre. El equipo recomienda dejarlo así (ADR-0036, L97).
 - [ ] Niveles de admin, por ejemplo uno sin pagos. Hoy todos los admins ven y cambian todo. El equipo recomienda dejarlo así hasta que alguien necesite menos (ADR-0036, L97).

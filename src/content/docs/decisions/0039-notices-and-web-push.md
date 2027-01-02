@@ -22,6 +22,9 @@ and anyone near a phone can read its locked screen.
 | --- | --- | --- |
 | Class cancelled, brought back or made up | Athletes of the group and its coach | At once |
 | Personalized class booked, changed or cancelled | The athlete and the coach | At once |
+| Coach of a personalized class assigned or changed (log L109) | The athlete, the new coach and the one who had it | At once |
+| Personalized class without a coach, new or because its coach cannot give it (log L109) | The admins | At once, and again a day before if nobody was assigned |
+| Personalized class moved to another hour (log L109) | The admins | At once |
 | Class reminder | The athlete | 1 hour before (setting `class_reminder_lead_minutes`) |
 | Payment pending, with every month she owes | The athlete | From day 6, every 2 days at 9:00, until she uploads the receipt (settings `payment_reminder_every_days` and `payment_reminder_hour`) |
 | Payment confirmed, or receipt rejected | The athlete | At once |

@@ -52,7 +52,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 | `hours_exceptions` | Closures and extra hours by date, of the academy or of a coach | Same as the usual week | 0038 |
 | `coaches_without_personalized` | Coaches who take no personalized classes | Herself and admins | 0038 |
 | `cancelled_group_classes` | A group class that does not happen, why, and when it is made up | Admins and its coach; the athletes, through a function with only theirs | 0038 |
-| `personalized_classes` | Each booked class, its state and its attendance | Its athlete, its coach and admins | 0038 |
+| `personalized_classes` | Each booked class, its state and its attendance; its coach is empty until an admin assigns her | Its athlete, its coach and admins | 0038 |
 | `attendance` | Who came to each group class, who marked it and which month it counts in | Admins and the coach of the group; the athlete, only her totals | 0013 |
 
 ## Notices and control
@@ -79,6 +79,7 @@ The 34 tables of the database, by area. The migrations of `pwa` (`supabase/migra
 - At least one active admin, always. A lock makes two admins who deactivate each other wait for one another (log L97).
 - One active package per discipline, modality, level and number of classes.
 - A personalized class never overlaps another one of the same coach or of the same athlete, even if two people book at the same second (ADR-0038).
+- No more personalized classes at the same hour than the limit of the academy, except the ones an admin adds on purpose (`book_personalized_hour()`, under the lock of the agenda; ADR-0038).
 - One mark per athlete and class (ADR-0013), and one notice per person and event (ADR-0039).
 - One file per person and requested document, and no repeated name in a list (ADR-0033).
 - At least one active Bre-B key (ADR-0034).

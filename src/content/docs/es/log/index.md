@@ -1050,3 +1050,20 @@ El dueño, después de probar un pago completo como admin y como deportista:
 - **No está en palabras del dueño, lo decidió el equipo:** un mensaje sobre cualquier pantalla que se queda hasta que lo abra o lo cierre; cerrarlo marca ese aviso como leído; solo lo de la última semana; al volver a la app la pantalla siempre se trae de nuevo.
 - **Técnica:** una señal vacía en un canal privado de Supabase Realtime, que la app no usaba hasta ahora.
 - **Abierto:** ofrecer los avisos del celular justo después de subir un comprobante.
+
+## L109 — 2027-01-02 — La deportista agenda la fecha y el admin asigna el entrenador
+
+El dueño, sobre los personalizados:
+
+> Respecto a los personalizados hay una regla clara y es que el Deportista escoge la fecha y el Admin asigna el Entrenador. casi nunca se da el caso de que se compren mas de 2 o 3 personalizados al mes y la idea es que esta persona o deportista vea cuantos personalizados pago y vea que los debe Agendar en el calendario de la academia mirando en un calendario los slots de una hora disponibles dentro de los rangos de trabajo de la Academia,
+
+> Algo importante, la deportista podra ver que en ciertos espacios, en la academia hay clases de ciertos grpos de trabajo y niveles pero esto no es un bloqueante para agendar su personalizado en este slot y ya la academia de manera interna se encarga de asignarle el entrenador a la deportista.
+
+Cuando se le preguntó cuántas puede haber a la misma hora:
+
+> Quiero que si exista un limte pero que este valor pueda ser un parametro del Admin
+
+- Queda en el ADR-0038, con los ADR-0010, ADR-0013, ADR-0036 y ADR-0039. Reemplaza la parte del L74 en que la deportista elegía el entrenador.
+- **No está en palabras del dueño, lo decidió el equipo:** el máximo empieza en 3 y cuenta todas las personalizadas de la academia; bajarlo no cancela nada; un admin lo puede pasar después de una advertencia; una hora se ofrece aunque ningún entrenador esté libre; a un entrenador con clase de grupo, o que no trabaja entonces, se le puede asignar después de una advertencia, y a uno con otra personalizada no; una clase movida conserva su entrenador si está libre; cuando un entrenador pierde la hora o sale de la academia, la clase sigue y espera otro, y no se cancela; los admins reciben un aviso de cada clase por asignar y otra vez un día antes; el calendario nombra los grupos y sus niveles, nunca a las deportistas.
+- **Lo que ya estaba agendado** conserva su entrenador.
+- **Abierto:** si los admins quieren un aviso cuando una deportista cancela su clase. Hoy la ven en "Personalizados". Las funciones de la versión anterior siguen en la base de datos hasta que la nueva esté en producción. Ver Temas abiertos.

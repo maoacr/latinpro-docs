@@ -13,7 +13,7 @@ description: El admin configura los horarios de entrenamiento; la app recuerda l
 - Desde el panel de administración, el admin configura qué grupo (disciplina y uno o más niveles) entrena qué días de la semana y a qué horas.
 - La app envía recordatorios de las clases programadas, tanto grupales como personalizadas.
 
-- La deportista agenda sus clases personalizadas (entrenador, fecha y hora), y el admin puede hacerlo por ella; el horario de los grupos cabe en el de la academia (ADR-0038, log L74).
+- La deportista agenda la fecha y la hora de sus clases personalizadas, o lo hace el admin por ella, y el admin asigna el entrenador; el horario de los grupos cabe en el de la academia (ADR-0038, log L74, L109).
 - Los recordatorios llegan como **notificaciones push de la PWA** (Web Push). Qué dicen y cómo se envían está en el ADR-0039.
 
 **Grupos (log L63).** Un grupo tiene un nombre (de 1 a 60 caracteres, no único), un entrenador activo y uno o más
