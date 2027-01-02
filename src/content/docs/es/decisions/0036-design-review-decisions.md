@@ -41,7 +41,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
   - precio de la clase personalizada individual (por defecto 45.000);
   - llaves Bre-B;
   - días que tiene un entrenador para marcar una clase (por defecto 7, log L67);
-  - duración de una clase personalizada (60 minutos por defecto) y anticipación de los cambios de la deportista (24 horas por defecto) (ADR-0038).
+  - duración de una clase personalizada (60 minutos por defecto) y anticipación de los cambios de la deportista (24 horas por defecto), y cuántas caben a la misma hora (3 por defecto) (ADR-0038).
 
 ## Resuelto (log L97)
 
@@ -83,6 +83,7 @@ El export de Claude Design del dueño para el sistema de gestión (187 artboards
 | Último día para pagar (5 por defecto) | Día 3 al 15 | El día 1 del mes siguiente. El mes en curso conserva su día, también para quien entra en él (ADR-0037) |
 | Días del entrenador para marcar una clase (7 por defecto) | 1, 2, 3, 5, 7, 10 o 14, contando el de la clase | De una vez, para las clases de esos días. Lo marcado queda; después solo marca un admin (ADR-0013) |
 | Aviso de la deportista para una personalizada (24 horas por defecto) | 24, 36, 48 o 72 horas, nunca menos de 24 (log L75) | De una vez para lo que se agende desde entonces. Una clase agendada conserva su aviso, o toma el nuevo si es más corto (ADR-0038) |
+| Personalizadas a la misma hora, entre todas las deportistas (3 por defecto, log L109) | 1, 2, 3, 4, 5, 6, 8 o 10 | De una vez. Lo que ya está agendado se queda (ADR-0038) |
 | Meses que se conserva un comprobante (12 por defecto) | 6, 12, 18, 24, 36, 48 o 60 | Los comprobantes que se suban desde entonces; los demás conservan su fecha (ADR-0014) |
 
 - **No hay artboard** con estos campos: la tarjeta sigue la de los recordatorios, y cada campo dice qué hace y desde cuándo.

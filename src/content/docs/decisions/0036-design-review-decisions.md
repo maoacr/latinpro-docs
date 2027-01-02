@@ -41,7 +41,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
   - single personalized class price (default 45,000);
   - Bre-B keys;
   - days a coach has to mark a class (default 7, log L67);
-  - length of a personalized class (default 60 minutes) and notice for the changes of an athlete (default 24 hours) (ADR-0038).
+  - length of a personalized class (default 60 minutes) and notice for the changes of an athlete (default 24 hours), and how many fit at the same hour (default 3) (ADR-0038).
 
 ## Resolved (log L97)
 
@@ -83,6 +83,7 @@ The owner's Claude Design export for the management system (187 artboards) was r
 | Last day to pay (default 5) | Day 3 to 15 | Day 1 of the next month. The month in course keeps its day, also for who joins in it (ADR-0037) |
 | Days of a coach to mark a class (default 7) | 1, 2, 3, 5, 7, 10 or 14, the day of the class included | At once, for the classes of those days. What is marked stays; later only an admin marks (ADR-0013) |
 | Notice of an athlete for a personalized class (default 24 hours) | 24, 36, 48 or 72 hours, never less than 24 (log L75) | At once for what is booked from then on. A booked class keeps its notice, or gets the new one if it is shorter (ADR-0038) |
+| Personalized classes at the same hour, among all the athletes (default 3, log L109) | 1, 2, 3, 4, 5, 6, 8 or 10 | At once. What is already booked stays (ADR-0038) |
 | Months a receipt is kept (default 12) | 6, 12, 18, 24, 36, 48 or 60 | The receipts uploaded from then on; the others keep their date (ADR-0014) |
 
 - **There is no artboard** with these fields: the card follows the one of the reminders, and each field says what it does and from when.

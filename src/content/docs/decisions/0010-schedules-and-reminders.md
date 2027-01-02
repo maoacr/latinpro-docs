@@ -13,7 +13,7 @@ description: The admin configures training schedules; the app reminds athletes o
 - From the admin panel, the admin configures which group (discipline and one or more levels) trains on which weekdays and at what times.
 - The app sends reminders of scheduled classes, both group classes and personalized classes.
 
-- The athlete books her personalized classes (coach, date and hour), and the admin can do it for her; the timetable of the groups fits inside the hours of the academy (ADR-0038, log L74).
+- The athlete books the date and hour of her personalized classes, or the admin does it for her, and the admin assigns the coach; the timetable of the groups fits inside the hours of the academy (ADR-0038, log L74, L109).
 - Reminders are delivered as **PWA push notifications** (Web Push). What they say and how they are sent is in ADR-0039.
 
 **Groups (log L63).** A group has a name (1 to 60 characters, not unique), an active coach, and one or more
