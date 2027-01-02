@@ -78,3 +78,4 @@ description: One-line summary.
 | [0039](/decisions/0039-notices-and-web-push/) | Notices and Web Push | Accepted |
 | [0040](/decisions/0040-photos-and-videos/) | Permission to publish photos and videos | Accepted |
 | [0041](/decisions/0041-speed/) | Speed, skeletons and what is kept | Accepted |
+| [0042](/decisions/0042-compact-scale/) | Compact scale | Accepted |
