@@ -1079,3 +1079,17 @@ Asked how many can be at the same hour:
 - **Not in the owner's words, decided by the team:** the limit starts at 3 and counts all the personalized classes of the academy; a lower limit cancels nothing; an admin can go over it after a warning; an hour is offered also when no coach is free; a coach with a group class, or who does not work then, can be assigned after a warning, and one with another personalized class cannot; a moved class keeps its coach if she is free; when a coach loses the hour or leaves, the class stays and waits for another one, and is not cancelled; the admins get a notice of each class to assign and again a day before; the calendar names the groups and their levels, never the athletes.
 - **What was already booked** keeps its coach.
 - **Open:** whether the admins want a notice when an athlete cancels her class. Today they see it in "Personalizados". The functions of the earlier version stay in the database until the new one is in production. See Open topics.
+
+## L110 — 2027-01-02 — The server moves to Oregon, next to the database
+
+Asked whether to move it, the owner first doubted that the free plan allowed it:
+
+> No se si lo podamos hacer por lo que trabajamos sobre la capa gratuita
+
+The documentation of Vercel says that the free plan chooses one region, any of them, at no cost. Between moving it and leaving it, the owner chose:
+
+> Pasarlo a Oregón
+
+- Recorded in ADR-0017 and ADR-0041. It closes what L106 left open about the regions.
+- **Not in the words of the owner, decided by the team:** the region is written in `vercel.json` of `pwa`, so the change and the way back (`iad1`) go through review like any other.
+- **Simulated, not measured in production:** about 50 ms less per view.
