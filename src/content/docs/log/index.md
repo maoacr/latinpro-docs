@@ -1038,3 +1038,15 @@ And while it was being built:
 - **Simulated, not measured in production.** See the ADR for the numbers and how they were taken.
 - **Found while publishing:** the server of the app and the database of production are in two different regions, Virginia and Oregon.
 - **Open:** which of the two moves, and the links of the photos. See Open topics.
+
+## L108 — 2027-01-01 — The athlete finds out at once that her payment was confirmed
+
+The owner, after trying a whole payment as the admin and as the athlete:
+
+> hice el flujo de pago entre el Admin y un Deportista y , despues de subir el pago y pasar a estado "por confirmar", una vez el admin confirma el pago, el Deportista NO ES NOTIFICADO respecto a que su pago ha sido verificado por la academia.
+
+- Recorded in ADR-0039.
+- **Cause:** the notice was written, but an app that was open did not look again. It only did so when the phone showed a notice; without them the bell stayed the same, even when she changed screen, and "Pagos" and "Inicio" kept saying "Por confirmar" until she left them. The same happened with every notice, in the three roles.
+- **Not in the owner's words, decided by the team:** a message over any screen that stays until she opens it or puts it away; putting it away marks that notice as read; only what is from the last week; coming back to the app always brings the screen again.
+- **Technique:** an empty signal on a private channel of Supabase Realtime, which the app had not used until now.
+- **Open:** offering the notices of the phone right after she uploads a receipt.

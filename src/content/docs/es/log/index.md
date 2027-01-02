@@ -1038,3 +1038,15 @@ Y mientras se construía:
 - **Simulado, no medido en producción.** Los números y cómo se tomaron están en el ADR.
 - **Encontrado al publicar:** el servidor de la app y la base de datos de producción están en dos regiones distintas, Virginia y Oregón.
 - **Abierto:** cuál de las dos se mueve, y los enlaces de las fotos. Ver Temas abiertos.
+
+## L108 — 2027-01-01 — La deportista se entera al momento de que su pago fue confirmado
+
+El dueño, después de probar un pago completo como admin y como deportista:
+
+> hice el flujo de pago entre el Admin y un Deportista y , despues de subir el pago y pasar a estado "por confirmar", una vez el admin confirma el pago, el Deportista NO ES NOTIFICADO respecto a que su pago ha sido verificado por la academia.
+
+- Queda en el ADR-0039.
+- **Causa:** el aviso se escribía, pero una app que ya estaba abierta no volvía a mirar. Solo lo hacía cuando el celular mostraba un aviso; sin ellos la campana seguía igual, incluso al cambiar de pantalla, y "Pagos" e "Inicio" seguían en "Por confirmar" hasta salir de ellas. Pasaba lo mismo con todos los avisos, en los tres roles.
+- **No está en palabras del dueño, lo decidió el equipo:** un mensaje sobre cualquier pantalla que se queda hasta que lo abra o lo cierre; cerrarlo marca ese aviso como leído; solo lo de la última semana; al volver a la app la pantalla siempre se trae de nuevo.
+- **Técnica:** una señal vacía en un canal privado de Supabase Realtime, que la app no usaba hasta ahora.
+- **Abierto:** ofrecer los avisos del celular justo después de subir un comprobante.
