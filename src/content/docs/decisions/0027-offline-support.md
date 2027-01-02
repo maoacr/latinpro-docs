@@ -6,7 +6,7 @@ description: Last-seen data readable offline; coaches and admins can mark attend
 - **Status**: Accepted
 - **Date**: 2026-12-26
 - **Engram**: latinpro/stack
-- **Log**: L28, L67, L103
+- **Log**: L28, L67, L103, L106
 
 ## Decision
 
@@ -39,3 +39,9 @@ description: Last-seen data readable offline; coaches and admins can mark attend
 - A device that keeps nothing shows "Sin conexión" without anybody's data.
 - **On iPhone** the installed app and Safari keep separate copies, so each one has to be opened once with signal. Safari can delete what a site keeps after 7 days without using it; the installed app is not affected.
 - **Not done on purpose:** sending payments, receipts or changes later. Only attendance waits for the signal.
+
+## When the app changes (log L106)
+
+- A copy brings its own code, so one from an earlier version still opens, and it is replaced whole on the next visit with signal. To stop an earlier one from opening, its version goes up and the others are deleted.
+- A mark waiting for signal says its version. The next app reads the earlier ones, and the server keeps taking them as an old copy sends them. One it cannot read stays on the device and does not hold back the others.
+- Everything kept on a device is in one list, and a test fails if the app keeps something else (ADR-0041).
