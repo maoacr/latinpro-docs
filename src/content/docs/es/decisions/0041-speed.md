@@ -6,7 +6,7 @@ description: Cada toque tiene respuesta inmediata con la forma de lo que viene, 
 - **Estado**: Aceptado, construido
 - **Fecha**: 2027-01-01
 - **Engram**: latinpro/speed
-- **Log**: L106
+- **Log**: L106, L110
 
 ## Contexto
 
@@ -41,7 +41,7 @@ Lo que acompaña a una pantalla cambia en el mismo trabajo. La regla está en `A
 
 La app construida en un WebKit real (el motor de Safari), en un computador, con datos inventados de 160 deportistas, y con la distancia
 puesta de nuevo: 120 ms entre el teléfono y el servidor, y 25 ms ("cerca") o 130 ms ("lejos") por cada consulta a Supabase. Nada se midió en producción,
-que está entre las dos: unos 70 ms de Virginia a Oregón, un estimado por la distancia.
+que entonces estaba entre las dos: unos 70 ms de Virginia a Oregón, un estimado por la distancia.
 
 | Lo que espera (31 toques, tres roles) | Antes, cerca | Ahora, cerca | Antes, lejos | Ahora, lejos |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ antes de cambiar un esquema de carga, para que no parpadee.
 
 ## Consecuencias
 
-- **El servidor y la base de datos de producción están lejos.** El servidor corre en Virginia (iad1) y `latin-prod` en Oregón (us-west-2), así que cada consulta cruza el país. El ADR-0017 pide regiones cercanas. `latin-dev` está en Virginia (us-east-1), junto al servidor. Ver [Temas abiertos](/es/project/open-topics/).
+- **El servidor corre junto a la base de datos de producción**, en Oregón (`pdx1` y `us-west-2`), desde el L110. Hasta entonces corría en Virginia (`iad1`), y cada consulta cruzaba el país. Simulado, le quita unos 50 ms a cada vista. Crear `latin-prod` de nuevo en Virginia, más cerca de Colombia, además abriría la app antes; no se hizo. Ver el [ADR-0017](/es/decisions/0017-vercel-deploy/).
 - Alguien sin sesión puede pedir los esquemas de carga: son cajas vacías, y una prueba comprueba que no tienen datos.
 - La semana de "Mis clases" abre con el esquema de la lista cuando se abre por su dirección: el esquema no conoce la dirección.
 

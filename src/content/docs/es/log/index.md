@@ -1079,3 +1079,17 @@ Cuando se le preguntó cuántas puede haber a la misma hora:
 - **No está en palabras del dueño, lo decidió el equipo:** el máximo empieza en 3 y cuenta todas las personalizadas de la academia; bajarlo no cancela nada; un admin lo puede pasar después de una advertencia; una hora se ofrece aunque ningún entrenador esté libre; a un entrenador con clase de grupo, o que no trabaja entonces, se le puede asignar después de una advertencia, y a uno con otra personalizada no; una clase movida conserva su entrenador si está libre; cuando un entrenador pierde la hora o sale de la academia, la clase sigue y espera otro, y no se cancela; los admins reciben un aviso de cada clase por asignar y otra vez un día antes; el calendario nombra los grupos y sus niveles, nunca a las deportistas.
 - **Lo que ya estaba agendado** conserva su entrenador.
 - **Abierto:** si los admins quieren un aviso cuando una deportista cancela su clase. Hoy la ven en "Personalizados". Las funciones de la versión anterior siguen en la base de datos hasta que la nueva esté en producción. Ver Temas abiertos.
+
+## L110 — 2027-01-02 — El servidor pasa a Oregón, junto a la base de datos
+
+Cuando se le preguntó si pasarlo, el dueño primero dudó que el plan gratuito lo permitiera:
+
+> No se si lo podamos hacer por lo que trabajamos sobre la capa gratuita
+
+La documentación de Vercel dice que el plan gratuito escoge una región, la que sea, sin costo. Entre pasarlo y dejarlo, el dueño escogió:
+
+> Pasarlo a Oregón
+
+- Queda en los ADR-0017 y ADR-0041. Cierra lo que el L106 dejó abierto sobre las regiones.
+- **No está en palabras del dueño, lo decidió el equipo:** la región queda escrita en `vercel.json` de `pwa`, para que el cambio y la vuelta atrás (`iad1`) pasen por revisión como cualquier otro.
+- **Simulado, no medido en producción:** unos 50 ms menos por vista.
