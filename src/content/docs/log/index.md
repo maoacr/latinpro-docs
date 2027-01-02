@@ -1036,4 +1036,5 @@ And while it was being built:
 - **Not in the words of the owner, decided by the team:** the bar on top of the page while something is on its way; the lists of confirmed and rejected payments come 50 at a time; the copies to read without signal are made three seconds after opening, not at once.
 - **Found on the way:** the list of confirmed payments had no limit, and the database cuts any answer at a thousand, so after that some would have been missing without saying so. And one attendance mark the server could not read would have held back all the others of that device.
 - **Simulated, not measured in production.** See the ADR for the numbers and how they were taken.
-- **Open:** how far Supabase is from the server of the app, and the links of the photos. See Open topics.
+- **Found while publishing:** the server of the app and the database of production are in two different regions, Virginia and Oregon.
+- **Open:** which of the two moves, and the links of the photos. See Open topics.

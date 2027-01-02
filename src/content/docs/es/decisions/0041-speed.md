@@ -3,7 +3,7 @@ title: 'ADR-0041: Velocidad, esquemas de carga y lo que se guarda'
 description: Cada toque tiene respuesta inmediata con la forma de lo que viene, los datos se piden mientras se comprueba la sesión, ningún dato queda en caché, y unas pruebas mantienen al día los esquemas de carga y lo que guarda el equipo con cada pantalla.
 ---
 
-- **Estado**: Aceptado, construido, sin publicar todavía
+- **Estado**: Aceptado, construido
 - **Fecha**: 2027-01-01
 - **Engram**: latinpro/speed
 - **Log**: L106
@@ -40,8 +40,8 @@ Lo que acompaña a una pantalla cambia en el mismo trabajo. La regla está en `A
 ## Cómo se midió
 
 La app construida en un WebKit real (el motor de Safari), en un computador, con datos inventados de 160 deportistas, y con la distancia
-puesta de nuevo: 120 ms entre el teléfono y el servidor, y 25 ms ("cerca") o 130 ms ("lejos") por cada consulta a Supabase. Nada se midió en producción:
-todavía no se sabe cuál de las dos es la real.
+puesta de nuevo: 120 ms entre el teléfono y el servidor, y 25 ms ("cerca") o 130 ms ("lejos") por cada consulta a Supabase. Nada se midió en producción,
+que está entre las dos: unos 70 ms de Virginia a Oregón, un estimado por la distancia.
 
 | Lo que espera (31 toques, tres roles) | Antes, cerca | Ahora, cerca | Antes, lejos | Ahora, lejos |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ antes de cambiar un esquema de carga, para que no parpadee.
 
 ## Consecuencias
 
-- La ganancia real depende de qué tan lejos está Supabase del servidor de la app, que corre en Washington (iad1). Ver [Temas abiertos](/es/project/open-topics/).
+- **El servidor y la base de datos de producción están lejos.** El servidor corre en Virginia (iad1) y `latin-prod` en Oregón (us-west-2), así que cada consulta cruza el país. El ADR-0017 pide regiones cercanas. `latin-dev` está en Virginia (us-east-1), junto al servidor. Ver [Temas abiertos](/es/project/open-topics/).
 - Alguien sin sesión puede pedir los esquemas de carga: son cajas vacías, y una prueba comprueba que no tienen datos.
 - La semana de "Mis clases" abre con el esquema de la lista cuando se abre por su dirección: el esquema no conoce la dirección.
 

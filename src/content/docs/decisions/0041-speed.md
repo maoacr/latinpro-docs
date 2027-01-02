@@ -3,7 +3,7 @@ title: 'ADR-0041: Speed, skeletons and what is kept'
 description: Every tap is answered at once with the shape of what is coming, the data is asked for while the session is checked, no data is cached, and tests keep the skeletons and what a device keeps up to date with each screen.
 ---
 
-- **Status**: Accepted, built, not published yet
+- **Status**: Accepted, built
 - **Date**: 2027-01-01
 - **Engram**: latinpro/speed
 - **Log**: L106
@@ -40,8 +40,8 @@ What goes with a screen changes in the same piece of work. The rule is in `AGENT
 ## How it was measured
 
 The built app in a real WebKit (the engine of Safari), on one computer, with invented data of 160 athletes, and the distance put
-back: 120 ms between the phone and the server, and 25 ms ("near") or 130 ms ("far") for each request to Supabase. Nothing was measured in production: it
-is not known yet which of the two is the real one.
+back: 120 ms between the phone and the server, and 25 ms ("near") or 130 ms ("far") for each request to Supabase. Nothing was measured in production, which
+is between the two: about 70 ms from Virginia to Oregon, an estimate by the distance.
 
 | What she waits for (31 taps, three roles) | Before, near | Now, near | Before, far | Now, far |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ before it changes a skeleton, so it does not flash.
 
 ## Consequences
 
-- The real gain depends on how far Supabase is from the server of the app, which runs in Washington (iad1). See [Open topics](/project/open-topics/).
+- **The server and the database of production are far from each other.** The server runs in Virginia (iad1) and `latin-prod` in Oregon (us-west-2), so each request crosses the country. ADR-0017 asks for nearby regions. `latin-dev` is in Virginia (us-east-1), next to the server. See [Open topics](/project/open-topics/).
 - Somebody without a session can ask for the skeletons: they are empty boxes, and a test checks that they have no data.
 - The week view of "Mis clases" opens with the skeleton of the list when it is opened by its address: the skeleton does not know the address.
 

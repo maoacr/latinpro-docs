@@ -1036,4 +1036,5 @@ Y mientras se construía:
 - **No está en palabras del dueño, lo decidió el equipo:** la barra arriba de la página mientras algo viene en camino; las listas de pagos confirmados y rechazados llegan de a 50; las copias para leer sin señal se hacen tres segundos después de abrir, no de inmediato.
 - **Encontrado en el camino:** la lista de pagos confirmados no tenía límite, y la base de datos corta cualquier respuesta en mil, así que después de eso habrían faltado algunos sin avisar. Y una marca de asistencia que el servidor no pudiera leer habría frenado a todas las demás de ese equipo.
 - **Simulado, no medido en producción.** Los números y cómo se tomaron están en el ADR.
-- **Abierto:** qué tan lejos está Supabase del servidor de la app, y los enlaces de las fotos. Ver Temas abiertos.
+- **Encontrado al publicar:** el servidor de la app y la base de datos de producción están en dos regiones distintas, Virginia y Oregón.
+- **Abierto:** cuál de las dos se mueve, y los enlaces de las fotos. Ver Temas abiertos.
