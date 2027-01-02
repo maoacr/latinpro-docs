@@ -20,6 +20,7 @@ Cada tema sale de esta lista cuando tiene un ADR aceptado.
 - [x] **Calidad**: ADR-0025.
 - [x] **Accesibilidad**: ADR-0026.
 - [x] **Offline**: ADR-0027.
+- [x] **Velocidad y caché**: ADR-0041.
 - [x] **Tareas programadas**: ADR-0028.
 - [x] **SEO**: ADR-0029.
 
@@ -73,6 +74,9 @@ Producción funciona y sigue cerrada hasta resolver esto (L62).
 - [ ] Si la academia recibe un aviso cuando retiran un permiso de fotos, y en cuánto tiempo quita lo publicado; hoy lo ve en la lista de deportistas. El equipo recomienda el aviso (ADR-0039, ADR-0040, L95).
 - [ ] Cuánto tiempo guarda un dispositivo lo que muestra sin señal. Hoy son 7 días; el equipo recomienda dejarlo así (ADR-0027, L103).
 - [ ] Si los nombres de las deportistas pueden quedar en los dispositivos de entrenadores y admins, en "Asistencia" y en las personalizadas, hasta cerrar sesión o hasta que pasen 7 días. El equipo recomienda que sí: sin ellos nadie puede pasar asistencia sin señal (ADR-0027, L103).
+- [ ] Dónde corre Supabase. El servidor de la app corre en Washington (iad1); si Supabase está lejos, cada consulta espera el viaje. El equipo recomienda llevar el servidor junto a Supabase, que no cuesta nada (ADR-0018, ADR-0041, L106).
+- [ ] Si la dirección de una foto dura más, para no descargarla otra vez en cada visita. Quien la tuviera podría abrir la foto durante ese tiempo. El equipo recomienda dejarlo así hasta que las fotos pesen en las listas (ADR-0035, ADR-0041, L106).
+- [ ] Si volver a una vista muestra lo que había mientras se lee de nuevo. Se sentiría inmediato, y durante medio segundo podría mostrar algo viejo. El equipo recomienda no hacerlo (ADR-0041, L106).
 
 ## Fase 2
 

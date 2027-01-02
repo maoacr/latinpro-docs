@@ -1019,3 +1019,21 @@ The first version had two boxes, "Sí" and "No". The owner, the same day:
 - **No artboard:** the design draws the open text. The questions use the switch that the app already has.
 - **Found on the way:** in the first login, correcting a field with an error took the focus to the summary after the first letter, which closes the keyboard of a phone. Fixed here in the personal data, and with L102 in the sheet of the terms and in the form where the admin creates an athlete.
 - **Open:** whether an injury that healed long ago still counts as an alert.
+
+## L106 — 2027-01-01 — Every tap is answered at once, and what goes with a screen changes with it
+
+The owner:
+
+> Quiero que por otro lado empices un proceso de analisis del sistema para implementar estrategias de caching o algo que me propongas para optimizar al maximo el sistema porque al usuar el sitio en este momento, al darle click o tab a un modulo o cambiar de vista , se siente super lento la carga y el render de datos, no hay skeletons ni nada tampoco que le de feedback al usuario de su solicitud.
+
+And while it was being built:
+
+> De todas formas aun no terminamos por completo el sistema por lo que si hay cambios de estructura en las paginas, hay que actualizar skeletons y cache y objetos guardados en storage o lo que sea,
+
+- Recorded in ADR-0041, with ADR-0027.
+- **The cause, measured:** not the amount of data, but the waiting in a row. Each view checked the session twice and then asked for its data, 5 to 11 requests one after the other, and each link did the same to prepare the next view.
+- **No cache, on purpose.** The owner asked for the data to be always up to date (L101). Asking for everything at once gains most of what a cache would, and nothing old can show.
+- **Not in the words of the owner, decided by the team:** the bar on top of the page while something is on its way; the lists of confirmed and rejected payments come 50 at a time; the copies to read without signal are made three seconds after opening, not at once.
+- **Found on the way:** the list of confirmed payments had no limit, and the database cuts any answer at a thousand, so after that some would have been missing without saying so. And one attendance mark the server could not read would have held back all the others of that device.
+- **Simulated, not measured in production.** See the ADR for the numbers and how they were taken.
+- **Open:** how far Supabase is from the server of the app, and the links of the photos. See Open topics.

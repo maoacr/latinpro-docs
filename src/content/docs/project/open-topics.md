@@ -20,6 +20,7 @@ Each topic moves out of this list once it has an accepted ADR.
 - [x] **Quality**: ADR-0025.
 - [x] **Accessibility**: ADR-0026.
 - [x] **Offline**: ADR-0027.
+- [x] **Speed and cache**: ADR-0041.
 - [x] **Scheduled jobs**: ADR-0028.
 - [x] **SEO**: ADR-0029.
 
@@ -73,6 +74,9 @@ Production works and stays closed until these are settled (L62).
 - [ ] Whether the academy gets a notice when a permission for photos is withdrawn, and how soon it takes down what is published; today it sees it in the list of athletes. The team recommends the notice (ADR-0039, ADR-0040, L95).
 - [ ] How long a device keeps what it shows without signal. Today 7 days; the team recommends leaving it so (ADR-0027, L103).
 - [ ] Whether the names of the athletes may stay on the devices of coaches and admins, in "Asistencia" and in the personalized classes, until they sign out or 7 days pass. The team recommends yes: without them nobody can take attendance without signal (ADR-0027, L103).
+- [ ] Where Supabase runs. The server of the app runs in Washington (iad1); if Supabase is far from it, each request waits for the trip. The team recommends bringing the server next to Supabase, which costs nothing (ADR-0018, ADR-0041, L106).
+- [ ] Whether the address of a photo lasts longer, so it is not downloaded again on each visit. Whoever had it could open the photo for that time. The team recommends leaving it so until the photos weigh on the lists (ADR-0035, ADR-0041, L106).
+- [ ] Whether coming back to a view shows what was there while it is read again. It would feel immediate, and for about half a second it could show something old. The team recommends not doing it (ADR-0041, L106).
 
 ## Phase 2
 

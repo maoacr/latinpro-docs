@@ -1019,3 +1019,21 @@ La primera versión tenía dos cajas, "Sí" y "No". El dueño, el mismo día:
 - **Sin artboard:** el diseño dibuja el texto abierto. Las preguntas usan el interruptor que la app ya tiene.
 - **Encontrado de paso:** en el primer ingreso, al corregir un campo con error la primera letra llevaba el foco al resumen, y eso cierra el teclado del celular. Quedó arreglado aquí en los datos personales, y con L102 en la hoja de los términos y en el formulario donde el admin crea una deportista.
 - **Abierto:** si una lesión que sanó hace mucho sigue contando como alerta.
+
+## L106 — 2027-01-01 — Cada toque tiene respuesta inmediata, y lo que acompaña a una pantalla cambia con ella
+
+El dueño:
+
+> Quiero que por otro lado empices un proceso de analisis del sistema para implementar estrategias de caching o algo que me propongas para optimizar al maximo el sistema porque al usuar el sitio en este momento, al darle click o tab a un modulo o cambiar de vista , se siente super lento la carga y el render de datos, no hay skeletons ni nada tampoco que le de feedback al usuario de su solicitud.
+
+Y mientras se construía:
+
+> De todas formas aun no terminamos por completo el sistema por lo que si hay cambios de estructura en las paginas, hay que actualizar skeletons y cache y objetos guardados en storage o lo que sea,
+
+- Queda en el ADR-0041, con el ADR-0027.
+- **La causa, medida:** no era la cantidad de datos, sino esperar en fila. Cada vista comprobaba la sesión dos veces y después pedía sus datos, de 5 a 11 consultas una tras otra, y cada enlace hacía lo mismo para preparar la vista siguiente.
+- **Sin caché, a propósito.** El dueño pidió que los datos estén siempre al día (L101). Pedir todo al mismo tiempo gana casi todo lo que ganaría una caché, y nada viejo se puede mostrar.
+- **No está en palabras del dueño, lo decidió el equipo:** la barra arriba de la página mientras algo viene en camino; las listas de pagos confirmados y rechazados llegan de a 50; las copias para leer sin señal se hacen tres segundos después de abrir, no de inmediato.
+- **Encontrado en el camino:** la lista de pagos confirmados no tenía límite, y la base de datos corta cualquier respuesta en mil, así que después de eso habrían faltado algunos sin avisar. Y una marca de asistencia que el servidor no pudiera leer habría frenado a todas las demás de ese equipo.
+- **Simulado, no medido en producción.** Los números y cómo se tomaron están en el ADR.
+- **Abierto:** qué tan lejos está Supabase del servidor de la app, y los enlaces de las fotos. Ver Temas abiertos.

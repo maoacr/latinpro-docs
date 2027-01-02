@@ -6,7 +6,7 @@ description: Los últimos datos vistos se pueden leer sin conexión; entrenadore
 - **Estado**: Aceptado
 - **Fecha**: 2026-12-26
 - **Engram**: latinpro/stack
-- **Log**: L28, L67, L103
+- **Log**: L28, L67, L103, L106
 
 ## Decisión
 
@@ -39,3 +39,9 @@ description: Los últimos datos vistos se pueden leer sin conexión; entrenadore
 - Un dispositivo que no tiene nada guardado muestra "Sin conexión" sin datos de nadie.
 - **En iPhone** la app instalada y Safari guardan copias separadas, así que cada una se tiene que abrir una vez con señal. Safari puede borrar lo que guarda un sitio después de 7 días sin usarlo; a la app instalada no le pasa.
 - **No se hace, a propósito:** enviar después pagos, comprobantes o cambios. Solo la asistencia espera la señal.
+
+## Cuando cambia la app (log L106)
+
+- Una copia trae su propio código, así que una de una versión anterior sigue abriendo, y se reemplaza completa en la siguiente visita con señal. Para que una anterior no abra más, sube su versión y las otras se borran.
+- Una marca que espera señal dice su versión. La app siguiente lee las anteriores, y el servidor las sigue recibiendo como las envía una copia vieja. Una que no puede leer se queda en el equipo y no frena a las demás.
+- Todo lo que se guarda en un equipo está en una sola lista, y una prueba falla si la app guarda algo más (ADR-0041).
